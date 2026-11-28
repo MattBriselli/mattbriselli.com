@@ -2226,6 +2226,17 @@
           });
           thumbsEl.appendChild(btn);
         });
+
+        // We only ship the first 2 photos per place to keep the map data small,
+        // so link out to Google Maps for the rest.
+        const moreLink = document.createElement("a");
+        moreLink.className = "slide-thumb-more";
+        moreLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name} ${place.location || ""}`)}`;
+        moreLink.target = "_blank";
+        moreLink.rel = "noopener noreferrer";
+        moreLink.setAttribute("aria-label", `See more photos of ${place.name} in Google Maps (opens in new tab)`);
+        moreLink.textContent = "More in Maps ↗";
+        thumbsEl.appendChild(moreLink);
       }
     }
 

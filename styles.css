@@ -2443,6 +2443,28 @@
     }
   }
 
+  .slide-thumb-more {
+    display: inline-flex;
+    align-items: center;
+    padding-inline: 0.6rem;
+    block-size: 2.4rem;
+    border: 2px dashed var(--border-subtle);
+    border-radius: 0.25rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color 0.15s ease, color 0.15s ease;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--color-accent);
+      color: var(--text-primary);
+    }
+  }
+
   .slide-caption-box {
     padding: 1.15rem 1.25rem 1.35rem;
     display: flex;
@@ -3571,7 +3593,8 @@
     .filter-chip,
     .table-fly-btn,
     .goal-action-btn,
-    .slide-thumb-btn {
+    .slide-thumb-btn,
+    .slide-thumb-more {
       min-block-size: 44px;
       min-inline-size: 44px;
     }
