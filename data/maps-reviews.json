@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-11-28",
-  "count": 413,
+  "lastUpdated": "2026-11-30",
+  "count": 415,
   "reviews": [
+    {
+      "id": "/g/11g0g_2lp7",
+      "name": "Romeo & Juliet",
+      "location": "Central Prk W, New York, NY 10019",
+      "countryIso": "US",
+      "rating": 5,
+      "date": "2026-11-22",
+      "dateText": "",
+      "text": "This is one of two Shakespearean statues positioned in front of the  Shakespeare in the Park theatre, and they’re both just lovely",
+      "photo": "lh3:grass-cs/AABkmLcd594c5ZZrXER2EJv5MoK55IT3H18njmAIJOj4zmGVDafpe_nyGTJNms8EY8PHiX4oWfizLJu-vQAOxDWJ5H-W3wWFmw0F38mj0iYLuI8XAjnhy_jH0Ve-7faMn4pPI8yQCqF5LX8H2cw"
+    },
+    {
+      "id": "/g/11z2g7wrvz",
+      "name": "Orwashers Bakery",
+      "location": "New York, NY",
+      "countryIso": "US",
+      "rating": 5,
+      "date": "2026-11-22",
+      "dateText": "",
+      "text": "I believe that Orwashers made the original Black and White cookie, and you can tell. Their cookie is large, and soft, with a great icing atop",
+      "photo": "lh3:grass-cs/AABkmLdIY9vLlVAEOzJPDdiCFQddHTTYK-g_HVk3iQ20zcrvC5W1vSeWFk84jbq2C6tqERdMIOygb9SwC0NzSEtmYHo-mcHgSxOFU0K_NS3FGAmL2-M1_0HdP1EGWixPb4tw19DAYhLr1jlIx9Pi"
+    },
     {
       "id": "ChIJ_romeo_juliet_central_park",
       "name": "Romeo & Juliet (Delacorte Theater)",
@@ -15704,6 +15726,47 @@
     "https://www.google.com/maps/place//data=!4m2!3m1!1s0x5490150ded359fe3:0xaea9c60a1351114c?authuser=0&hl=en&gl=us": [
       "CIHM0ogKEICAgICq9YvN2gE",
       "CIHM0ogKEICAgIDq0sOTUg"
+    ],
+    "/g/11z2g7wrvz": [
+      "CIABIhDRzEO4hGWpvu6HcVHpoXiD",
+      "CIABIhAd5j5xjc6y5jI78rFPFxhg",
+      "CIABIhBL8fu2Snl6Vb2lqcYNG3Ow",
+      "CIABIhCY5VZvSILVpwlSijZ6_vtg",
+      "CIABIhBATbdhIswE7-aLuhUyncOA",
+      "CIABIhAbXW_dPz3wSgvUg--gNdiN",
+      "CIABIhD96mwTDN4vJCrX_SYYaNUd",
+      "CIABIhAPgg2HhWfFGvDURAYb_8BS",
+      "CIABIhB2CzimmV4mYwWZj8aTzRL_",
+      "CIABIhBtSKBI6ZIWTAcqg0aSfNUH",
+      "CIABIhAf28rGdDll1Lwk6tEq8Irs"
+    ],
+    "/g/11g0g_2lp7": [
+      "CIABIhAvMpaIfBOVc0FmKc_zLxz8",
+      "CIABIhAdZjrWmRYvQj0avbgJA3GO",
+      "CIABIhArdvDGdiyF3dUlxELidjKs",
+      "CIABIhBURefDxmv_r29HeubzEYL1"
+    ],
+    "/g/11sff4blk7": [
+      "CIABIhC-gsbm8I5_pYuAoezHnHR6",
+      "CIABIhDsYTsbEH6XC2KAPcEaNTI6",
+      "CIABIhChVzuWKc4NLCTK3auUNUYM",
+      "CIABIhAo8pzx4YHoN10W6T6CFED9",
+      "CIABIhBzsU6lApYk_fYi9oyqG5Co",
+      "CIABIhDEh-FXUOXwfVJU7ybwwiGp",
+      "CIABIhC1ZW699k2z-GDO4Dz4iLQa",
+      "CIABIhDeIUALurcWZBBQTObMlqm0",
+      "CIABIhD0CkiKyByYJ3NqGeFEzXGo",
+      "CIABIhAJzNxf-ALbGnYFCQVVttGy",
+      "CIABIhDLMINHtQDUzWCBVK_HKcAB",
+      "CIABIhDweKb_Ljt-2dKFfSxRzaM-"
+    ],
+    "https://www.google.com/maps/place//data=!4m2!3m1!1s0x89c25883b190f37f:0x176e61d27c8c567a?authuser=-1&hl=en&gl=us": [
+      "CIABIhA6mK5uktcTGBI6HOd66dKb",
+      "CIABIhAIHq0s7tCsoe8UVqriP398",
+      "CIABIhAOLTMqeBnz-Evqyz-dBLz_",
+      "CIABIhARvxdXi49lcrmRlXzpWKDW",
+      "CIABIhATLEYAfl0iQUsUXmtkdCS5",
+      "CIABIhAowIB0DcTY4Mwf1ZxOttFv"
     ]
   }
 }
