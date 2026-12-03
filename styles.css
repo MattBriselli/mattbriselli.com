@@ -1459,8 +1459,25 @@
   .atlas-toolbar {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-    margin-block-end: 1.5rem;
+    gap: 0.38rem;
+    margin-block-end: 0.85rem;
+    scroll-margin-block-start: 4.5rem;
+
+    & .toolbar-group {
+      gap: 0.3rem;
+    }
+
+    & .toolbar-label {
+      font-size: 0.68rem;
+      margin-inline-end: 0.2rem;
+    }
+
+    & .filter-chip {
+      min-block-size: 1.65rem;
+      padding: 0.16rem 0.56rem;
+      font-size: 0.75rem;
+      line-height: 1.2;
+    }
   }
 
   .toolbar-group {

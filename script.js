@@ -248,7 +248,21 @@
     });
   }
 
-  if (isPageReload && savedScrollState) {
+  if (initialNormalizedHash === "#photos") {
+    const photosEl = document.getElementById("photos");
+    if (photosEl) {
+      navScrollLockUntil = performance.now() + 1200;
+      activeTrackedSection = "photos";
+      syncNavAndHash("photos", false);
+      const scrollPhotosToTop = () => {
+        if (userInteractedSinceLoad) return;
+        const topY = photosEl.getBoundingClientRect().top + window.scrollY - getHeaderOffset() - 8;
+        window.scrollTo({ top: Math.max(0, topY), behavior: "instant" });
+      };
+      scrollPhotosToTop();
+      requestAnimationFrame(scrollPhotosToTop);
+    }
+  } else if (isPageReload && savedScrollState) {
     try {
       if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     } catch {}
