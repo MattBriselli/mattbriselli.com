@@ -319,8 +319,16 @@ async function handleInboundSpamEmail(message, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === "www.mattbriselli.com") {
+    const isProdHost = url.hostname === "mattbriselli.com" || url.hostname === "www.mattbriselli.com";
+    if (
+      isProdHost &&
+      (url.hostname === "www.mattbriselli.com" ||
+        url.protocol === "http:" ||
+        url.pathname === "/index.html")
+    ) {
+      url.protocol = "https:";
       url.hostname = "mattbriselli.com";
+      if (url.pathname === "/index.html") url.pathname = "/";
       return Response.redirect(url.toString(), 301);
     }
 
