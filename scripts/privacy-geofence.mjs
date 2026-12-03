@@ -63,6 +63,9 @@ export function isNoisyOrPrivateVenueName(rawName = "") {
   if (/^[A-Z][a-z]+(\s+&\s+[A-Z][a-z]+)?[’']s\s+(Apt|Apartment|House|Home|Condo|Roof|Room|Pad|Basement|Backyard|Couch)\b/i.test(name)) {
     return true;
   }
+  if (/\bsex\s+dungeon\b/i.test(name)) {
+    return true;
+  }
   return false;
 }
 
