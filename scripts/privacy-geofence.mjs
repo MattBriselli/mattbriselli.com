@@ -25,6 +25,16 @@ export const DEFAULT_DENSITY_FACTOR = 0.9;
 export const PRIVATE_VENUE_RE =
   /\b(home|residential|apartments?|apts?|condos?|condominiums?|townhomes?|housing|dorm|dormitory|residence hall|fraternity|sorority|leasing|self storage|u-haul|public storage|extra space storage|office|coworking|tech startup|conference room|shuttle stop|google shuttle|google bus|rental car shuttle|shuttle transfer to|doctor|dentist|dermatolog|orthodon|chiropract|physical therapy|medical|hospital|urgent care|clinic|veterinar|pharmacy|walgreens|cvs|duane reade|rite aid|therapy|bank|credit union|atm|gym|fitness|equinox|planet fitness|yoga|post office|usps|ups store|fedex|laundromat|cleaners|dry clean|tailor|supermarket|grocery|key food|gristedes|morton williams|acme|giant|wawa|target|whole foods|trader joe|lowe's|home depot|hardware|parking|garage|liquor|beverage|pet supplies|mud bay|wine shop|dispensary|cannabis)\b/i;
 
+// Venues that should always render as a single visit (never repeat-visit badges or enlarged dots).
+export const SINGLE_VISIT_ONLY_RE =
+  /\b(dispensar\w*|cannabis|marijuana|pot\s*shop|mmj|thc|cbd|kush|recreational\s+pot|medical\s+marijuana|curaleaf|trulieve|medmen|zen\s*leaf|verilife|sunnyside|apothecarium|stiiizy|theory\s+wellness|native\s+roots|livwell|lightshade|uncle\s+ike|have\s+a\s+heart|green\s+solution|sea\+weed|the\s+flowery|housing\s+works\s+cannabis|the\s+travel\s+agency|conbud|torches\s+nyc|good\s+grades|charlie\s+fox|happy\s+munkey|culture\s+house|herbal\s+care|superfly)\b/i;
+
+export function shouldMaskRepeatVisits(name = "", category = "") {
+  const n = String(name || "");
+  if (/\bbeer\s+dispensary\b/i.test(n)) return false;
+  return SINGLE_VISIT_ONLY_RE.test(`${n} ${category || ""}`);
+}
+
 export function isNoisyOrPrivateVenueName(rawName = "") {
   const name = String(rawName || "").trim();
   if (!name) return true;

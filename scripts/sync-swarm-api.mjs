@@ -14,6 +14,7 @@ import {
   filterAndBlurPlace,
   getEmbargoCutoffMs,
   loadPrivacyConfig,
+  shouldMaskRepeatVisits,
   thinHomeZones
 } from "./privacy-geofence.mjs";
 
@@ -181,9 +182,10 @@ async function main() {
   let indexDirty = false;
 
   for (const [dedupeKey, rec] of venueAgg.entries()) {
-    // Strip repeat visit-frequency signals inside home zones so local routines never stand out.
-    const totalFetchedVisits = rec.inZone ? 1 : Math.max(1, rec.dates.length);
-    const effectiveFirstDate = rec.inZone ? "" : rec.firstDate;
+    // Strip repeat visit-frequency signals inside home zones or single-visit-only venues.
+    const maskRepeat = rec.inZone || shouldMaskRepeatVisits(rec.name, rec.category);
+    const totalFetchedVisits = maskRepeat ? 1 : Math.max(1, rec.dates.length);
+    const effectiveFirstDate = maskRepeat ? "" : rec.firstDate;
 
     if (photoByKey.has(dedupeKey)) {
       const { obj: p, inIndex } = photoByKey.get(dedupeKey);
@@ -192,7 +194,7 @@ async function main() {
         p.date = rec.lastDate;
         pChanged = true;
       }
-      if (rec.inZone) {
+      if (maskRepeat) {
         if (p.visitCount !== undefined) {
           delete p.visitCount;
           pChanged = true;
@@ -231,7 +233,7 @@ async function main() {
       let nextCount = prevCount;
       const nextCat = prevCat || rec.category;
 
-      if (rec.inZone) {
+      if (maskRepeat) {
         nextCount = 1;
         nextLast = rec.lastDate || prevLast;
         nextFirst = "";

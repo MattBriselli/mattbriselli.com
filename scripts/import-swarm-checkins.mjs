@@ -26,6 +26,7 @@ import {
   findMatchingZone,
   isTooRecent,
   loadPrivacyConfig,
+  shouldMaskRepeatVisits,
   thinHomeZones
 } from "./privacy-geofence.mjs";
 
@@ -433,8 +434,9 @@ for (const rec of unconfByVid.values()) {
 const newCheckinVenuesCount = newVenuesByNorm.size - unconfAddedVenues;
 const newTuples = [];
 for (const rec of newVenuesByNorm.values()) {
-  const count = rec.inZone ? 1 : Math.max(1, rec.count);
-  const firstDate = rec.inZone ? "" : rec.firstDate;
+  const maskRepeat = rec.inZone || shouldMaskRepeatVisits(rec.name, rec.category);
+  const count = maskRepeat ? 1 : Math.max(1, rec.count);
+  const firstDate = maskRepeat ? "" : rec.firstDate;
   const t = [rec.lat, rec.lng, rec.name, rec.location, 0, "", rec.lastDate || "", rec.category || ""];
   if (count > 1) {
     t.push(count);
@@ -496,8 +498,9 @@ for (const ph of photoItems) {
       ...(t[5] ? { caption: String(t[5]) } : {}),
       ...(ci.countryIso && ci.countryIso !== "US" ? { countryIso: ci.countryIso } : {})
     };
-    if (!ci.inZone && Number(t[8]) > 1) promoted.visitCount = Number(t[8]);
-    if (!ci.inZone && t[9]) promoted.firstDate = String(t[9]);
+    const maskRepeat = ci.inZone || shouldMaskRepeatVisits(promoted.name, t[7]);
+    if (!maskRepeat && Number(t[8]) > 1) promoted.visitCount = Number(t[8]);
+    if (!maskRepeat && t[9]) promoted.firstDate = String(t[9]);
     mapsPins.extraPins = [...(mapsPins.extraPins || []), promoted];
     // Update index so subsequent photos for the same venue attach to this extraPin!
     match.kind = "extra";

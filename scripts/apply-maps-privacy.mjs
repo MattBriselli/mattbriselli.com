@@ -12,6 +12,7 @@ import {
   isTooRecent,
   loadPrivacyConfig,
   PRIVATE_VENUE_RE,
+  shouldMaskRepeatVisits,
   thinHomeZones
 } from "./privacy-geofence.mjs";
 
@@ -106,6 +107,9 @@ function sanitizePlaceList(list) {
       } else if (matchedZone?.matchRegex && new RegExp(matchedZone.matchRegex, "i").test(copy.caption)) {
         delete copy.caption;
       }
+    } else if (shouldMaskRepeatVisits(cleanName, p.category)) {
+      delete copy.visitCount;
+      delete copy.firstDate;
     }
     out.push(compactPlaceForStorage(copy));
   }
@@ -145,8 +149,9 @@ for (const t of pins.mapOnlyPins || []) {
     matchedZone?.matchRegex && snippet && new RegExp(matchedZone.matchRegex, "i").test(snippet)
       ? ""
       : snippet;
-  const keepVisitCount = safe.inZone ? 1 : Number(visitCount) || 1;
-  const keepFirstDate = safe.inZone ? "" : firstDate;
+  const maskRepeat = safe.inZone || shouldMaskRepeatVisits(cleanName, category);
+  const keepVisitCount = maskRepeat ? 1 : Number(visitCount) || 1;
+  const keepFirstDate = maskRepeat ? "" : firstDate;
   const nextTuple = [safe.lat, safe.lng, cleanName, safe.location];
   if (rating || cleanSnip || visitDate || category || keepVisitCount > 1 || keepFirstDate) {
     nextTuple.push(rating || 0, cleanSnip || "");
