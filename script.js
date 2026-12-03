@@ -2132,6 +2132,38 @@
     return `${Math.abs(lat).toFixed(2)}°${ns}, ${Math.abs(lng).toFixed(2)}°${ew}`;
   }
 
+  const MAPS_CONTRIB_ID = "104641095422852249098";
+
+  function buildMapsPostUrl(place) {
+    const id = String(place?.id || "").trim();
+    // 1. Direct Google Maps review post permalink (Ci..., ChZ..., Chd...)
+    if (/^(Ci|ChZ|Chd)[A-Za-z0-9_-]{16,}$/.test(id)) {
+      const enc = encodeURIComponent(id);
+      return `https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1s${enc}!2m1!1s0x0:0x0!3m1!1s2@1:${enc}`;
+    }
+    // 2. Google Maps photo-post place URL containing a hex Feature ID (0x...:0x...)
+    const hexMatch = id.match(/!1s(0x[0-9a-f]+:0x[0-9a-f]+)/i);
+    if (hexMatch) {
+      const coords =
+        Number.isFinite(Number(place?.lat)) && Number.isFinite(Number(place?.lng))
+          ? `/@${Number(place.lat).toFixed(5)},${Number(place.lng).toFixed(5)},17z`
+          : "";
+      return `https://www.google.com/maps/contrib/${MAPS_CONTRIB_ID}/place/${hexMatch[1]}${coords}`;
+    }
+    // 3. Google Place ID (ChIJ...) -> Matt's contributor view for that place
+    if (/^ChIJ[A-Za-z0-9_-]{10,}$/.test(id)) {
+      return `https://www.google.com/maps/contrib/${MAPS_CONTRIB_ID}/place/${encodeURIComponent(id)}`;
+    }
+    // 4. Other Google Maps contributions (e.g. /g/...) -> Matt's contributor feed at those coords
+    if (!id.startsWith("swarm-") && Number.isFinite(Number(place?.lat)) && Number.isFinite(Number(place?.lng))) {
+      const tab = place?.rating ? "reviews" : "photos";
+      return `https://www.google.com/maps/contrib/${MAPS_CONTRIB_ID}/${tab}/@${Number(place.lat).toFixed(5)},${Number(place.lng).toFixed(5)},17z`;
+    }
+    // 5. Fallback for Swarm-origin pins
+    const q = encodeURIComponent(`${place?.name || ""} ${place?.location || ""}`.trim());
+    return `https://www.google.com/maps/search/?api=1&query=${q}`;
+  }
+
   function renderActiveSlide(shouldFly = false, localContext = null) {
     if (!filteredPlaces.length) return;
     const place = filteredPlaces[activePlaceIndex];
@@ -2193,9 +2225,9 @@
           ? `Photographed in ${place.location || place.name} (${place.date}).`
           : `Photographed on Google Maps in ${place.location || place.name}.`);
     }
+    const postMapsUrl = buildMapsPostUrl(place);
     if (mapsLinkEl) {
-      const q = encodeURIComponent(`${place.name} ${place.location}`);
-      mapsLinkEl.href = `https://www.google.com/maps/search/?api=1&query=${q}`;
+      mapsLinkEl.href = postMapsUrl;
     }
 
     if (thumbsEl) {
@@ -2227,13 +2259,13 @@
         });
 
         // We only ship the first 2 photos per place to keep the map data small,
-        // so link out to Google Maps for the rest.
+        // so link directly to Matt's Google Maps post/contribution for the rest.
         const moreLink = document.createElement("a");
         moreLink.className = "slide-thumb-more";
-        moreLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name} ${place.location || ""}`)}`;
+        moreLink.href = postMapsUrl;
         moreLink.target = "_blank";
         moreLink.rel = "noopener noreferrer";
-        moreLink.setAttribute("aria-label", `See more photos of ${place.name} in Google Maps (opens in new tab)`);
+        moreLink.setAttribute("aria-label", `See Matt's full post and more photos of ${place.name} in Google Maps (opens in new tab)`);
         moreLink.textContent = "More in Maps ↗";
         thumbsEl.appendChild(moreLink);
       }
