@@ -254,7 +254,7 @@
     outline-offset: 3px;
   }
 
-  :where(section, footer, #travel-goals, #projects, #letterboxd, #film-reviews, #film-lists)[tabindex="-1"]:focus {
+  :where(section, footer, #photos, #travel-goals, #projects, #letterboxd, #film-reviews, #film-lists)[tabindex="-1"]:focus {
     outline: none;
   }
 

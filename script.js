@@ -85,6 +85,7 @@
      ========================================================================== */
   const TRACKED_SECTION_IDS = ["map", "coder", "eclectic", "letterboxd", "contact"];
   const MAP_HASH_ALIASES = new Set(["#explorer"]);
+  const PHOTOS_HASH_ALIASES = new Set(["#photo", "#gallery"]);
   const MOVIE_HASH_ALIASES = new Set(["#movies", "#films", "#film-reviews", "#reviews"]);
   const LISTS_HASH_ALIASES = new Set(["#film-lists", "#lists", "#lb-lists-showcase"]);
   const SCROLL_STATE_KEY = "mlb_section_scroll_v1";
@@ -107,6 +108,7 @@
     if (!rawHash) return "";
     const lower = rawHash.toLowerCase();
     if (MAP_HASH_ALIASES.has(lower)) return "#map";
+    if (PHOTOS_HASH_ALIASES.has(lower)) return "#photos";
     if (MOVIE_HASH_ALIASES.has(lower)) return "#letterboxd";
     if (LISTS_HASH_ALIASES.has(lower)) return "#film-lists";
     return rawHash;
@@ -4269,6 +4271,9 @@
         const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         el.scrollIntoView({ behavior: reduced ? "instant" : "smooth", block: "start" });
       }
+    }
+    if (norm === "#photos" && !lensShowsPhotos()) {
+      setMapLens("photos");
     }
   });
   }
