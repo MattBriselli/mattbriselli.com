@@ -457,7 +457,7 @@
   let autoPlayTimer = null;
   let viewportSyncTimer = null;
 
-  // Focused Map Lenses: "photos" | "flights" | "atlas" | "all" | "static"
+  // Focused Map Lenses: "photos" | "flights" | "atlas" | "all"
   let activeLens = "photos";
 
   const isCoarseMapPointer =
@@ -1181,7 +1181,6 @@
       vpWrapEl.hidden = !lensShowsPhotos();
     }
     if (!legendEl) return;
-    legendEl.hidden = activeLens === "static";
     const totalDispatches = allRawPlaces.length || 348;
     const extraReviewedDots = mapOnlyPins.length + (mapsData?.heatmapClusters?.length || 0);
     const totalDots = totalDispatches + extraReviewedDots;
@@ -2268,21 +2267,7 @@
     renderActiveSlide(shouldFly, localContext);
   }
 
-  // Wire toolbar buttons (works on both Interactive Leaflet Map and 39-Country Static Map!)
-  const STATIC_PRESETS = {
-    world: { fx: 0.5, fy: 0.5, scale: 1 },
-    nyc: { fx: 0.275, fy: 0.355, scale: 3.4 },
-    west: { fx: 0.165, fy: 0.34, scale: 3.1 },
-    us50: { fx: 0.215, fy: 0.355, scale: 2.3 },
-    "central-asia": { fx: 0.675, fy: 0.35, scale: 3.2 },
-    canada: { fx: 0.215, fy: 0.235, scale: 2.3 },
-    "europe-apac": { fx: 0.64, fy: 0.36, scale: 1.85 }
-  };
-
-  let smScale = 1;
-  let smTx = 0;
-  let smTy = 0;
-
+  // Wire toolbar buttons
   document.querySelectorAll("[data-region-preset]").forEach((btn) => {
     btn.addEventListener("click", () => {
       stopAutoPlay();
@@ -2292,14 +2277,10 @@
         other.setAttribute("aria-pressed", String(other === btn));
       });
       btn.scrollIntoView({ block: "nearest", inline: "nearest", container: "nearest" });
-      if (activeLens === "static") {
-        focusStaticPreset(key);
-      } else {
-        if (key === "canada" && activeLens === "photos") {
-          setMapLens("atlas");
-        }
-        map.flyTo([preset.lat, preset.lng], preset.zoom, { duration: 0.95 });
+      if (key === "canada" && activeLens === "photos") {
+        setMapLens("atlas");
       }
+      map.flyTo([preset.lat, preset.lng], preset.zoom, { duration: 0.95 });
       if (statusLineEl) statusLineEl.textContent = preset.label;
     });
   });
@@ -2356,143 +2337,12 @@
   const zoomOutBtn = document.getElementById("map-zoom-out");
   const locateBtn = document.getElementById("map-locate-btn");
   const resetBtn = document.getElementById("map-reset-btn");
-  const mapCanvasWrap = document.getElementById("map-canvas-wrap");
-  const staticMapWrap = document.getElementById("static-countries-map-wrap");
-  const staticViewport = document.getElementById("static-map-viewport");
-  const staticImg = document.getElementById("static-countries-img");
-
-  function clampStaticTransform() {
-    if (!staticViewport) return;
-    const vw = staticViewport.clientWidth || 600;
-    const vh = staticViewport.clientHeight || 432;
-    if (smScale <= 1.01) {
-      smScale = 1;
-      smTx = 0;
-      smTy = 0;
-      return;
-    }
-    const minTx = vw * (1 - smScale);
-    const minTy = vh * (1 - smScale);
-    smTx = Math.min(0, Math.max(minTx, smTx));
-    smTy = Math.min(0, Math.max(minTy, smTy));
-  }
-
-  function applyStaticTransform(animate = false) {
-    if (!staticImg) return;
-    clampStaticTransform();
-    staticImg.style.transition = animate ? "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
-    staticImg.style.transform = `translate(${smTx}px, ${smTy}px) scale(${smScale})`;
-  }
-
-  function zoomStaticAt(factor, cx, cy, animate = true) {
-    if (!staticViewport) return;
-    const nextScale = Math.min(7, Math.max(1, smScale * factor));
-    const ratio = nextScale / smScale;
-    smTx = cx - (cx - smTx) * ratio;
-    smTy = cy - (cy - smTy) * ratio;
-    smScale = nextScale;
-    applyStaticTransform(animate);
-  }
-
-  function focusStaticPreset(key) {
-    if (!staticViewport) return;
-    const p = STATIC_PRESETS[key] || STATIC_PRESETS.world;
-    const vw = staticViewport.clientWidth || 600;
-    const vh = staticViewport.clientHeight || 432;
-    smScale = p.scale;
-    smTx = vw / 2 - p.fx * vw * smScale;
-    smTy = vh / 2 - p.fy * vh * smScale;
-    applyStaticTransform(true);
-  }
-
-  if (staticViewport) {
-    staticViewport.addEventListener(
-      "wheel",
-      (e) => {
-        e.preventDefault();
-        const rect = staticViewport.getBoundingClientRect();
-        const cx = e.clientX - rect.left;
-        const cy = e.clientY - rect.top;
-        const factor = e.deltaY < 0 ? 1.22 : 1 / 1.22;
-        zoomStaticAt(factor, cx, cy, false);
-      },
-      { passive: false }
-    );
-
-    staticViewport.addEventListener("dblclick", (e) => {
-      const rect = staticViewport.getBoundingClientRect();
-      const cx = e.clientX - rect.left;
-      const cy = e.clientY - rect.top;
-      if (smScale >= 4) {
-        smScale = 1;
-        smTx = 0;
-        smTy = 0;
-        applyStaticTransform(true);
-      } else {
-        zoomStaticAt(1.8, cx, cy, true);
-      }
-    });
-
-    let dragging = false;
-    let startX = 0;
-    let startY = 0;
-    let originTx = 0;
-    let originTy = 0;
-
-    staticViewport.addEventListener("pointerdown", (e) => {
-      dragging = true;
-      startX = e.clientX;
-      startY = e.clientY;
-      originTx = smTx;
-      originTy = smTy;
-      staticViewport.setPointerCapture(e.pointerId);
-    });
-
-    staticViewport.addEventListener("pointermove", (e) => {
-      if (!dragging) return;
-      smTx = originTx + (e.clientX - startX);
-      smTy = originTy + (e.clientY - startY);
-      applyStaticTransform(false);
-    });
-
-    const endDrag = (e) => {
-      if (!dragging) return;
-      dragging = false;
-      try {
-        staticViewport.releasePointerCapture(e.pointerId);
-      } catch {}
-    };
-    staticViewport.addEventListener("pointerup", endDrag);
-    staticViewport.addEventListener("pointercancel", endDrag);
-
-    staticViewport.addEventListener("keydown", (e) => {
-      const step = 48;
-      if (e.key === "+" || e.key === "=") {
-        e.preventDefault();
-        zoomStaticAt(1.35, staticViewport.clientWidth / 2, staticViewport.clientHeight / 2, true);
-      } else if (e.key === "-" || e.key === "_") {
-        e.preventDefault();
-        zoomStaticAt(1 / 1.35, staticViewport.clientWidth / 2, staticViewport.clientHeight / 2, true);
-      } else if (e.key === "0") {
-        e.preventDefault();
-        focusStaticPreset("world");
-      } else if (smScale > 1 && ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key)) {
-        e.preventDefault();
-        if (e.key === "ArrowLeft") smTx += step;
-        if (e.key === "ArrowRight") smTx -= step;
-        if (e.key === "ArrowUp") smTy += step;
-        if (e.key === "ArrowDown") smTy -= step;
-        applyStaticTransform(false);
-      }
-    });
-  }
 
   const LENS_DESCRIPTIONS = {
     photos: "Drag to pan · Scroll or + / − to zoom · Keys: ← / → slides, V next in view · Click any dot to explore",
     flights: "Flighty log: 173 completed flights · 314,804 miles (12.6× Earth) across 83 airports",
     atlas: "Visited Atlas: 39/199 countries · 50/50 US states · 8/13 Canadian provinces + overland drive",
-    all: "All layers active: 10,700+ photo & visited-place pins, 173 Flighty routes, visited choropleth & Trans-Canada drive",
-    static: "MapChart reference export · Scroll or use + / − to zoom, drag to pan"
+    all: "All layers active: 15,500+ photo & visited-place pins, 173 Flighty routes, visited choropleth & Trans-Canada drive"
   };
 
   const mapLensToolbar = document.getElementById("map-lens-toolbar");
@@ -2543,7 +2393,6 @@
 
   function setMapLens(lens, fromToolbarClick = false) {
     activeLens = lens;
-    const isStatic = lens === "static";
     let activeBtn = null;
     document.querySelectorAll("[data-map-lens]").forEach((btn) => {
       const isMatch = btn.getAttribute("data-map-lens") === lens;
@@ -2560,16 +2409,8 @@
     if (!lensShowsPhotos()) {
       map.closePopup();
     }
-    if (mapCanvasWrap) mapCanvasWrap.hidden = isStatic;
-    if (staticMapWrap) staticMapWrap.hidden = !isStatic;
-    if (isStatic) {
-      syncPanePointerEvents();
-      applyStaticTransform(false);
-      updateLegendForLens();
-    } else {
-      map.invalidateSize();
-      syncMapTheme();
-    }
+    map.invalidateSize();
+    syncMapTheme();
     if (statusLineEl) {
       statusLineEl.textContent = LENS_DESCRIPTIONS[lens] || LENS_DESCRIPTIONS.photos;
     }
@@ -2654,7 +2495,6 @@
     ) {
       return;
     }
-    if (target === staticViewport && smScale > 1) return;
 
     const explorerSec = document.getElementById("map");
     const atlasEl = document.getElementById("atlas");
@@ -2737,21 +2577,13 @@
   if (zoomInBtn) {
     zoomInBtn.addEventListener("click", () => {
       stopAutoPlay();
-      if (activeLens === "static" && staticViewport) {
-        zoomStaticAt(1.45, staticViewport.clientWidth / 2, staticViewport.clientHeight / 2, true);
-      } else {
-        map.zoomIn();
-      }
+      map.zoomIn();
     });
   }
   if (zoomOutBtn) {
     zoomOutBtn.addEventListener("click", () => {
       stopAutoPlay();
-      if (activeLens === "static" && staticViewport) {
-        zoomStaticAt(1 / 1.45, staticViewport.clientWidth / 2, staticViewport.clientHeight / 2, true);
-      } else {
-        map.zoomOut();
-      }
+      map.zoomOut();
     });
   }
   if (locateBtn) {
@@ -2764,10 +2596,6 @@
       if (!("geolocation" in navigator)) {
         if (statusLineEl) statusLineEl.textContent = "Current location is unavailable in this browser.";
         return;
-      }
-
-      if (activeLens === "static") {
-        setMapLens("photos");
       }
 
       isLocating = true;
@@ -2833,11 +2661,7 @@
     resetBtn.addEventListener("click", () => {
       stopAutoPlay();
       const p = REGION_PRESETS.world;
-      if (activeLens === "static") {
-        focusStaticPreset("world");
-      } else {
-        map.flyTo([p.lat, p.lng], p.zoom, { duration: 0.9 });
-      }
+      map.flyTo([p.lat, p.lng], p.zoom, { duration: 0.9 });
       if (statusLineEl) statusLineEl.textContent = p.label;
     });
   }

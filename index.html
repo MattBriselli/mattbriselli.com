@@ -446,7 +446,7 @@
 
       <!-- Dual Interactive Stage: World Map Lenses + Synced Photo Slideshow -->
       <div id="atlas" class="atlas-workbench">
-        <!-- Left: Multi-Lens Interactive Atlas (Photo Thumbnails · Flighty Arcs · Visited Choropleth · MapChart) -->
+        <!-- Left: Multi-Lens Interactive Atlas (Photo Thumbnails · Flighty Arcs · Visited Choropleth) -->
         <div class="map-stage-card">
           <div class="map-stage-header">
             <div class="map-lens-toolbar" id="map-lens-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Map display lens">
@@ -454,7 +454,6 @@
               <button type="button" class="map-ctrl-btn" data-map-lens="flights" id="lens-flights-btn" aria-pressed="false">✈️ Flights (173)</button>
               <button type="button" class="map-ctrl-btn" data-map-lens="atlas" id="lens-atlas-btn" aria-pressed="false">🌍 Visited Atlas</button>
               <button type="button" class="map-ctrl-btn" data-map-lens="all" id="lens-all-btn" aria-pressed="false">✨ All Layers</button>
-              <button type="button" class="map-ctrl-btn" data-map-lens="static" id="lens-static-btn" aria-pressed="false">🗺️ MapChart</button>
             </div>
             <p class="map-stage-subtitle" id="map-status-line" role="status" aria-live="polite">Drag to pan · Scroll or use + / − to zoom · Click any glowing dot to view photos</p>
           </div>
@@ -463,29 +462,6 @@
             <div class="map-canvas-wrap" id="map-canvas-wrap">
               <div id="leaflet-world-map" class="leaflet-world-map" role="application" aria-label="Interactive world map of Matt Briselli's photographed places, Flighty flight routes, and visited countries, US states, and Canadian provinces"></div>
             </div>
-
-            <figure class="static-countries-map-wrap" id="static-countries-map-wrap" hidden>
-              <div
-                class="static-map-viewport"
-                id="static-map-viewport"
-                tabindex="0"
-                role="application"
-                aria-label="Zoomable and pannable map of all 39 countries and 50 US states visited. Drag or use arrow keys to pan, scroll or use plus and minus buttons to zoom."
-              >
-                <img
-                  id="static-countries-img"
-                  src="countries-visited-map.png"
-                  alt="World map highlighting all 39 countries, 8 Canadian provinces and territories, and all 50 US states visited by Matt Briselli"
-                  width="2400"
-                  height="1264"
-                  draggable="false"
-                  loading="lazy"
-                >
-              </div>
-              <figcaption class="static-map-caption">
-                All 39 countries, all 50 US states &amp; 8 Canadian provinces/territories · Scroll, double-click, or use + / − to zoom; drag to pan
-              </figcaption>
-            </figure>
 
             <div class="map-zoom-toolbar" id="map-zoom-toolbar" role="toolbar" aria-orientation="vertical" focusgroup="toolbar wrap block" aria-label="Map zoom and location controls">
               <button type="button" class="map-zoom-btn" id="map-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>

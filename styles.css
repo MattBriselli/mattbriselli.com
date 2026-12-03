@@ -1705,55 +1705,6 @@
     display: none !important;
   }
 
-  .static-countries-map-wrap {
-    margin: 0;
-    background-color: #b7c0c7;
-
-    &[hidden] {
-      display: none !important;
-    }
-  }
-
-  .static-map-viewport {
-    position: relative;
-    inline-size: 100%;
-    block-size: 30.5rem;
-    overflow: hidden;
-    cursor: grab;
-    user-select: none;
-    touch-action: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    @media (max-width: 46rem) {
-      block-size: 22.5rem;
-    }
-
-    &:active {
-      cursor: grabbing;
-    }
-
-    & img {
-      display: block;
-      inline-size: 100%;
-      block-size: 100%;
-      object-fit: contain;
-      transform-origin: 0 0;
-      will-change: transform;
-      pointer-events: none;
-    }
-  }
-
-  .static-map-caption {
-    padding: 0.55rem 1.15rem;
-    background-color: var(--bg-surface);
-    border-block-start: 1px solid var(--border-subtle);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-  }
-
   .map-stage-subtitle {
     font-size: 0.79rem;
     color: var(--text-muted);

@@ -22,8 +22,7 @@ const rootFiles = [
   "favicon-32.png",
   "apple-touch-icon.png",
   "og-image.png",
-  "matt-briselli.jpg",
-  "countries-visited-map.png"
+  "matt-briselli.jpg"
 ];
 
 for (const file of rootFiles) {
