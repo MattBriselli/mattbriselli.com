@@ -1017,38 +1017,109 @@
     }
   }
 
-  // Region + Era stratified interleave so consecutive slides rotate across continents AND years
-  function buildBalancedDeck(items) {
+  // Rolling seen-place memory (persisted across visits so returning visitors see fresh photos first)
+  const SEEN_STORAGE_KEY = "mb_seen_places_v1";
+  const SEEN_MAX = 500;
+  const sessionSeenIds = new Set();
+  const persistedSeenOrder = (() => {
+    try {
+      const raw = window.localStorage?.getItem(SEEN_STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed.filter((id) => typeof id === "string" && id) : [];
+    } catch {
+      return [];
+    }
+  })();
+  const persistedSeenSet = new Set(persistedSeenOrder);
+
+  function markPlaceSeen(placeId) {
+    if (!placeId) return;
+    sessionSeenIds.add(placeId);
+    if (!persistedSeenSet.has(placeId)) {
+      persistedSeenSet.add(placeId);
+      persistedSeenOrder.push(placeId);
+      while (persistedSeenOrder.length > SEEN_MAX) {
+        const oldest = persistedSeenOrder.shift();
+        persistedSeenSet.delete(oldest);
+      }
+      try {
+        window.localStorage?.setItem(SEEN_STORAGE_KEY, JSON.stringify(persistedSeenOrder));
+      } catch {}
+    }
+  }
+
+  function getGeoBucketKey(item) {
+    const iso = String(item?.countryIso || "").toUpperCase();
+    if (iso && iso !== "US") return `intl:${iso}`;
+    if (item?.region === "international" || item?.region === "central-asia" || item?.tag === "international") {
+      const parts = String(item?.location || "").split(",").map((s) => s.trim()).filter(Boolean);
+      const tail = parts[parts.length - 1] || "intl";
+      return `intl:${tail.toLowerCase()}`;
+    }
+    const loc = String(item?.location || "");
+    const stateMatch = loc.match(/,\s*([A-Z]{2})(?:\s+\d{5})?(?:,\s*USA?)?$/);
+    if (stateMatch) return `us:${stateMatch[1]}`;
+    return `us:${item?.tag || item?.region || "other"}`;
+  }
+
+  // Sub-linear proportional weighted sampling with anti-clumping cooldown so consecutive
+  // slides rotate across countries/states without over-representing tiny buckets.
+  function interleaveDiverse(items) {
+    if (items.length <= 2) return shuffleArray(items);
     const buckets = new Map();
     for (const item of items) {
-      const year = item.date ? item.date.slice(0, 4) : "classic";
-      const geo =
-        item.region === "international" || item.region === "central-asia"
-          ? "intl"
-          : item.region === "canada"
-            ? "canada"
-            : item.region === "west-coast"
-              ? "west"
-              : item.tag === "nyc"
-                ? `nyc-${year >= "2026" ? "recent" : "archive"}`
-                : "us";
-      const key = `${geo}|${year >= "2025" ? "recent" : "archive"}`;
+      const key = getGeoBucketKey(item);
       if (!buckets.has(key)) buckets.set(key, []);
       buckets.get(key).push(item);
     }
-    const queues = shuffleArray([...buckets.values()]).map((group) => shuffleArray(group));
+    const queues = [];
+    for (const [key, group] of buckets.entries()) {
+      queues.push({ key, items: shuffleArray(group) });
+    }
+
     const result = [];
-    let added = true;
-    while (added) {
-      added = false;
-      for (const q of queues) {
-        if (q.length) {
-          result.push(q.shift());
-          added = true;
+    const recentKeys = [];
+    while (result.length < items.length) {
+      const nonEmpty = queues.filter((q) => q.items.length > 0);
+      let eligible = nonEmpty.filter((q) => !recentKeys.includes(q.key));
+      if (!eligible.length && recentKeys.length > 1) {
+        eligible = nonEmpty.filter((q) => q.key !== recentKeys[recentKeys.length - 1]);
+      }
+      if (!eligible.length) eligible = nonEmpty;
+
+      let totalWeight = 0;
+      const weights = eligible.map((q) => {
+        const w = Math.sqrt(q.items.length);
+        totalWeight += w;
+        return w;
+      });
+      let r = Math.random() * totalWeight;
+      let chosen = eligible[eligible.length - 1];
+      for (let i = 0; i < eligible.length; i++) {
+        r -= weights[i];
+        if (r <= 0) {
+          chosen = eligible[i];
+          break;
         }
       }
+      result.push(chosen.items.pop());
+      recentKeys.push(chosen.key);
+      if (recentKeys.length > 3) recentKeys.shift();
     }
     return result;
+  }
+
+  // Unseen-first, geographically diverse deck builder
+  function buildBalancedDeck(items) {
+    if (!items.length) return [];
+    const unseen = [];
+    const seen = [];
+    for (const item of items) {
+      if (item?.id && persistedSeenSet.has(item.id)) seen.push(item);
+      else unseen.push(item);
+    }
+    if (!unseen.length) return interleaveDiverse(seen);
+    return [...interleaveDiverse(unseen), ...interleaveDiverse(seen)];
   }
 
   function getCountryStyle(feature) {
@@ -2167,6 +2238,7 @@
   function renderActiveSlide(shouldFly = false, localContext = null) {
     if (!filteredPlaces.length) return;
     const place = filteredPlaces[activePlaceIndex];
+    markPlaceSeen(place.id);
     const photos = place.photos || [];
     const mainPhoto = photos[activePhotoIndex] || photos[0] || "";
 
@@ -2345,7 +2417,7 @@
       filteredPlaces =
         filter === "all"
           ? buildBalancedDeck(allRawPlaces)
-          : shuffleArray(allRawPlaces.filter((p) => p.tag === filter));
+          : buildBalancedDeck(allRawPlaces.filter((p) => p.tag === filter));
       activePlaceIndex = 0;
       const firstPlace = filteredPlaces[0];
       const firstPhotos = firstPlace?.photos || [];
@@ -2468,10 +2540,23 @@
       if (filteredPlaces.length <= 1) return;
       stopAutoPlay();
       if (!lensShowsPhotos()) setMapLens("photos");
-      let nextIdx = activePlaceIndex;
-      while (nextIdx === activePlaceIndex) {
-        nextIdx = Math.floor(Math.random() * filteredPlaces.length);
+      // Prefer slides unseen across visits, then unseen in this session, before ever repeating
+      const freshIndices = [];
+      const sessionUnseenIndices = [];
+      for (let i = 0; i < filteredPlaces.length; i++) {
+        if (i === activePlaceIndex) continue;
+        const pid = filteredPlaces[i]?.id;
+        if (!pid || !sessionSeenIds.has(pid)) {
+          sessionUnseenIndices.push(i);
+          if (!pid || !persistedSeenSet.has(pid)) freshIndices.push(i);
+        }
       }
+      const pool = freshIndices.length
+        ? freshIndices
+        : sessionUnseenIndices.length
+          ? sessionUnseenIndices
+          : filteredPlaces.map((_, i) => i).filter((i) => i !== activePlaceIndex);
+      const nextIdx = pool[Math.floor(Math.random() * pool.length)];
       selectPlace(nextIdx, true, true);
     });
   }
@@ -2820,14 +2905,22 @@
             }
           }
           if (uniqueExtra.length) {
+            const currentPlace = filteredPlaces[activePlaceIndex] || null;
             allRawPlaces = allRawPlaces.concat(uniqueExtra);
-            const matchingExtra =
+            const fullPool =
               currentSlideFilter === "all"
-                ? buildBalancedDeck(uniqueExtra)
-                : shuffleArray(uniqueExtra.filter((p) => p.tag === currentSlideFilter));
+                ? allRawPlaces
+                : allRawPlaces.filter((p) => p.tag === currentSlideFilter);
 
-            if (matchingExtra.length) {
-              filteredPlaces = filteredPlaces.concat(matchingExtra);
+            // Keep the currently visible slide anchored at index 0 (zero flicker) and
+            // interleave the entire 3,000+ photo archive immediately behind it.
+            if (currentPlace && fullPool.some((p) => p.id === currentPlace.id)) {
+              const rest = fullPool.filter((p) => p.id !== currentPlace.id);
+              filteredPlaces = [currentPlace, ...buildBalancedDeck(rest)];
+              activePlaceIndex = 0;
+            } else {
+              filteredPlaces = buildBalancedDeck(fullPool);
+              activePlaceIndex = 0;
             }
           }
 
