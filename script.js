@@ -2462,7 +2462,7 @@
     photos: "Drag to pan · Scroll or + / − to zoom · Keys: ← / → slides, V next in view · Click any dot to explore",
     flights: "Flighty log: 173 completed flights · 314,804 miles (12.6× Earth) across 83 airports",
     atlas: "Visited Atlas: 39/199 countries · 50/50 US states · 8/13 Canadian provinces + overland drive",
-    all: "All layers active: 15,500+ photo & visited-place pins, 173 Flighty routes, visited choropleth & Trans-Canada drive"
+    all: "All layers active: 14,600+ photo & visited-place pins, 173 Flighty routes, visited choropleth & Trans-Canada drive"
   };
 
   const mapLensToolbar = document.getElementById("map-lens-toolbar");
@@ -4272,6 +4272,7 @@
         })
         .catch(() => {});
     });
+  }
 
   window.addEventListener("hashchange", () => {
     const norm = normalizeDeepHash(window.location.hash);
@@ -4290,5 +4291,4 @@
       setMapLens("photos");
     }
   });
-  }
 })();

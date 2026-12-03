@@ -483,15 +483,18 @@ for (const ph of photoItems) {
   } else if (match && match.kind === "tuple" && !promotedTupleIndices.has(match.idx)) {
     const t = match.obj;
     promotedTupleIndices.add(match.idx);
+    const isIntl = Boolean(ci.countryIso && ci.countryIso !== "US");
+    const locStr = String(t[3] || ci.location);
+    const isNyc = !isIntl && /\b(new york|manhattan|brooklyn|queens|bronx|staten island),?\s*ny\b/i.test(locStr);
     const promoted = {
       id: `swarm-${ph.id}`,
       name: String(t[2] || ci.name),
-      location: String(t[3] || ci.location),
-      region: ci.countryIso && ci.countryIso !== "US" ? "international" : "us",
+      location: locStr,
+      region: isIntl ? "international" : "us",
       category: t[7] ? `${t[7]} · Swarm` : "Swarm Photo",
       lat: Number(t[0]),
       lng: Number(t[1]),
-      tag: ci.countryIso && ci.countryIso !== "US" ? "international" : "us",
+      tag: isIntl ? "international" : isNyc ? "nyc" : "us-50",
       photos: [photoUrl],
       date: String(t[6] || ci.date || ""),
       ...(t[4] ? { rating: Number(t[4]) } : {}),

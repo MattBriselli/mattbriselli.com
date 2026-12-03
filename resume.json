@@ -228,7 +228,7 @@
     {
       "name": "Personal Atlas & Film Archive (mattbriselli.com)",
       "url": "https://github.com/MattBriselli/mattbriselli.com",
-      "description": "Zero-framework personal website on Cloudflare Workers Static Assets featuring a 10,796-pin privacy-geofenced HTML5 Canvas world atlas (Google Maps, Flighty & Swarm with automated 7-day embargo), 1,422 cached Letterboxd reviews, 12 curated 2:3 poster lists, llms.txt / resume.json agent feeds, Cloudflare edge WAF rules, synthetic uptime/latency probes, and real-user web analytics."
+      "description": "Zero-framework personal website on Cloudflare Workers Static Assets featuring a 14,601-pin privacy-geofenced HTML5 Canvas world atlas (Google Maps, Flighty & Swarm with automated 7-day embargo), 1,426+ cached Letterboxd reviews, 12 curated 2:3 poster lists, llms.txt / resume.json agent feeds, Cloudflare edge WAF rules, synthetic uptime/latency probes, and real-user web analytics."
     }
   ]
 }
