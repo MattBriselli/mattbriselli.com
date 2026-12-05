@@ -53,6 +53,30 @@
   <script src="vendor/leaflet.js" defer></script>
   <script src="script.js" defer></script>
 
+  <!-- Guarded Cloudflare Web Analytics (human-only, production hostname) -->
+  <script>
+    (function () {
+      try {
+        if (
+          navigator.webdriver === true ||
+          localStorage.getItem("ignore_analytics") === "1" ||
+          location.hostname !== "mattbriselli.com"
+        ) {
+          return;
+        }
+      } catch {
+        if (navigator.webdriver === true || location.hostname !== "mattbriselli.com") {
+          return;
+        }
+      }
+      var s = document.createElement("script");
+      s.defer = true;
+      s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      s.setAttribute("data-cf-beacon", '{"token":"825b1c708b294a50932def49b39995df"}');
+      document.head.appendChild(s);
+    })();
+  </script>
+
   <!-- Schema.org JSON-LD Structured Data for Search Engines & AI Agents -->
   <script type="application/ld+json">
   {
@@ -795,10 +819,10 @@
             </a>
           </h4>
           <p>
-            Full-stack and static web platform built and maintained for my mom, violist Carol Briselli, and her Greater Philadelphia ensemble—with a 700+ piece interactive repertoire explorer, live availability inquiry pipeline, Schema.org graph, and <code>llms.txt</code> feeds, backed by 5-minute synthetic uptime, SSL, and domain-expiry monitoring plus Cloudflare edge WAF protection.
+            Static-first Cloudflare Workers platform (EJS) built and maintained for my mom, violist Carol Briselli, and her Greater Philadelphia ensemble—with a 700+ piece interactive repertoire explorer, live availability inquiry pipeline, Schema.org graph, and <code>llms.txt</code> feeds, backed by 5-minute synthetic uptime, SSL, and domain-expiry monitoring plus Cloudflare edge WAF protection.
           </p>
           <ul class="tag-list" role="list" aria-label="Arioso String Quartet stack">
-            <li>Node &amp; Express</li>
+            <li>Cloudflare Workers &amp; EJS</li>
             <li>Cloudflare &amp; Edge WAF</li>
             <li>SEO &amp; llms.txt</li>
           </ul>
@@ -816,7 +840,7 @@
             </a>
           </h4>
           <p>
-            Fast-food &amp; limited-edition snack publication covering 168 brands across 29 live feeds with a dedicated <code>/live</code> wire &amp; RSS feed, original editorial dispatches, automated <em>Weekly Polls</em> &amp; <em>Hall of Champions</em> (<code>/polls</code>), real-time D1 click-tracked <em>Trending Now</em> engine, and a rotating <em>Specials On Now</em> board (Crumbl, PopUp Bagels, Insomnia Cookies, Krispy Kreme, Trader Joe’s &amp; more) with live reactions and Google-verified comments—built with Next.js 15, React 19, and Tailwind CSS v4 on Cloudflare Workers + D1 + Workers AI + Cron Triggers, monitored by 5-minute synthetic endpoint probes and feed-freshness watchdogs alongside direct official Instagram, Threads, and Bluesky API publishing, <em>The Weekly Bite</em> newsletter, and <code>llms.txt</code> / <code>llms-full.txt</code> agent feeds.
+            Fast-food &amp; limited-edition snack publication covering 168 brands across 29 live feeds with a dedicated <code>/live</code> wire &amp; RSS feed, original editorial dispatches with Originals upvoting, automated <em>Weekly Polls</em> &amp; <em>Hall of Champions</em> (<code>/polls</code>), real-time D1 click-tracked <em>Trending Now</em> engine, and a rotating <em>Specials On Now</em> board (Crumbl, PopUp Bagels, Insomnia Cookies, Krispy Kreme, Trader Joe’s &amp; more) with pseudonymized reader accounts, live reactions, and Google-verified comments—built with Next.js 15, React 19, and Tailwind CSS v4 on Cloudflare Workers + D1 + Workers AI + Cron Triggers, monitored by 5-minute synthetic endpoint probes and feed-freshness watchdogs alongside direct official Instagram, Threads, and Bluesky API publishing, <em>The Weekly Bite</em> newsletter, and <code>llms.txt</code> / <code>llms-full.txt</code> agent feeds.
           </p>
           <ul class="tag-list" role="list" aria-label="Eat Brand Bite stack">
             <li>Next.js 15 &amp; React 19</li>
@@ -837,12 +861,12 @@
             </a>
           </h4>
           <p>
-            Mobile Klondike Solitaire built with React Native (Fabric) and Expo featuring a custom heuristic deal solver guaranteeing 100%-solvable winning hands, deterministic daily challenges, and a 52-card persistent animation engine with concurrent flight arcs, 3D flips, and spring snap-back.
+            Ad-free v1.0 Klondike Solitaire launched for iOS and Android on a shared React Native (Fabric) + Expo studio monorepo (<code>core</code>, <code>card-kit</code>, <code>monetization</code>, <code>multiplayer</code>), featuring a custom heuristic deal solver guaranteeing 100%-solvable winning hands, deterministic daily challenges, and a 52-card persistent animation engine with concurrent flight arcs, 3D flips, and spring snap-back.
           </p>
           <ul class="tag-list" role="list" aria-label="GamerBoy Solitaire stack">
-            <li>React Native &amp; Expo</li>
-            <li>Heuristic Solver</li>
-            <li>60fps Card Physics</li>
+            <li>React Native Studio Monorepo</li>
+            <li>Ad-Free v1.0 (iOS &amp; Android)</li>
+            <li>Heuristic Solver &amp; 60fps Physics</li>
           </ul>
         </li>
 
