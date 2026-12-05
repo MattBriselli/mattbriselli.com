@@ -70,7 +70,7 @@
       "countriesVisited": 39,
       "usStatesVisited": 50,
       "canadianProvincesAndTerritoriesVisited": 8,
-      "interactiveMapPins": 10796,
+      "interactiveMapPins": 14600,
       "flightsLogged": 173,
       "milesFlown": 314804,
       "uniqueAirports": 83,
@@ -218,12 +218,12 @@
     {
       "name": "Eat Brand Bite",
       "url": "https://eatbrandbite.com",
-      "description": "Fast-food & limited-edition snack publication covering 168 brands across 29 live feeds with a dedicated /live wire & RSS feed, original editorial dispatches with Originals upvoting, automated Weekly Polls & Hall of Champions (/polls), a real-time Trending engine blending cross-source buzz with D1 card-click tracking, and a weekly rotating Specials On Now board (Crumbl, PopUp Bagels, Insomnia Cookies, Krispy Kreme, Trader Joe's & more) with pseudonymized reader accounts, built with Next.js 15, React 19, Tailwind CSS v4, and a Cloudflare Workers + D1 + Workers AI + Cron Triggers stack (live reactions, click tracking, polls & Google-verified comments), monitored by 5-minute synthetic endpoint probes and automated feed-freshness watchdogs alongside direct official Bluesky/Instagram/Threads API publishing, The Weekly Bite newsletter, and llms.txt / llms-full.txt agent feeds."
+      "description": "Fast-food & limited-edition snack publication covering 168 brands across 29 live feeds with a dedicated /live wire & RSS feed, original editorial dispatches & The Daily Bite roundups, a 10-brand / 141-item /trackers Menu Trackers hub with R2 WebP photography, dedicated /deals and automated Weekly Polls & Hall of Champions (/polls), shareable /taste Profiles & Taste Twin matching, cross-device D1 Flavor Watchlist drop alerts, real-time bot-filtered D1 Trending Now engine, and a rotating Specials On Now board (Crumbl, Trader Joe's, Aldi, Costco, Insomnia Cookies, Jeni's, Salt & Straw & more) with pseudonymized reader accounts, built with Next.js 15, React 19, Tailwind CSS v4, and a Cloudflare Workers + D1 + R2 + Workers AI + Cron Triggers stack alongside direct Bluesky/Instagram/Threads API publishing, The Weekly Bite newsletter, and llms.txt / catalogs.json / Menu JSON-LD agent feeds."
     },
     {
       "name": "GamerBoy Solitaire",
-      "url": "https://github.com/MattBriselli/GamerBoy",
-      "description": "Ad-free v1.0 Klondike Solitaire launched for iOS & Android on a shared React Native (Fabric) + Expo (TypeScript) studio monorepo (core, card-kit, monetization, multiplayer), with a built-in heuristic solver guaranteeing 100%-solvable winning deals, deterministic daily challenges, and a 52-card persistent animation engine (concurrent flight arcs, 3D flips, and spring snap-back)."
+      "url": "https://mattbriselli.github.io/GamerBoy/",
+      "description": "Klondike Solitaire (GB Solitaire) built for iOS & Android on a shared React Native (Fabric) + Expo (TypeScript) studio monorepo (core, card-kit, monetization, multiplayer), with a heuristic solver guaranteeing 100%-solvable winning deals, deterministic daily challenges, 52-card persistent 60fps card physics, Global Daily & Weekly Leaderboards (Score/Time/Moves/Streak sorting, generated Studio Handles & Champion Badges) backed by Cloudflare Workers + D1, zero-PII daily telemetry, and silent gameplay-only AdMob banners with ATT/UMP consent (zero video ads or popups)."
     },
     {
       "name": "Personal Atlas & Film Archive (mattbriselli.com)",
