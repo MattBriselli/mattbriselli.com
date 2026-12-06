@@ -809,8 +809,8 @@
     <div class="top-strip">
       <div class="top-strip-left">
         <span>Welcome, <u>Time Traveler</u>!</span>
-        <span class="np-pill">NP: <span id="np-count">14,600</span></span>
-        <span>NST: <span id="nst-clock">8:14:22 pm</span></span>
+        <span class="np-pill">Map Pins: <span id="top-pin-count">14,600</span></span>
+        <span>Clock: <span id="nst-clock">--:--:--</span></span>
       </div>
       <div class="top-strip-right">
         <span>Active Pet: <b>Brslli_93</b></span>
@@ -821,7 +821,7 @@
     <!-- Scrolling Marquee -->
     <div class="marquee-bar">
       <div class="marquee-track">
-        ★ ★ ★ YOU FOUND THE SECRET 2002 EASTER EGG!! ★ Born 1993 · Joined the Web ~2001 ★ 50/50 US States &amp; 39 Countries Explored!! ★ Google Photos &amp; Maps TPM + Former SWE ★ Sign my Guestbook before u leave!! ★ Please do NOT steal my graphics!! ★ ★ ★
+        ★ ★ ★ YOU FOUND THE SECRET 2002 EASTER EGG!! ★ Born 1993 · Joined the Web in the Early 2000s ★ 50/50 US States &amp; 39 Countries Explored!! ★ Google Photos &amp; Maps TPM + Former SWE ★ Send me a Neomail before u leave!! ★ Please do NOT steal my graphics!! ★ ★ ★
       </div>
     </div>
 
@@ -852,7 +852,7 @@
           <button type="button" class="nav-btn" data-tab="map">☼ Explore Earth (Map)</button>
           <button type="button" class="nav-btn" data-tab="coder">⚙ Coder + TPM Shop</button>
           <button type="button" class="nav-btn" data-tab="quests">✦ Side Quests &amp; Films</button>
-          <button type="button" class="nav-btn" data-tab="guestbook">✎ Guestbook &amp; Poll</button>
+          <button type="button" class="nav-btn" data-tab="neomail">✉ Send Neomail</button>
         </nav>
 
         <!-- Active Neopet Box -->
@@ -889,7 +889,7 @@
               <span class="muted">Starry Explorer</span><br>
               Mood: <b id="pet-mood" style="color:#008000;">delighted!</b><br>
               Hunger: <b id="pet-hunger">bloated</b><br>
-              Level: <b id="pet-level">33</b> (NYC)
+              Home: <b>NYC (Est. 1993)</b>
             </div>
             <div style="margin-top:6px; display:flex; gap:4px; justify-content:center; flex-wrap:wrap;">
               <button type="button" class="win98-btn" id="feed-pet-btn">Feed Omelette</button>
@@ -909,11 +909,11 @@
                 <path d="M5,18 L8,12 L6,8 L14,8 L12,12 L15,18" fill="none" stroke="#ffcc00" stroke-width="3" stroke-linecap="round"/>
                 <path d="M5,18 L8,12 L6,8 L14,8 L12,12 L15,18" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round"/>
               </svg>
-              <b>xX_MattB93_Xx</b>
+              <b>@brslli</b>
             </div>
             <div style="background:#ffffcc; border:1px solid #999; padding:4px; font-size:10px; color:#000;">
               <b>Away Msg:</b><br>
-              <i>"brb flying trapeze practice, planting chrysanthemums, or reviewing movie #1,427... leave a msg! ~*~"</i>
+              <i>"brb flying trapeze, planting chrysanthemums, or reviewing movie #<span id="next-review-num">1,427</span>... send a Neomail! ~*~"</i>
             </div>
           </div>
         </div>
@@ -1059,9 +1059,9 @@
             <div class="stat-bar-row">
               <span class="stat-chip"><b>39</b> Countries</span>
               <span class="stat-chip"><b>50 / 50</b> US States</span>
-              <span class="stat-chip"><b>14,600</b> Map Pins</span>
-              <span class="stat-chip"><b>173</b> Flights</span>
-              <span class="stat-chip"><b>314,804</b> Miles Flown</span>
+              <span class="stat-chip"><b id="stat-pins">14,600</b> Map Pins</span>
+              <span class="stat-chip"><b id="stat-flights">173</b> Flights</span>
+              <span class="stat-chip"><b id="stat-miles">314,804</b> Miles Flown</span>
             </div>
           </div>
         </section>
@@ -1168,85 +1168,65 @@
             <div style="background:#eef5ff; border:2px inset #99b3cc; padding:8px; color:#000;">
               <b>🎬 Matt's Movie Log ("a movie a day or so i say"):</b>
               <div class="stat-bar-row" style="margin-top:5px;">
-                <span class="stat-chip"><b>2,923</b> Watched</span>
-                <span class="stat-chip"><b>1,426</b> Hosted Reviews</span>
-                <span class="stat-chip"><b>599</b> In Theatres</span>
-                <span class="stat-chip"><b>496</b> ♥ Liked</span>
-                <span class="stat-chip"><b>12+</b> Curated Lists</span>
+                <span class="stat-chip"><b id="stat-lb-watched">2,923</b> Watched</span>
+                <span class="stat-chip"><b id="stat-lb-reviews">1,426</b> Hosted Reviews</span>
+                <span class="stat-chip"><b id="stat-lb-theatres">599</b> In Theatres</span>
+                <span class="stat-chip"><b id="stat-lb-liked">496</b> ♥ Liked</span>
+                <span class="stat-chip"><b id="stat-lb-lists">12</b> Curated Lists</span>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- SECTION 5: INTERACTIVE WEEKLY POLL + GUESTBOOK -->
-        <section class="box tab-panel" data-section="guestbook">
+        <!-- SECTION 5: REAL NEOMAIL (WIRED TO /api/contact) -->
+        <section class="box tab-panel" data-section="neomail">
           <div class="box-header">
-            <span>Weekly Poll &amp; Sign My Guestbook!!</span>
-            <span style="font-size:11px; font-weight:normal;">Interactive 2002 Fun</span>
+            <span>✉ Send Matt a Neomail!!</span>
+            <span style="font-size:11px; font-weight:normal;">Delivered directly to shout@mattbriselli.com</span>
           </div>
           <div class="box-body">
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <div style="flex:1 1 220px;">
-                <b>📊 Poll of the Week:</b><br>
-                <span class="muted">What's Matt's coolest side quest?</span>
-                <div id="poll-container" style="margin-top:6px;"></div>
+            <p style="margin-top:0;">
+              Drop a real note straight to Matt's inbox (or email <a href="mailto:shout@mattbriselli.com">shout@mattbriselli.com</a> directly):
+            </p>
+            <form id="neomail-form" action="/api/contact" method="POST" style="display:flex; flex-direction:column; gap:6px; max-width:460px;">
+              <div style="position:absolute; left:-9999px;" aria-hidden="true">
+                <label for="nm-website">Website</label>
+                <input type="text" id="nm-website" name="website" tabindex="-1" autocomplete="off">
               </div>
-
-              <div style="flex:1 1 260px;">
-                <b>✎ Sign My Guestbook!</b>
-                <form id="guestbook-form" style="margin:6px 0 8px; display:flex; flex-direction:column; gap:5px;">
-                  <input type="text" id="gb-name" class="retro-input" placeholder="Your Screenname (e.g. Neopian_93)" maxlength="28" required>
-                  <input type="text" id="gb-msg" class="retro-input" placeholder="Leave a cool message!! ^_^" maxlength="120" required>
-                  <div>
-                    <button type="submit" class="win98-btn">Post to Guestbook!</button>
-                  </div>
-                </form>
-                <div id="guestbook-list">
-                  <div class="guest-entry">
-                    <b>xX_ShoyruFan_Xx</b> <span class="muted">(Dec 2002)</span><br>
-                    omg awesome page!! ur world map is SO cool, love the 50 states trophy!! ~*~
-                  </div>
-                  <div class="guest-entry">
-                    <b>CarnegieChemist</b> <span class="muted">(Nov 2002)</span><br>
-                    sea star gene knockdowns AND flying trapeze?! u get 10/10 neomails :D
-                  </div>
-                </div>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                <input type="text" id="nm-name" name="name" class="retro-input" style="flex:1 1 180px;" placeholder="Your Name (optional)" maxlength="100">
+                <input type="email" id="nm-email" name="email" class="retro-input" style="flex:1 1 180px;" placeholder="Your Email (optional, for replies)" maxlength="120">
               </div>
-            </div>
+              <textarea id="nm-message" name="message" class="retro-input" rows="3" placeholder="Write a message to Matt..." minlength="2" maxlength="4000" required></textarea>
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <button type="submit" class="win98-btn" id="nm-submit">Send Neomail!</button>
+                <span id="nm-status" class="muted" role="status" aria-live="polite"></span>
+              </div>
+            </form>
           </div>
         </section>
 
-        <!-- WEBRING, 88x31 BUTTONS & HIT COUNTER FOOTER -->
+        <!-- REAL WEBRING & 88x31 BUTTONS FOOTER -->
         <div class="webring-bar">
-          <b>~*~ The 1993 Kids &amp; Eclectic Explorers WebRing ~*~</b><br>
-          [ <a href="#prev" id="ring-prev">&laquo; Prev Site</a> |
-          <a href="#rand" id="ring-rand">Random Site</a> |
-          <a href="#next" id="ring-next">Next Site &raquo;</a> ]
-          <span id="ring-toast" style="margin-left:6px; font-weight:bold;"></span>
+          <b>~*~ Matt's Corner of the Web ~*~</b><br>
+          [ <a href="https://eatbrandbite.com" target="_blank" rel="noopener noreferrer">Eat Brand Bite</a> |
+          <a href="https://ariosoquartet.com" target="_blank" rel="noopener noreferrer">Arioso String Quartet</a> |
+          <a href="https://letterboxd.com/brslli/" target="_blank" rel="noopener noreferrer">Letterboxd</a> |
+          <a href="https://github.com/MattBriselli" target="_blank" rel="noopener noreferrer">GitHub</a> ]
         </div>
 
         <div class="buttons-88x31" aria-label="Classic 88 by 31 web buttons">
-          <div class="btn-88" style="background:#003399; color:#ffcc00;">NEOPETS<br>2002 FAN</div>
-          <div class="btn-88" style="background:#e0e0e0; color:#000000;">MADE WITH<br>NOTEPAD</div>
+          <div class="btn-88" style="background:#003399; color:#ffcc00;">NEOPETS<br>ERA MODE</div>
+          <div class="btn-88" style="background:#e0e0e0; color:#000000;">ZERO<br>FRAMEWORKS</div>
           <div class="btn-88" style="background:#006699; color:#ffffff;">BEST VIEWED<br>800 x 600</div>
-          <div class="btn-88" style="background:#ff6600; color:#ffffff;">HTML 4.01<br>VALID!</div>
+          <div class="btn-88" style="background:#ff6600; color:#ffffff;">HTML 4.01<br>VIBES!</div>
           <div class="btn-88" style="background:#006600; color:#ccff00;">Y2K<br>COMPLIANT</div>
           <div class="btn-88" style="background:#cc0000; color:#ffff00;">NO POP-UPS<br>PLEASE!</div>
         </div>
 
         <div style="text-align:center; padding:6px 0 4px; font-size:11px;">
-          You are visitor number:
-          <span class="hit-counter" id="hit-counter" title="Click to increment!">
-            <span class="hit-digit">0</span>
-            <span class="hit-digit">0</span>
-            <span class="hit-digit">1</span>
-            <span class="hit-digit">4</span>
-            <span class="hit-digit">6</span>
-            <span class="hit-digit">0</span>
-            <span class="hit-digit">1</span>
-          </span>
-          <div class="muted" style="margin-top:6px;">
-            &copy; 2002 Matt Briselli &middot; <a href="/">Return to the modern site (2026)</a>
+          <div class="muted">
+            &copy; Matt Briselli &middot; Est. 1993 &middot; <a href="/">Return to the modern site (2026)</a>
           </div>
         </div>
 
@@ -1269,6 +1249,7 @@
 
 <script>
 (function () {
+  // 1. Skin Switcher
   const skinBtns = document.querySelectorAll('[data-set-skin]');
   skinBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1278,6 +1259,7 @@
     });
   });
 
+  // 2. Sidebar Tab Navigation
   const navBtns = document.querySelectorAll('[data-tab]');
   const panels = document.querySelectorAll('.tab-panel');
   const viewAllBtn = document.getElementById('view-all-btn');
@@ -1295,6 +1277,7 @@
   navBtns.forEach(btn => btn.addEventListener('click', () => setTab(btn.getAttribute('data-tab'))));
   viewAllBtn.addEventListener('click', () => setTab('all'));
 
+  // 3. Live Local Clock
   const clockEl = document.getElementById('nst-clock');
   function updateClock() {
     const now = new Date();
@@ -1303,35 +1286,81 @@
   updateClock();
   setInterval(updateClock, 1000);
 
-  let np = 14600;
-  const npEl = document.getElementById('np-count');
+  // 4. Hydrate Real Live Counts from Repo JSON Feeds (zero stale/fake numbers!)
+  const setNum = (id, val) => {
+    const el = document.getElementById(id);
+    if (el && typeof val === 'number') el.textContent = val.toLocaleString();
+  };
+
+  fetch('data/maps-pins.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d && typeof d.totalPins === 'number') {
+        setNum('top-pin-count', d.totalPins);
+        setNum('stat-pins', d.totalPins);
+      }
+    })
+    .catch(() => {});
+
+  fetch('data/flighty-routes.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d && d.summary) {
+        setNum('stat-flights', d.summary.totalFlights);
+        setNum('stat-miles', d.summary.totalMiles);
+      }
+    })
+    .catch(() => {});
+
+  fetch('data/letterboxd-reviews.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d && d.stats) {
+        setNum('stat-lb-watched', d.stats.watchedCount);
+        setNum('stat-lb-reviews', d.stats.reviewCount);
+        setNum('stat-lb-theatres', d.stats.theatreCount);
+        setNum('stat-lb-liked', d.stats.likedCount);
+        if (typeof d.stats.reviewCount === 'number') {
+          setNum('next-review-num', d.stats.reviewCount + 1);
+        }
+      }
+    })
+    .catch(() => {});
+
+  fetch('data/letterboxd-lists.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d && Array.isArray(d.lists)) {
+        setNum('stat-lb-lists', d.lists.length);
+      }
+    })
+    .catch(() => {});
+
+  // 5. Playful Active Neopet Interactions (no fake counters)
   const petMood = document.getElementById('pet-mood');
   const petHunger = document.getElementById('pet-hunger');
   const petLog = document.getElementById('pet-log');
-  const foods = ['Giant Bacon & Broccoli Omelette', 'Crumbl Cookie (BrandBite)', 'Starry Slushie', 'Chrysanthemum Tea'];
+  const foods = ['Giant Omelette', 'Crumbl Cookie (BrandBite)', 'Starry Slushie', 'Chrysanthemum Tea'];
   const toys = ['Flying Trapeze Ring', 'Vintage Film Camera', 'Sea Star Plushie', 'Solitaire Deck'];
 
   document.getElementById('feed-pet-btn').addEventListener('click', () => {
     const food = foods[Math.floor(Math.random() * foods.length)];
     petHunger.textContent = 'VERY bloated!';
     petMood.textContent = 'overjoyed!!';
-    np += 50;
-    npEl.textContent = np.toLocaleString();
-    petLog.textContent = 'Fed ' + food + '! (+50 NP)';
+    petLog.textContent = 'Fed ' + food + '!';
   });
   document.getElementById('play-pet-btn').addEventListener('click', () => {
     const toy = toys[Math.floor(Math.random() * toys.length)];
     petMood.textContent = 'ecstatic!! ^_^';
-    np += 25;
-    npEl.textContent = np.toLocaleString();
-    petLog.textContent = 'Played with ' + toy + '! (+25 NP)';
+    petLog.textContent = 'Played with ' + toy + '!';
   });
 
+  // 6. Clickable Retro World Map
   const mapReadout = document.getElementById('map-readout');
   const regionCopy = {
-    nyc: '<b>🗽 New York City (Home Base!):</b> Leading Google Photos Storytelling (Recap, Memories & Video Editing). Countless theatre nights & 599 movies seen in theatres!',
-    sf: '<b>🌉 San Francisco & Seattle:</b> 6 years in SF (3 with a Pacific Ocean bedroom view!), Google Maps Android Platform & Photos Foundations (Ultra HDR / Locked Folder), plus PCNW fine art photography in Seattle.',
-    europe: '<b>🇬🇧 London & Western Europe:</b> Lived 1 month in London + 1 month across Western Europe — part of 39 countries & 14,600+ map pins.',
+    nyc: '<b>🗽 New York City (Home Base!):</b> Leading Google Photos Storytelling (Recap, Memories &amp; Video Editing) — plus theatre nights and hundreds of movies seen in theatres.',
+    sf: '<b>🌉 San Francisco &amp; Seattle:</b> 6 years in SF (3 with a Pacific Ocean bedroom view!), Google Maps Android Platform &amp; Photos Foundations (Ultra HDR / Locked Folder), plus PCNW photography coursework in Seattle.',
+    europe: '<b>🇬🇧 London &amp; Western Europe:</b> Lived 1 month in London + 1 month across Western Europe — part of 39 countries explored.',
     centralasia: '<b>🏔️ Central Asia (All 5 \'Stans!):</b> Explored Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan!',
     shanghai: '<b>🏮 Shanghai, China:</b> Summer study abroad at Shanghai International Studies University (Mandarin Chinese immersion).'
   };
@@ -1344,89 +1373,45 @@
     pin.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
   });
 
-  const pollData = [
-    { id: 'trapeze', label: 'Flying Trapeze Catcher', votes: 42 },
-    { id: 'stans', label: '50 States + All 5 \'Stans', votes: 58 },
-    { id: 'seastar', label: 'Sea Star Gene Knockdowns', votes: 31 },
-    { id: 'mums', label: 'Planting Chrysanthemums', votes: 24 }
-  ];
-  let voted = false;
-  const pollContainer = document.getElementById('poll-container');
-
-  function renderPoll() {
-    const total = pollData.reduce((s, o) => s + o.votes, 0);
-    pollContainer.innerHTML = pollData.map(o => {
-      const pct = Math.round((o.votes / total) * 100);
-      return `
-        <div class="poll-option">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
-            <span>${o.label}</span>
-            ${voted
-              ? `<b>${pct}% (${o.votes})</b>`
-              : `<button type="button" class="win98-btn" data-vote="${o.id}">Vote!</button>`}
-          </div>
-          <div class="poll-bar-bg"><div class="poll-bar-fill" style="width:${pct}%"></div></div>
-        </div>
-      `;
-    }).join('') + (voted ? '<div class="muted">Thanks for voting!! (+100 NP)</div>' : '');
-
-    pollContainer.querySelectorAll('[data-vote]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const item = pollData.find(x => x.id === btn.getAttribute('data-vote'));
-        if (item) item.votes++;
-        voted = true;
-        np += 100;
-        npEl.textContent = np.toLocaleString();
-        renderPoll();
-      });
+  // 7. Real Neomail Form wired to /api/contact
+  const nmForm = document.getElementById('neomail-form');
+  const nmStatus = document.getElementById('nm-status');
+  const nmSubmit = document.getElementById('nm-submit');
+  if (nmForm) {
+    nmForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const message = document.getElementById('nm-message').value.trim();
+      const name = document.getElementById('nm-name').value.trim();
+      const email = document.getElementById('nm-email').value.trim();
+      const website = document.getElementById('nm-website').value.trim();
+      if (message.length < 2) {
+        nmStatus.textContent = 'Please write a short message first!';
+        return;
+      }
+      nmSubmit.disabled = true;
+      nmStatus.textContent = 'Sending Neomail...';
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, message, website })
+        });
+        const data = await res.json().catch(() => null);
+        if (res.ok && data?.ok) {
+          nmStatus.textContent = '★ Neomail sent to Matt! Thanks for visiting 2002!';
+          nmForm.reset();
+        } else {
+          nmStatus.textContent = data?.error || 'Could not send right now — try shout@mattbriselli.com.';
+        }
+      } catch {
+        nmStatus.textContent = 'Network error — try shout@mattbriselli.com.';
+      } finally {
+        nmSubmit.disabled = false;
+      }
     });
   }
-  renderPoll();
 
-  const gbForm = document.getElementById('guestbook-form');
-  const gbList = document.getElementById('guestbook-list');
-  gbForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = document.getElementById('gb-name').value.trim();
-    const msg = document.getElementById('gb-msg').value.trim();
-    if (!name || !msg) return;
-    const entry = document.createElement('div');
-    entry.className = 'guest-entry';
-    const b = document.createElement('b');
-    b.textContent = name;
-    const span = document.createElement('span');
-    span.className = 'muted';
-    span.textContent = ' (Just Now · 2002)';
-    const br = document.createElement('br');
-    const txt = document.createTextNode(msg);
-    entry.append(b, span, br, txt);
-    gbList.prepend(entry);
-    gbForm.reset();
-    np += 150;
-    npEl.textContent = np.toLocaleString();
-  });
-
-  const ringToast = document.getElementById('ring-toast');
-  const ringSites = [
-    'Teleporting to: GeoCities/SiliconValley/9393...',
-    'Teleporting to: Angelfire/ShoyruShrine2002...',
-    'Teleporting to: EatBrandBite.com (1999 Snack Wire)...'
-  ];
-  ['ring-prev', 'ring-rand', 'ring-next'].forEach((id, i) => {
-    document.getElementById(id).addEventListener('click', (e) => {
-      e.preventDefault();
-      ringToast.textContent = ringSites[i];
-    });
-  });
-
-  let hits = 14601;
-  const hitCounter = document.getElementById('hit-counter');
-  hitCounter.addEventListener('click', () => {
-    hits++;
-    const padded = String(hits).padStart(7, '0');
-    hitCounter.innerHTML = padded.split('').map(d => `<span class="hit-digit">${d}</span>`).join('');
-  });
-
+  // 8. Chiptune MIDI Synth (OFF by default)
   let audioCtx = null;
   let midiTimer = null;
   let midiOn = false;
