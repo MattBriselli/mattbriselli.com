@@ -4293,14 +4293,15 @@
   });
 })();
 
-/* Hidden 2002 Neopets-Era Easter Egg: type "neopets" or Konami Code outside inputs */
+/* Hidden 2002 NeoMatt Easter Egg: type "neomatt", "neopets", or Konami Code outside inputs */
 (() => {
   const KONAMI = [
     "ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown",
     "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight",
     "b", "a"
   ];
-  const SECRET_WORD = "neopets";
+  const SECRET_WORDS = ["neomatt", "neopets"];
+  const MAX_LEN = Math.max(...SECRET_WORDS.map((w) => w.length));
   let konamiIdx = 0;
   let typedBuffer = "";
 
@@ -4310,8 +4311,8 @@
     return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable;
   }
 
-  function launch2002() {
-    window.location.href = "/2002.html";
+  function launchNeoMatt() {
+    window.location.href = "/neomatt";
   }
 
   document.addEventListener("keydown", (e) => {
@@ -4322,7 +4323,7 @@
       konamiIdx++;
       if (konamiIdx === KONAMI.length) {
         konamiIdx = 0;
-        launch2002();
+        launchNeoMatt();
         return;
       }
     } else {
@@ -4330,10 +4331,10 @@
     }
 
     if (e.key.length === 1 && /^[a-z]$/i.test(e.key)) {
-      typedBuffer = (typedBuffer + e.key.toLowerCase()).slice(-SECRET_WORD.length);
-      if (typedBuffer === SECRET_WORD) {
+      typedBuffer = (typedBuffer + e.key.toLowerCase()).slice(-MAX_LEN);
+      if (SECRET_WORDS.some((w) => typedBuffer.endsWith(w))) {
         typedBuffer = "";
-        launch2002();
+        launchNeoMatt();
       }
     }
   });

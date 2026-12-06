@@ -793,7 +793,7 @@
   <div class="ie-bar">
     <a href="/" class="win98-btn return-modern">&laquo; Back to 2026</a>
     <span class="ie-address-label">Address:</span>
-    <div class="ie-address-box">http://www.mattbriselli.com/2002.html</div>
+    <div class="ie-address-box">http://www.mattbriselli.com/neomatt</div>
     <div class="skin-switcher" role="group" aria-label="Switch early-2000s web era skin">
       <button type="button" class="win98-btn active-skin" data-set-skin="neopets">Neopets 2002</button>
       <button type="button" class="win98-btn" data-set-skin="geocities">GeoCities 2001</button>
@@ -821,7 +821,7 @@
     <!-- Scrolling Marquee -->
     <div class="marquee-bar">
       <div class="marquee-track">
-        ★ ★ ★ YOU FOUND THE SECRET 2002 EASTER EGG!! ★ Born 1993 · Joined the Web in the Early 2000s ★ 50/50 US States &amp; 39 Countries Explored!! ★ Google Photos &amp; Maps TPM + Former SWE ★ Send me a Neomail before u leave!! ★ Please do NOT steal my graphics!! ★ ★ ★
+        ★ ★ ★ WELCOME TO /NEOMATT — THE SECRET 2002 EASTER EGG!! ★ Born 1993 · Joined the Web in the Early 2000s ★ 50/50 US States &amp; 39 Countries Explored!! ★ Google Photos &amp; Maps TPM + Former SWE ★ Send me a Neomail before u leave!! ★ Please do NOT steal my graphics!! ★ ★ ★
       </div>
     </div>
 
@@ -831,7 +831,7 @@
       <!-- YELLOW NEOPETS LEFT SIDEBAR -->
       <aside class="sidebar">
         <div class="neo-logo-box">
-          <svg viewBox="0 0 156 58" width="152" height="56" aria-label="MattBriselli.com logo">
+          <svg viewBox="0 0 156 58" width="152" height="56" aria-label="NeoMatt logo">
             <defs>
               <linearGradient id="neoGrad" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#ffee00"/>
@@ -841,7 +841,7 @@
             <rect width="156" height="58" rx="6" fill="#003399"/>
             <polygon points="14,8 16,13 21,13 17,16 18,21 14,18 10,21 11,16 7,13 12,13" fill="#ffff66"/>
             <polygon points="142,10 143.5,13.5 147,13.5 144,16 145,19.5 142,17.5 139,19.5 140,16 137,13.5 140.5,13.5" fill="#66ffff"/>
-            <text x="78" y="31" text-anchor="middle" font-family="Comic Sans MS, Arial Black, sans-serif" font-weight="bold" font-size="18" fill="url(#neoGrad)" stroke="#000000" stroke-width="1.2">MATT'S SITE</text>
+            <text x="78" y="31" text-anchor="middle" font-family="Comic Sans MS, Arial Black, sans-serif" font-weight="bold" font-size="18" fill="url(#neoGrad)" stroke="#000000" stroke-width="1.2">NEOMATT</text>
             <text x="78" y="48" text-anchor="middle" font-family="Verdana, sans-serif" font-weight="bold" font-size="9.5" fill="#ffffff">~ mattbriselli.com ~</text>
           </svg>
         </div>
@@ -889,7 +889,7 @@
               <span class="muted">Starry Explorer</span><br>
               Mood: <b id="pet-mood" style="color:#008000;">delighted!</b><br>
               Hunger: <b id="pet-hunger">bloated</b><br>
-              Home: <b>NYC (Est. 1993)</b>
+              Home: <b>Philly + NYC (Est. 1993)</b>
             </div>
             <div style="margin-top:6px; display:flex; gap:4px; justify-content:center; flex-wrap:wrap;">
               <button type="button" class="win98-btn" id="feed-pet-btn">Feed Omelette</button>
@@ -1225,6 +1225,17 @@
         </div>
 
         <div style="text-align:center; padding:6px 0 4px; font-size:11px;">
+          <div id="hit-counter-wrap" style="margin-bottom:6px;">
+            You are visitor number:
+            <span class="hit-counter" id="hit-counter" title="Real visitor count backed by Cloudflare KV" aria-live="polite">
+              <span class="hit-digit">&middot;</span>
+              <span class="hit-digit">&middot;</span>
+              <span class="hit-digit">&middot;</span>
+              <span class="hit-digit">&middot;</span>
+              <span class="hit-digit">&middot;</span>
+              <span class="hit-digit">&middot;</span>
+            </span>
+          </div>
           <div class="muted">
             &copy; Matt Briselli &middot; Est. 1993 &middot; <a href="/">Return to the modern site (2026)</a>
           </div>
@@ -1335,6 +1346,33 @@
       }
     })
     .catch(() => {});
+
+  // 4b. Real Cloudflare KV Visitor Counter (counts once per browser session)
+  (function loadRealHitCounter() {
+    const counterEl = document.getElementById('hit-counter');
+    const wrapEl = document.getElementById('hit-counter-wrap');
+    if (!counterEl) return;
+
+    let alreadyCounted = false;
+    try {
+      alreadyCounted = sessionStorage.getItem('neomatt_counted_v1') === '1';
+    } catch {}
+
+    fetch('/api/neomatt-hits', { method: alreadyCounted ? 'GET' : 'POST' })
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if (d && d.ok && typeof d.count === 'number') {
+          try { sessionStorage.setItem('neomatt_counted_v1', '1'); } catch {}
+          const padded = String(d.count).padStart(6, '0');
+          counterEl.innerHTML = padded.split('').map(ch => `<span class="hit-digit">${ch}</span>`).join('');
+        } else if (wrapEl) {
+          wrapEl.style.display = 'none';
+        }
+      })
+      .catch(() => {
+        if (wrapEl) wrapEl.style.display = 'none';
+      });
+  })();
 
   // 5. Playful Active Neopet Interactions (no fake counters)
   const petMood = document.getElementById('pet-mood');

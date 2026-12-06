@@ -14,5 +14,11 @@
     {
       "name": "EMAIL"
     }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "NEOMATT_HITS",
+      "id": "db572bf1a9474f05a89267bc2684b832"
+    }
   ]
 }

@@ -316,6 +316,27 @@ async function handleInboundSpamEmail(message, env) {
   }
 }
 
+async function handleNeomattHits(request, env) {
+  const headers = {
+    "Cache-Control": "no-store, max-age=0",
+    "Content-Type": "application/json; charset=utf-8"
+  };
+  if (!env.NEOMATT_HITS) {
+    return Response.json({ ok: false, error: "Counter storage not configured." }, { status: 503, headers });
+  }
+  const key = "neomatt_total_visits";
+  const raw = await env.NEOMATT_HITS.get(key);
+  let count = Number.parseInt(raw || "0", 10);
+  if (!Number.isFinite(count) || count < 0) count = 0;
+
+  if (request.method === "POST") {
+    count += 1;
+    await env.NEOMATT_HITS.put(key, String(count));
+  }
+
+  return Response.json({ ok: true, count }, { headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -330,6 +351,15 @@ export default {
       url.hostname = "mattbriselli.com";
       if (url.pathname === "/index.html") url.pathname = "/";
       return Response.redirect(url.toString(), 301);
+    }
+
+    if (url.pathname === "/2002" || url.pathname === "/2002.html") {
+      url.pathname = "/neomatt";
+      return Response.redirect(url.toString(), 301);
+    }
+
+    if (url.pathname === "/api/neomatt-hits" && (request.method === "GET" || request.method === "POST")) {
+      return handleNeomattHits(request, env);
     }
 
     if (url.pathname === "/api/contact" && request.method === "POST") {
