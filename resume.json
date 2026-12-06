@@ -211,6 +211,11 @@
   ],
   "projects": [
     {
+      "name": "JustExplore — Real-World Fog of War (Flagship Passion Project)",
+      "url": "https://justexplore.app",
+      "description": "Cross-platform (iOS & Android, React Native + Expo TypeScript) real-world exploration app turning any neighborhood and the entire planet into a living Fog of War adventure. Built on an Uber H3 hexagonal grid (res 10, ~65m hexes) with strict O(viewport) spatial scaling for both day-1 walkers and multi-continent power users, dynamic OpenStreetMap Towers & Shrine Quests in any city on Earth, stylized twilight/parchment/midnight fog themes, ultra-low-power motion-gated GPS tracking (sleeping when stationary or in vehicles >36 km/h), and 100% local-only privacy in on-device SQLite (coordinates never leave the phone)."
+    },
+    {
       "name": "Arioso String Quartet (Mom's Site)",
       "url": "https://ariosoquartet.com",
       "description": "Static-first Cloudflare Workers platform (EJS) maintained for violist Carol Briselli, featuring a 700+ song repertoire explorer, live availability inquiry pipeline, Schema.org JSON-LD graph, llms.txt agent feeds, continuous 5-minute synthetic uptime/SSL/domain-expiry monitoring, and Cloudflare edge WAF protection."

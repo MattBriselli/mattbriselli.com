@@ -1136,6 +1136,10 @@
   .featured-card {
     background-color: var(--bg-surface);
     border-color: var(--border-strong);
+
+    @media (min-width: 44rem) {
+      grid-column: 1 / -1;
+    }
   }
 
   .card-meta {
