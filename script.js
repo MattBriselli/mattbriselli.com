@@ -4292,3 +4292,50 @@
     }
   });
 })();
+
+/* Hidden 2002 Neopets-Era Easter Egg: type "neopets" or Konami Code outside inputs */
+(() => {
+  const KONAMI = [
+    "ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown",
+    "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight",
+    "b", "a"
+  ];
+  const SECRET_WORD = "neopets";
+  let konamiIdx = 0;
+  let typedBuffer = "";
+
+  function isEditableTarget(el) {
+    if (!el) return false;
+    const tag = el.tagName;
+    return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable;
+  }
+
+  function launch2002() {
+    window.location.href = "/2002.html";
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey || isEditableTarget(e.target)) return;
+
+    const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (key === KONAMI[konamiIdx]) {
+      konamiIdx++;
+      if (konamiIdx === KONAMI.length) {
+        konamiIdx = 0;
+        launch2002();
+        return;
+      }
+    } else {
+      konamiIdx = key === KONAMI[0] ? 1 : 0;
+    }
+
+    if (e.key.length === 1 && /^[a-z]$/i.test(e.key)) {
+      typedBuffer = (typedBuffer + e.key.toLowerCase()).slice(-SECRET_WORD.length);
+      if (typedBuffer === SECRET_WORD) {
+        typedBuffer = "";
+        launch2002();
+      }
+    }
+  });
+})();
+

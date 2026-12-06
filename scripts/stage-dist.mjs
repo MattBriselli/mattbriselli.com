@@ -11,6 +11,7 @@ fs.mkdirSync(path.join(dist, "vendor"), { recursive: true });
 
 const rootFiles = [
   "index.html",
+  "2002.html",
   "styles.css",
   "script.js",
   "llms.txt",

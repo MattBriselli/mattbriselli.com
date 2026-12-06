@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<title>~*~ Matt Briselli's Home Page ~*~ (Est. 1993 | Neopets Era Edition)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<style>
+  /* =========================================================================
+     EARLY 2000s / NEOPETS ERA EASTER EGG (2001–2003)
+     3 Switchable Skins:
+       1. data-skin="neopets"   (2002 Neopia Central Classic)
+       2. data-skin="geocities" (2001 Starfield Cyber Space)
+       3. data-skin="xanga"     (2003 Freewebs / Xanga Sky Grid)
+     ========================================================================= */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 8px 8px 36px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #000000;
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(#e6e6e6 1px, transparent 1px),
+      radial-gradient(#f2f2f2 1px, #ffffff 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+  }
+
+  /* ---- SKIN: GEOCITIES STARFIELD (2001) ---- */
+  body[data-skin="geocities"] {
+    background-color: #000018;
+    background-image:
+      radial-gradient(white, rgba(255,255,255,.2) 1px, transparent 2px),
+      radial-gradient(#00ffff, rgba(0,255,255,.15) 1px, transparent 2px),
+      radial-gradient(#ffff00, rgba(255,255,0,.2) 1px, transparent 2px);
+    background-size: 120px 120px, 190px 190px, 90px 90px;
+    background-position: 0 0, 40px 60px, 15px 30px;
+    color: #e0ffe0;
+  }
+  body[data-skin="geocities"] .page-shell {
+    background: #040424;
+    border: 3px ridge #00ffff;
+    box-shadow: 0 0 18px rgba(0, 255, 255, 0.35);
+  }
+  body[data-skin="geocities"] .sidebar {
+    background: #0a0a38;
+    border-right: 2px ridge #ff00ff;
+  }
+  body[data-skin="geocities"] .top-strip {
+    background: #140038;
+    border-bottom: 2px solid #00ffff;
+    color: #ffff00;
+  }
+  body[data-skin="geocities"] .marquee-bar {
+    background: #000000;
+    color: #00ff00;
+    border-bottom: 2px dashed #ff00ff;
+  }
+  body[data-skin="geocities"] .box {
+    background: #080830;
+    border: 2px outset #00ffff;
+  }
+  body[data-skin="geocities"] .box-header {
+    background: linear-gradient(90deg, #000080, #800080);
+    color: #ffff00;
+    border-bottom: 1px solid #00ffff;
+  }
+  body[data-skin="geocities"] .sidebar-box {
+    background: #000033;
+    border: 2px inset #00ffff;
+    color: #ccffff;
+  }
+  body[data-skin="geocities"] .sidebar-box-title {
+    background: #ff00ff;
+    color: #ffffff;
+  }
+  body[data-skin="geocities"] .nav-btn {
+    background: #1a1a5e;
+    color: #00ffff;
+    border: 2px outset #6666ff;
+  }
+  body[data-skin="geocities"] .nav-btn:hover,
+  body[data-skin="geocities"] .nav-btn.active {
+    background: #ff00ff;
+    color: #ffff00;
+  }
+  body[data-skin="geocities"] a {
+    color: #00ffff;
+  }
+  body[data-skin="geocities"] a:visited {
+    color: #ff99ff;
+  }
+  body[data-skin="geocities"] .retro-table th {
+    background: #1a004d;
+    color: #ffff00;
+    border-color: #00ffff;
+  }
+  body[data-skin="geocities"] .retro-table td {
+    background: #060626;
+    color: #e0ffe0;
+    border-color: #336699;
+  }
+  body[data-skin="geocities"] .trophy-card,
+  body[data-skin="geocities"] .project-card,
+  body[data-skin="geocities"] .quest-card,
+  body[data-skin="geocities"] .guest-entry {
+    background: #0e0e40;
+    border-color: #00cccc;
+    color: #e8ffe8;
+  }
+  body[data-skin="geocities"] .muted {
+    color: #99ccff;
+  }
+  body[data-skin="geocities"] .webring-bar {
+    background: #000033;
+    border: 2px ridge #ffff00;
+    color: #ffff00;
+  }
+
+  /* ---- SKIN: XANGA / FREEWEBS SKY GRID (2003) ---- */
+  body[data-skin="xanga"] {
+    background-color: #d8ecff;
+    background-image:
+      linear-gradient(to right, rgba(102, 153, 204, 0.25) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(102, 153, 204, 0.25) 1px, transparent 1px);
+    background-size: 14px 14px;
+    color: #223344;
+  }
+  body[data-skin="xanga"] .page-shell {
+    background: #ffffff;
+    border: 2px dashed #5588bb;
+    box-shadow: 4px 4px 0 #99bbdd;
+  }
+  body[data-skin="xanga"] .sidebar {
+    background: #eef6ff;
+    border-right: 1px dashed #6699cc;
+  }
+  body[data-skin="xanga"] .top-strip {
+    background: #5588bb;
+    color: #ffffff;
+    border-bottom: 2px solid #336699;
+  }
+  body[data-skin="xanga"] .marquee-bar {
+    background: #e6f2ff;
+    color: #225588;
+    border-bottom: 1px dashed #6699cc;
+  }
+  body[data-skin="xanga"] .box {
+    background: #ffffff;
+    border: 1px dashed #6699cc;
+  }
+  body[data-skin="xanga"] .box-header {
+    background: #cce0f5;
+    color: #113355;
+    border-bottom: 1px dashed #6699cc;
+  }
+  body[data-skin="xanga"] .sidebar-box {
+    background: #ffffff;
+    border: 1px dashed #6699cc;
+  }
+  body[data-skin="xanga"] .sidebar-box-title {
+    background: #6699cc;
+    color: #ffffff;
+  }
+  body[data-skin="xanga"] .nav-btn {
+    background: #ffffff;
+    color: #225588;
+    border: 1px solid #88aacc;
+  }
+  body[data-skin="xanga"] .nav-btn:hover,
+  body[data-skin="xanga"] .nav-btn.active {
+    background: #6699cc;
+    color: #ffffff;
+  }
+
+  /* ---- BROWSER CHROME MOCKUP BAR (IE 6.0 VIBES) ---- */
+  .ie-bar {
+    max-width: 820px;
+    margin: 0 auto 8px;
+    background: #d4d0c8;
+    border: 2px outset #ffffff;
+    padding: 4px 6px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 11px;
+    color: #000;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .ie-address-label {
+    font-weight: bold;
+    color: #333;
+  }
+  .ie-address-box {
+    flex: 1 1 180px;
+    background: #ffffff;
+    border: 2px inset #808080;
+    padding: 2px 6px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    color: #000080;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .skin-switcher {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .win98-btn {
+    display: inline-block;
+    background: #d4d0c8;
+    color: #000 !important;
+    border: 2px outset #ffffff;
+    padding: 2px 7px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .win98-btn:active {
+    border-style: inset;
+  }
+  .win98-btn.active-skin {
+    background: #0a246a;
+    color: #ffffff !important;
+    border-style: inset;
+  }
+  .win98-btn.return-modern {
+    background: #fff4b8;
+    border-color: #ffdd66;
+  }
+
+  /* ---- MAIN NEOPETS 2002 PAGE SHELL ---- */
+  .page-shell {
+    max-width: 820px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.2);
+  }
+
+  .top-strip {
+    background: #ffcc00;
+    border-bottom: 2px solid #000000;
+    padding: 5px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: bold;
+  }
+  .top-strip-left, .top-strip-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .np-pill {
+    background: #fff9cc;
+    border: 1px solid #996600;
+    padding: 1px 6px;
+    color: #000;
+  }
+
+  .marquee-bar {
+    background: #003399;
+    color: #ffff00;
+    border-bottom: 2px solid #000000;
+    padding: 3px 0;
+    font-family: "Comic Sans MS", "Trebuchet MS", Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee-track {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marqueeScroll 26s linear infinite;
+  }
+  .marquee-bar:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+      animation: none;
+      padding-left: 8px;
+    }
+    .blink-badge {
+      animation: none !important;
+    }
+  }
+
+  .layout-grid {
+    display: flex;
+    align-items: stretch;
+  }
+  .sidebar {
+    width: 178px;
+    flex: 0 0 178px;
+    background: #ffcc00;
+    border-right: 2px solid #000000;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .main-col {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 10px 12px;
+  }
+
+  @media (max-width: 660px) {
+    .layout-grid {
+      flex-direction: column;
+    }
+    .sidebar {
+      width: 100%;
+      flex: none;
+      border-right: none;
+      border-bottom: 2px solid #000000;
+    }
+  }
+
+  .neo-logo-box {
+    background: #ffffff;
+    border: 2px solid #000000;
+    padding: 6px 4px;
+    text-align: center;
+  }
+  .nav-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .nav-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #fff2a6;
+    color: #000066;
+    border: 2px outset #ffdd44;
+    padding: 4px 7px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .nav-btn:hover,
+  .nav-btn.active {
+    background: #003399;
+    color: #ffff00;
+    border-style: inset;
+  }
+
+  .sidebar-box {
+    background: #ffffff;
+    border: 2px solid #000000;
+    font-size: 11px;
+  }
+  .sidebar-box-title {
+    background: #003399;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    padding: 3px 4px;
+    border-bottom: 1px solid #000000;
+    font-size: 11px;
+  }
+  .sidebar-box-body {
+    padding: 6px;
+    text-align: center;
+  }
+
+  .box {
+    background: #ffffff;
+    border: 2px solid #000000;
+    margin-bottom: 12px;
+  }
+  .box-header {
+    background: #ffcc00;
+    color: #000000;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px 8px;
+    border-bottom: 2px solid #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .box-body {
+    padding: 10px;
+  }
+
+  .blink-badge {
+    display: inline-block;
+    background: #ff0000;
+    color: #ffff00;
+    font-family: "Comic Sans MS", Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 0 4px;
+    border: 1px solid #000;
+    animation: retroBlink 1s steps(2, start) infinite;
+    vertical-align: middle;
+  }
+  .blink-badge.cool {
+    background: #008000;
+    color: #ffffff;
+  }
+  @keyframes retroBlink {
+    to { visibility: hidden; }
+  }
+
+  .lookup-grid {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .lookup-info {
+    flex: 1 1 280px;
+  }
+  .lookup-shield {
+    flex: 0 0 150px;
+    text-align: center;
+    background: #ffffdd;
+    border: 1px dashed #996600;
+    padding: 6px;
+    color: #000;
+  }
+  .kv-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .kv-list li {
+    margin-bottom: 3px;
+  }
+
+  .trophy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    gap: 8px;
+  }
+  .trophy-card {
+    background: #fffdf0;
+    border: 1px solid #cc9900;
+    padding: 6px 4px;
+    text-align: center;
+    font-size: 11px;
+  }
+  .trophy-title {
+    font-weight: bold;
+    margin-top: 3px;
+    line-height: 1.2;
+  }
+  .muted {
+    color: #555555;
+    font-size: 11px;
+  }
+
+  .map-stage {
+    background: #7ec8ff;
+    border: 2px inset #666666;
+    padding: 6px;
+    position: relative;
+  }
+  .map-pin {
+    cursor: pointer;
+    transition: transform 0.15s;
+  }
+  .map-pin:hover circle {
+    fill: #ffff00;
+  }
+  .map-readout {
+    margin-top: 8px;
+    background: #ffffcc;
+    border: 1px solid #999900;
+    padding: 6px 8px;
+    color: #000000;
+    font-size: 12px;
+  }
+  .stat-bar-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .stat-chip {
+    background: #efefef;
+    border: 2px outset #ffffff;
+    padding: 3px 7px;
+    font-size: 11px;
+    color: #000;
+  }
+
+  .retro-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+  }
+  .retro-table th, .retro-table td {
+    border: 1px solid #888888;
+    padding: 5px 6px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .retro-table th {
+    background: #e0ecff;
+    color: #000066;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+  }
+  .project-card {
+    background: #f9f9ff;
+    border: 2px outset #cccccc;
+    padding: 8px;
+  }
+  .project-card h4 {
+    margin: 0 0 4px;
+    font-size: 12px;
+  }
+
+  .quest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 8px;
+  }
+  .quest-card {
+    background: #fff9e6;
+    border: 1px solid #cc9933;
+    padding: 7px;
+    font-size: 11px;
+  }
+
+  .poll-option {
+    margin-bottom: 6px;
+  }
+  .poll-bar-bg {
+    background: #dddddd;
+    border: 1px inset #888;
+    height: 12px;
+    width: 100%;
+    margin-top: 2px;
+  }
+  .poll-bar-fill {
+    background: repeating-linear-gradient(
+      45deg,
+      #0066cc,
+      #0066cc 6px,
+      #3399ff 6px,
+      #3399ff 12px
+    );
+    height: 100%;
+  }
+  .guest-entry {
+    background: #f6f6f6;
+    border: 1px dashed #999999;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    font-size: 11px;
+  }
+  .retro-input {
+    border: 2px inset #808080;
+    padding: 3px 5px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 11px;
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .webring-bar {
+    background: #fff4b8;
+    border: 2px ridge #cc9900;
+    padding: 6px 8px;
+    text-align: center;
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+  .buttons-88x31 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin: 10px 0;
+  }
+  .btn-88 {
+    width: 88px;
+    height: 31px;
+    border: 1px solid #000;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Courier New", monospace;
+    font-size: 9px;
+    font-weight: bold;
+    line-height: 1.05;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+  }
+  .hit-counter {
+    display: inline-flex;
+    background: #000000;
+    border: 2px inset #888888;
+    padding: 2px 4px;
+    gap: 2px;
+    vertical-align: middle;
+    cursor: pointer;
+  }
+  .hit-digit {
+    background: #111111;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 1px 4px;
+    border: 1px solid #333333;
+  }
+
+  .tab-panel.hidden-panel {
+    display: none;
+  }
+
+  a {
+    color: #0000cc;
+  }
+  a:visited {
+    color: #660099;
+  }
+  a:hover {
+    color: #ff0000;
+  }
+
+  .comic {
+    font-family: "Comic Sans MS", "Chalkboard SE", Verdana, sans-serif;
+  }
+</style>
+</head>
+<body data-skin="neopets">
+
+  <!-- Fake IE 6.0 / Retro Skin Switcher Bar -->
+  <div class="ie-bar">
+    <a href="/" class="win98-btn return-modern">&laquo; Back to 2026</a>
+    <span class="ie-address-label">Address:</span>
+    <div class="ie-address-box">http://www.mattbriselli.com/2002.html</div>
+    <div class="skin-switcher" role="group" aria-label="Switch early-2000s web era skin">
+      <button type="button" class="win98-btn active-skin" data-set-skin="neopets">Neopets 2002</button>
+      <button type="button" class="win98-btn" data-set-skin="geocities">GeoCities 2001</button>
+      <button type="button" class="win98-btn" data-set-skin="xanga">Xanga 2003</button>
+      <button type="button" class="win98-btn" id="midi-btn" title="Toggle 8-bit MIDI background music">♪ MIDI: OFF</button>
+    </div>
+  </div>
+
+  <!-- Main Fixed-Width Early-2000s Table Shell -->
+  <div class="page-shell">
+
+    <!-- Top Neopets Status Strip -->
+    <div class="top-strip">
+      <div class="top-strip-left">
+        <span>Welcome, <u>Time Traveler</u>!</span>
+        <span class="np-pill">NP: <span id="np-count">14,600</span></span>
+        <span>NST: <span id="nst-clock">8:14:22 pm</span></span>
+      </div>
+      <div class="top-strip-right">
+        <span>Active Pet: <b>Brslli_93</b></span>
+        <button type="button" class="win98-btn" id="view-all-btn">View All Sections</button>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee -->
+    <div class="marquee-bar">
+      <div class="marquee-track">
+        ★ ★ ★ YOU FOUND THE SECRET 2002 EASTER EGG!! ★ Born 1993 · Joined the Web ~2001 ★ 50/50 US States &amp; 39 Countries Explored!! ★ Google Photos &amp; Maps TPM + Former SWE ★ Sign my Guestbook before u leave!! ★ Please do NOT steal my graphics!! ★ ★ ★
+      </div>
+    </div>
+
+    <!-- Classic Left-Sidebar + Main-Content Grid -->
+    <div class="layout-grid">
+
+      <!-- YELLOW NEOPETS LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <div class="neo-logo-box">
+          <svg viewBox="0 0 156 58" width="152" height="56" aria-label="MattBriselli.com logo">
+            <defs>
+              <linearGradient id="neoGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffee00"/>
+                <stop offset="100%" stop-color="#ff8800"/>
+              </linearGradient>
+            </defs>
+            <rect width="156" height="58" rx="6" fill="#003399"/>
+            <polygon points="14,8 16,13 21,13 17,16 18,21 14,18 10,21 11,16 7,13 12,13" fill="#ffff66"/>
+            <polygon points="142,10 143.5,13.5 147,13.5 144,16 145,19.5 142,17.5 139,19.5 140,16 137,13.5 140.5,13.5" fill="#66ffff"/>
+            <text x="78" y="31" text-anchor="middle" font-family="Comic Sans MS, Arial Black, sans-serif" font-weight="bold" font-size="18" fill="url(#neoGrad)" stroke="#000000" stroke-width="1.2">MATT'S SITE</text>
+            <text x="78" y="48" text-anchor="middle" font-family="Verdana, sans-serif" font-weight="bold" font-size="9.5" fill="#ffffff">~ mattbriselli.com ~</text>
+          </svg>
+        </div>
+
+        <nav class="nav-stack" aria-label="Site Sections">
+          <button type="button" class="nav-btn active" data-tab="all">★ Everything (Full Page)</button>
+          <button type="button" class="nav-btn" data-tab="lookup">☺ User Lookup</button>
+          <button type="button" class="nav-btn" data-tab="map">☼ Explore Earth (Map)</button>
+          <button type="button" class="nav-btn" data-tab="coder">⚙ Coder + TPM Shop</button>
+          <button type="button" class="nav-btn" data-tab="quests">✦ Side Quests &amp; Films</button>
+          <button type="button" class="nav-btn" data-tab="guestbook">✎ Guestbook &amp; Poll</button>
+        </nav>
+
+        <!-- Active Neopet Box -->
+        <div class="sidebar-box">
+          <div class="sidebar-box-title">Active Neopet</div>
+          <div class="sidebar-box-body">
+            <svg viewBox="0 0 110 96" width="106" height="92" aria-label="Brslli the Starry Explorer Pet">
+              <rect x="2" y="2" width="106" height="92" fill="#e6f4ff" stroke="#336699" stroke-width="2"/>
+              <circle cx="18" cy="18" r="2" fill="#ffcc00"/>
+              <circle cx="92" cy="16" r="2.5" fill="#ffcc00"/>
+              <circle cx="88" cy="34" r="1.5" fill="#3399ff"/>
+              <ellipse cx="55" cy="64" rx="22" ry="18" fill="#1e56c8" stroke="#000" stroke-width="2"/>
+              <path d="M33,58 C14,42 16,66 34,68 Z" fill="#ffcc00" stroke="#000" stroke-width="1.8"/>
+              <path d="M77,58 C96,42 94,66 76,68 Z" fill="#ffcc00" stroke="#000" stroke-width="1.8"/>
+              <circle cx="55" cy="39" r="18" fill="#1e56c8" stroke="#000" stroke-width="2"/>
+              <polygon points="41,26 36,12 49,22" fill="#1e56c8" stroke="#000" stroke-width="1.8"/>
+              <polygon points="69,26 74,12 61,22" fill="#1e56c8" stroke="#000" stroke-width="1.8"/>
+              <polygon points="48,60 50,64 54,64 51,67 52,71 48,68 44,71 45,67 42,64 46,64" fill="#ffee00"/>
+              <polygon points="64,66 65.5,69 68.5,69 66,71 67,74 64,72 61,74 62,71 59.5,69 62.5,69" fill="#ffee00"/>
+              <ellipse cx="48" cy="38" rx="4" ry="5" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+              <ellipse cx="62" cy="38" rx="4" ry="5" fill="#ffffff" stroke="#000" stroke-width="1.2"/>
+              <circle cx="49" cy="38" r="2.2" fill="#000"/>
+              <circle cx="63" cy="38" r="2.2" fill="#000"/>
+              <circle cx="48" cy="36.5" r="1" fill="#fff"/>
+              <circle cx="62" cy="36.5" r="1" fill="#fff"/>
+              <path d="M49,47 Q55,52 61,47" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+              <rect x="46" y="55" width="18" height="11" rx="2" fill="#333333" stroke="#000" stroke-width="1.2"/>
+              <circle cx="55" cy="60.5" r="3.5" fill="#99ccff" stroke="#000" stroke-width="1"/>
+              <ellipse cx="45" cy="82" rx="7" ry="4" fill="#1e56c8" stroke="#000" stroke-width="1.8"/>
+              <ellipse cx="65" cy="82" rx="7" ry="4" fill="#1e56c8" stroke="#000" stroke-width="1.8"/>
+            </svg>
+            <div style="margin-top:4px; line-height:1.35;">
+              <b>Brslli_93</b><br>
+              <span class="muted">Starry Explorer</span><br>
+              Mood: <b id="pet-mood" style="color:#008000;">delighted!</b><br>
+              Hunger: <b id="pet-hunger">bloated</b><br>
+              Level: <b id="pet-level">33</b> (NYC)
+            </div>
+            <div style="margin-top:6px; display:flex; gap:4px; justify-content:center; flex-wrap:wrap;">
+              <button type="button" class="win98-btn" id="feed-pet-btn">Feed Omelette</button>
+              <button type="button" class="win98-btn" id="play-pet-btn">Play</button>
+            </div>
+            <div id="pet-log" style="margin-top:4px; font-size:10px; color:#003399; min-height:14px;"></div>
+          </div>
+        </div>
+
+        <!-- AIM Buddy / Away Message Box -->
+        <div class="sidebar-box">
+          <div class="sidebar-box-title">AIM Buddy Status</div>
+          <div class="sidebar-box-body" style="text-align:left;">
+            <div style="display:flex; align-items:center; gap:5px; margin-bottom:4px;">
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+                <circle cx="10" cy="4" r="3" fill="#ffcc00" stroke="#000" stroke-width="1"/>
+                <path d="M5,18 L8,12 L6,8 L14,8 L12,12 L15,18" fill="none" stroke="#ffcc00" stroke-width="3" stroke-linecap="round"/>
+                <path d="M5,18 L8,12 L6,8 L14,8 L12,12 L15,18" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round"/>
+              </svg>
+              <b>xX_MattB93_Xx</b>
+            </div>
+            <div style="background:#ffffcc; border:1px solid #999; padding:4px; font-size:10px; color:#000;">
+              <b>Away Msg:</b><br>
+              <i>"brb flying trapeze practice, planting chrysanthemums, or reviewing movie #1,427... leave a msg! ~*~"</i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cool Links Box -->
+        <div class="sidebar-box">
+          <div class="sidebar-box-title">Cool Links!!</div>
+          <div class="sidebar-box-body" style="text-align:left; line-height:1.6;">
+            &raquo; <a href="https://eatbrandbite.com" target="_blank" rel="noopener noreferrer">Eat Brand Bite</a> <span class="blink-badge">NEW!</span><br>
+            &raquo; <a href="https://ariosoquartet.com" target="_blank" rel="noopener noreferrer">Mom's Quartet</a><br>
+            &raquo; <a href="https://letterboxd.com/brslli/" target="_blank" rel="noopener noreferrer">Letterboxd (@brslli)</a><br>
+            &raquo; <a href="https://www.instagram.com/brslli/" target="_blank" rel="noopener noreferrer">Instagram (@brslli)</a><br>
+            &raquo; <a href="https://github.com/MattBriselli" target="_blank" rel="noopener noreferrer">GitHub</a><br>
+            &raquo; <a href="https://www.linkedin.com/in/mattbriselli/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT COLUMN -->
+      <main class="main-col">
+
+        <!-- SECTION 1: USER LOOKUP -->
+        <section class="box tab-panel" data-section="lookup">
+          <div class="box-header">
+            <span>User Lookup: mattbriselli (New York, NY)</span>
+            <span class="blink-badge cool">ONLINE!</span>
+          </div>
+          <div class="box-body">
+            <div class="lookup-grid">
+              <div class="lookup-info">
+                <p class="comic" style="margin-top:0; font-size:13px;">
+                  <b>Hey!! Welcome to my corner of the World Wide Web! ^_^</b>
+                </p>
+                <ul class="kv-list">
+                  <li><b>Name:</b> Matt Briselli (Matthew Lewis Briselli)</li>
+                  <li><b>Current Guild:</b> Google Photos Storytelling (NYC) — <i>Recap, Memories &amp; Video Editing (L5 TPM)</i></li>
+                  <li><b>Previous Guilds:</b> Google Photos Foundations (Ultra HDR / Locked Folder), Google Maps Android Platform (SWE &amp; TPM), Adobe Federal</li>
+                  <li><b>Education:</b> Carnegie Mellon University (B.S. Chemistry + CS/Theatre), PCNW Seattle, Shanghai Intl. Studies Univ.</li>
+                  <li><b>Status:</b> Not actively questing for a new guild, <i>but always open to extraordinary SWE, TPM, or Theatre Stage Manager adventures!</i></li>
+                  <li><b>Neomail:</b> <a href="mailto:shout@mattbriselli.com">shout@mattbriselli.com</a></li>
+                </ul>
+              </div>
+              <div class="lookup-shield">
+                <svg viewBox="0 0 90 96" width="84" height="90" aria-label="10+ Year Tech Veteran Shield">
+                  <path d="M45,4 L82,18 L76,62 C72,78 58,88 45,92 C32,88 18,78 14,62 L8,18 Z" fill="#003399" stroke="#cc9900" stroke-width="4"/>
+                  <path d="M45,12 L74,23 L69,59 C66,72 55,80 45,84 C35,80 24,72 21,59 L16,23 Z" fill="#ffcc00"/>
+                  <text x="45" y="45" text-anchor="middle" font-family="Verdana" font-weight="bold" font-size="18" fill="#003399">10+</text>
+                  <text x="45" y="60" text-anchor="middle" font-family="Verdana" font-weight="bold" font-size="9" fill="#000">YEARS</text>
+                  <text x="45" y="72" text-anchor="middle" font-family="Verdana" font-size="7.5" fill="#003399">GOOGLE + ADOBE</text>
+                </svg>
+                <div style="font-size:10px; font-weight:bold; margin-top:2px;">Joined: 1993<br>Web Veteran Shield</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TROPHY CABINET -->
+        <section class="box tab-panel" data-section="lookup">
+          <div class="box-header">
+            <span>Site Trophies &amp; High Scores</span>
+            <span style="font-size:11px; font-weight:normal;">6 Trophies Earned</span>
+          </div>
+          <div class="box-body">
+            <div class="trophy-grid">
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><path d="M14,8 H34 V20 C34,27 29,31 24,31 C19,31 14,27 14,20 Z" fill="#ffd700" stroke="#8a6500" stroke-width="2"/><path d="M14,12 H8 C8,20 11,22 14,22 M34,12 H40 C40,20 37,22 34,22" fill="none" stroke="#b8860b" stroke-width="2"/><rect x="21" y="31" width="6" height="7" fill="#ffd700" stroke="#8a6500" stroke-width="1.5"/><rect x="14" y="38" width="20" height="5" fill="#7c4a00"/></svg>
+                <div class="trophy-title">Google Healthy Award</div>
+                <div class="muted">Q1 2024 · Gold</div>
+              </div>
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><circle cx="24" cy="24" r="16" fill="#ffd700" stroke="#8a6500" stroke-width="2"/><polygon points="24,12 27,20 35,20 29,25 31,33 24,28 17,33 19,25 13,20 21,20" fill="#fff3a0"/></svg>
+                <div class="trophy-title">Geo Hackathon</div>
+                <div class="muted">1st Place · Speakeasy</div>
+              </div>
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><circle cx="24" cy="24" r="16" fill="#3399ff" stroke="#003366" stroke-width="2"/><path d="M14,20 Q20,14 26,18 T34,26 Q28,34 18,30 Z" fill="#33cc33" stroke="#006600" stroke-width="1"/></svg>
+                <div class="trophy-title">50 States + 39 Countries</div>
+                <div class="muted">All 5 'Stans!</div>
+              </div>
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><rect x="10" y="10" width="28" height="24" rx="4" fill="#cc0033" stroke="#660000" stroke-width="2"/><circle cx="19" cy="20" r="3" fill="#fff"/><circle cx="29" cy="20" r="3" fill="#fff"/><path d="M18,27 Q24,32 30,27" fill="none" stroke="#fff" stroke-width="2"/></svg>
+                <div class="trophy-title">25+ Theatre Shows</div>
+                <div class="muted">Stage Manager</div>
+              </div>
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><polygon points="24,6 40,16 36,38 24,44 12,38 8,16" fill="#c0c0c0" stroke="#555" stroke-width="2"/><text x="24" y="29" text-anchor="middle" font-weight="bold" font-size="13" fill="#333">AEM</text></svg>
+                <div class="trophy-title">Adobe Sales Award</div>
+                <div class="muted">Jan 2017 · Silver</div>
+              </div>
+              <div class="trophy-card">
+                <svg viewBox="0 0 48 48" width="42" height="42"><polygon points="24,6 38,14 34,36 24,42 14,36 10,14" fill="#cd7f32" stroke="#5c3317" stroke-width="2"/><text x="24" y="28" text-anchor="middle" font-weight="bold" font-size="11" fill="#fff">CMU</text></svg>
+                <div class="trophy-title">Senior Leadership</div>
+                <div class="muted">CMU · 2016</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: EXPLORE EARTH (RETRO IMAGE-MAP) -->
+        <section class="box tab-panel" data-section="map">
+          <div class="box-header">
+            <span>01 · Explore Earth! (Clickable World Map)</span>
+            <span style="font-size:11px; font-weight:normal;">Click a glowing pin!!</span>
+          </div>
+          <div class="box-body">
+            <div class="map-stage">
+              <svg viewBox="0 0 560 220" width="100%" style="display:block; max-height:220px;" aria-label="Retro clickable world map">
+                <line x1="0" y1="55" x2="560" y2="55" stroke="#5ab2f5" stroke-dasharray="4 4"/>
+                <line x1="0" y1="110" x2="560" y2="110" stroke="#5ab2f5" stroke-dasharray="4 4"/>
+                <line x1="0" y1="165" x2="560" y2="165" stroke="#5ab2f5" stroke-dasharray="4 4"/>
+                <path d="M55,35 L155,30 L175,65 L140,105 L110,115 L85,95 L60,70 Z" fill="#66cc33" stroke="#1f6600" stroke-width="2"/>
+                <path d="M135,122 L178,132 L195,165 L165,205 L145,195 L130,155 Z" fill="#77dd44" stroke="#1f6600" stroke-width="2"/>
+                <path d="M250,35 L320,30 L330,68 L285,78 L255,68 Z" fill="#66cc33" stroke="#1f6600" stroke-width="2"/>
+                <path d="M258,85 L325,85 L345,130 L315,185 L285,185 L265,135 Z" fill="#88cc44" stroke="#1f6600" stroke-width="2"/>
+                <path d="M325,30 L470,35 L485,88 L435,125 L370,115 L335,80 Z" fill="#66cc33" stroke="#1f6600" stroke-width="2"/>
+                <path d="M435,148 L500,150 L505,188 L450,192 L432,170 Z" fill="#88cc44" stroke="#1f6600" stroke-width="2"/>
+
+                <g class="map-pin" data-region="nyc" tabindex="0" role="button" aria-label="New York City">
+                  <circle cx="152" cy="72" r="7" fill="#ff0000" stroke="#ffffff" stroke-width="2"/>
+                  <text x="162" y="75" font-size="10" font-weight="bold" fill="#000">NYC</text>
+                </g>
+                <g class="map-pin" data-region="sf" tabindex="0" role="button" aria-label="San Francisco and Seattle">
+                  <circle cx="88" cy="74" r="7" fill="#ff6600" stroke="#ffffff" stroke-width="2"/>
+                  <text x="58" y="65" font-size="10" font-weight="bold" fill="#000">SF / SEA</text>
+                </g>
+                <g class="map-pin" data-region="europe" tabindex="0" role="button" aria-label="London and Western Europe">
+                  <circle cx="275" cy="54" r="7" fill="#ff00cc" stroke="#ffffff" stroke-width="2"/>
+                  <text x="242" y="45" font-size="10" font-weight="bold" fill="#000">London/EU</text>
+                </g>
+                <g class="map-pin" data-region="centralasia" tabindex="0" role="button" aria-label="Central Asia 5 Stans">
+                  <circle cx="378" cy="68" r="7" fill="#ffff00" stroke="#000000" stroke-width="2"/>
+                  <text x="348" y="56" font-size="10" font-weight="bold" fill="#000">5 'Stans!</text>
+                </g>
+                <g class="map-pin" data-region="shanghai" tabindex="0" role="button" aria-label="Shanghai China">
+                  <circle cx="448" cy="82" r="7" fill="#00ffff" stroke="#000000" stroke-width="2"/>
+                  <text x="415" y="102" font-size="10" font-weight="bold" fill="#000">Shanghai</text>
+                </g>
+              </svg>
+            </div>
+            <div class="map-readout" id="map-readout">
+              <b>★ Click any pin on the map above!</b> Currently showing: <b>World Atlas Overview</b> — 39 countries, all 50 US states, 8 Canadian provinces/territories, 14,600+ map pins, 173 flights (314,804 miles across 83 airports)!
+            </div>
+            <div class="stat-bar-row">
+              <span class="stat-chip"><b>39</b> Countries</span>
+              <span class="stat-chip"><b>50 / 50</b> US States</span>
+              <span class="stat-chip"><b>14,600</b> Map Pins</span>
+              <span class="stat-chip"><b>173</b> Flights</span>
+              <span class="stat-chip"><b>314,804</b> Miles Flown</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: CODER + TPM SHOP & RESUME -->
+        <section class="box tab-panel" data-section="coder">
+          <div class="box-header">
+            <span>02 · Matt's Coding Shop &amp; Career Quest Log</span>
+            <span class="blink-badge">HOT!!</span>
+          </div>
+          <div class="box-body">
+            <div class="project-grid" style="margin-bottom:10px;">
+              <div class="project-card">
+                <h4>🍔 <a href="https://eatbrandbite.com" target="_blank" rel="noopener noreferrer">Eat Brand Bite</a> <span class="blink-badge">NEW!</span></h4>
+                <p style="margin:0;">Fast-food &amp; limited-edition snack wire tracking <b>168 brands</b> across 29 live feeds, Weekly Polls, Specials On Now (Crumbl, Krispy Kreme, Trader Joe's), Cloudflare Workers + D1!</p>
+              </div>
+              <div class="project-card">
+                <h4>🎻 <a href="https://ariosoquartet.com" target="_blank" rel="noopener noreferrer">Arioso String Quartet</a></h4>
+                <p style="margin:0;">Mom's site (violist Carol Briselli)! 700+ song repertoire explorer, live availability inquiries, and 5-minute uptime monitoring.</p>
+              </div>
+              <div class="project-card">
+                <h4>🃏 <a href="https://github.com/MattBriselli/GamerBoy" target="_blank" rel="noopener noreferrer">GamerBoy Solitaire</a></h4>
+                <p style="margin:0;">React Native iOS/Android Klondike Solitaire with a built-in heuristic solver guaranteeing 100%-solvable winning deals &amp; 3D card flips!</p>
+              </div>
+              <div class="project-card">
+                <h4>🗺️ <a href="/">mattbriselli.com (2026)</a></h4>
+                <p style="margin:0;">Zero-framework personal site with 14,600-pin HTML5 Canvas atlas, 1,426+ cached Letterboxd reviews, <code>llms.txt</code> &amp; <code>resume.json</code>.</p>
+              </div>
+            </div>
+
+            <table class="retro-table">
+              <thead>
+                <tr>
+                  <th>Guild / Company</th>
+                  <th>Rank</th>
+                  <th>Years</th>
+                  <th>Epic Loot / Highlights</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>Google Photos</b><br><span class="muted">Storytelling (NYC)</span></td>
+                  <td>TPM III (L5)</td>
+                  <td>2025–Now</td>
+                  <td>Leads Storytelling &amp; Reminiscing: 2025 Google Photos Recap, Memories, and Video Editing.</td>
+                </tr>
+                <tr>
+                  <td><b>Google Photos</b><br><span class="muted">Foundations (SF)</span></td>
+                  <td>TPM III (L5)</td>
+                  <td>2022–2025</td>
+                  <td>Launched Ultra HDR in Android 14 (ISO gainmaps), Cloud Locked Folder (50 eng), AI Video Key Moments, Q1 2024 Google Healthy Award.</td>
+                </tr>
+                <tr>
+                  <td><b>Google Maps</b><br><span class="muted">Android (SEA/SF)</span></td>
+                  <td>SWE II–III &rarr; TPM II–III</td>
+                  <td>2018–2022</td>
+                  <td>Global Geo Hackathon Winner (Speakeasy TTS in 50 languages), Android 12 Material You Widgets, Incognito Mode, Google SF Culture Lead ($160k budget).</td>
+                </tr>
+                <tr>
+                  <td><b>Adobe Federal</b><br><span class="muted">Project Romeo (VA)</span></td>
+                  <td>SWE &amp; Tech Lead</td>
+                  <td>2016–2018</td>
+                  <td>AEM Sites/Forms/Assets (Java, JS, Sightly), Outlook-style web modules, Jan 2017 Sales Achievement Award.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION 4: ECLECTIC SIDE QUESTS & LETTERBOXD -->
+        <section class="box tab-panel" data-section="quests">
+          <div class="box-header">
+            <span>03 · Eclectic Side Quests &amp; Movie Reviews (@brslli)</span>
+            <span style="font-size:11px; font-weight:normal;">6 Quests + 1,426 Reviews</span>
+          </div>
+          <div class="box-body">
+            <div class="quest-grid" style="margin-bottom:10px;">
+              <div class="quest-card">
+                <b>🧪 Sea Star Genetics</b><br>
+                Carnegie Mellon B.S. Chemistry + Dr. Veronica Hinman's Evo-Devo Lab: gene knockdowns on Sea Stars &amp; Sea Urchins!
+              </div>
+              <div class="quest-card">
+                <b>🎪 Flying Trapeze Catcher</b><br>
+                Camp Cayuga Circus Arts Counselor — caught flying trapeze flyers, performed on lyra, taught juggling &amp; diabolo.
+              </div>
+              <div class="quest-card">
+                <b>🎭 25+ Theatre Shows</b><br>
+                Stage Manager &amp; Director: <i>Spelling Bee</i>, <i>Bat Boy</i>, <i>Rocky Horror</i>, <i>Urinetown</i>, <i>Little Shop of Horrors</i>, <i>Assassins</i> (Gun Wrangler!).
+              </div>
+              <div class="quest-card">
+                <b>🏮 Mandarin in Shanghai</b><br>
+                Summer immersion at Shanghai International Studies University (SISU) + CMU Chinese studies.
+              </div>
+              <div class="quest-card">
+                <b>🌼 Chrysanthemums</b><br>
+                Trading keyboards and viewfinders for soil and pruning shears whenever there's dirt within reach!
+              </div>
+              <div class="quest-card">
+                <b>📽️ $30k Cinema Projector</b><br>
+                Projected $1 movies with CMU AB Films &amp; spearheaded buying a theatre-grade $30,000 projector.
+              </div>
+            </div>
+
+            <div style="background:#eef5ff; border:2px inset #99b3cc; padding:8px; color:#000;">
+              <b>🎬 Matt's Movie Log ("a movie a day or so i say"):</b>
+              <div class="stat-bar-row" style="margin-top:5px;">
+                <span class="stat-chip"><b>2,923</b> Watched</span>
+                <span class="stat-chip"><b>1,426</b> Hosted Reviews</span>
+                <span class="stat-chip"><b>599</b> In Theatres</span>
+                <span class="stat-chip"><b>496</b> ♥ Liked</span>
+                <span class="stat-chip"><b>12+</b> Curated Lists</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: INTERACTIVE WEEKLY POLL + GUESTBOOK -->
+        <section class="box tab-panel" data-section="guestbook">
+          <div class="box-header">
+            <span>Weekly Poll &amp; Sign My Guestbook!!</span>
+            <span style="font-size:11px; font-weight:normal;">Interactive 2002 Fun</span>
+          </div>
+          <div class="box-body">
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <div style="flex:1 1 220px;">
+                <b>📊 Poll of the Week:</b><br>
+                <span class="muted">What's Matt's coolest side quest?</span>
+                <div id="poll-container" style="margin-top:6px;"></div>
+              </div>
+
+              <div style="flex:1 1 260px;">
+                <b>✎ Sign My Guestbook!</b>
+                <form id="guestbook-form" style="margin:6px 0 8px; display:flex; flex-direction:column; gap:5px;">
+                  <input type="text" id="gb-name" class="retro-input" placeholder="Your Screenname (e.g. Neopian_93)" maxlength="28" required>
+                  <input type="text" id="gb-msg" class="retro-input" placeholder="Leave a cool message!! ^_^" maxlength="120" required>
+                  <div>
+                    <button type="submit" class="win98-btn">Post to Guestbook!</button>
+                  </div>
+                </form>
+                <div id="guestbook-list">
+                  <div class="guest-entry">
+                    <b>xX_ShoyruFan_Xx</b> <span class="muted">(Dec 2002)</span><br>
+                    omg awesome page!! ur world map is SO cool, love the 50 states trophy!! ~*~
+                  </div>
+                  <div class="guest-entry">
+                    <b>CarnegieChemist</b> <span class="muted">(Nov 2002)</span><br>
+                    sea star gene knockdowns AND flying trapeze?! u get 10/10 neomails :D
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- WEBRING, 88x31 BUTTONS & HIT COUNTER FOOTER -->
+        <div class="webring-bar">
+          <b>~*~ The 1993 Kids &amp; Eclectic Explorers WebRing ~*~</b><br>
+          [ <a href="#prev" id="ring-prev">&laquo; Prev Site</a> |
+          <a href="#rand" id="ring-rand">Random Site</a> |
+          <a href="#next" id="ring-next">Next Site &raquo;</a> ]
+          <span id="ring-toast" style="margin-left:6px; font-weight:bold;"></span>
+        </div>
+
+        <div class="buttons-88x31" aria-label="Classic 88 by 31 web buttons">
+          <div class="btn-88" style="background:#003399; color:#ffcc00;">NEOPETS<br>2002 FAN</div>
+          <div class="btn-88" style="background:#e0e0e0; color:#000000;">MADE WITH<br>NOTEPAD</div>
+          <div class="btn-88" style="background:#006699; color:#ffffff;">BEST VIEWED<br>800 x 600</div>
+          <div class="btn-88" style="background:#ff6600; color:#ffffff;">HTML 4.01<br>VALID!</div>
+          <div class="btn-88" style="background:#006600; color:#ccff00;">Y2K<br>COMPLIANT</div>
+          <div class="btn-88" style="background:#cc0000; color:#ffff00;">NO POP-UPS<br>PLEASE!</div>
+        </div>
+
+        <div style="text-align:center; padding:6px 0 4px; font-size:11px;">
+          You are visitor number:
+          <span class="hit-counter" id="hit-counter" title="Click to increment!">
+            <span class="hit-digit">0</span>
+            <span class="hit-digit">0</span>
+            <span class="hit-digit">1</span>
+            <span class="hit-digit">4</span>
+            <span class="hit-digit">6</span>
+            <span class="hit-digit">0</span>
+            <span class="hit-digit">1</span>
+          </span>
+          <div class="muted" style="margin-top:6px;">
+            &copy; 2002 Matt Briselli &middot; <a href="/">Return to the modern site (2026)</a>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+<script>
+(function () {
+  const skinBtns = document.querySelectorAll('[data-set-skin]');
+  skinBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const skin = btn.getAttribute('data-set-skin');
+      document.body.setAttribute('data-skin', skin);
+      skinBtns.forEach(b => b.classList.toggle('active-skin', b === btn));
+    });
+  });
+
+  const navBtns = document.querySelectorAll('[data-tab]');
+  const panels = document.querySelectorAll('.tab-panel');
+  const viewAllBtn = document.getElementById('view-all-btn');
+
+  function setTab(tab) {
+    navBtns.forEach(b => b.classList.toggle('active', b.getAttribute('data-tab') === tab));
+    panels.forEach(p => {
+      if (tab === 'all' || p.getAttribute('data-section') === tab) {
+        p.classList.remove('hidden-panel');
+      } else {
+        p.classList.add('hidden-panel');
+      }
+    });
+  }
+  navBtns.forEach(btn => btn.addEventListener('click', () => setTab(btn.getAttribute('data-tab'))));
+  viewAllBtn.addEventListener('click', () => setTab('all'));
+
+  const clockEl = document.getElementById('nst-clock');
+  function updateClock() {
+    const now = new Date();
+    clockEl.textContent = now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' });
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+
+  let np = 14600;
+  const npEl = document.getElementById('np-count');
+  const petMood = document.getElementById('pet-mood');
+  const petHunger = document.getElementById('pet-hunger');
+  const petLog = document.getElementById('pet-log');
+  const foods = ['Giant Bacon & Broccoli Omelette', 'Crumbl Cookie (BrandBite)', 'Starry Slushie', 'Chrysanthemum Tea'];
+  const toys = ['Flying Trapeze Ring', 'Vintage Film Camera', 'Sea Star Plushie', 'Solitaire Deck'];
+
+  document.getElementById('feed-pet-btn').addEventListener('click', () => {
+    const food = foods[Math.floor(Math.random() * foods.length)];
+    petHunger.textContent = 'VERY bloated!';
+    petMood.textContent = 'overjoyed!!';
+    np += 50;
+    npEl.textContent = np.toLocaleString();
+    petLog.textContent = 'Fed ' + food + '! (+50 NP)';
+  });
+  document.getElementById('play-pet-btn').addEventListener('click', () => {
+    const toy = toys[Math.floor(Math.random() * toys.length)];
+    petMood.textContent = 'ecstatic!! ^_^';
+    np += 25;
+    npEl.textContent = np.toLocaleString();
+    petLog.textContent = 'Played with ' + toy + '! (+25 NP)';
+  });
+
+  const mapReadout = document.getElementById('map-readout');
+  const regionCopy = {
+    nyc: '<b>🗽 New York City (Home Base!):</b> Leading Google Photos Storytelling (Recap, Memories & Video Editing). Countless theatre nights & 599 movies seen in theatres!',
+    sf: '<b>🌉 San Francisco & Seattle:</b> 6 years in SF (3 with a Pacific Ocean bedroom view!), Google Maps Android Platform & Photos Foundations (Ultra HDR / Locked Folder), plus PCNW fine art photography in Seattle.',
+    europe: '<b>🇬🇧 London & Western Europe:</b> Lived 1 month in London + 1 month across Western Europe — part of 39 countries & 14,600+ map pins.',
+    centralasia: '<b>🏔️ Central Asia (All 5 \'Stans!):</b> Explored Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan!',
+    shanghai: '<b>🏮 Shanghai, China:</b> Summer study abroad at Shanghai International Studies University (Mandarin Chinese immersion).'
+  };
+  document.querySelectorAll('.map-pin').forEach(pin => {
+    const show = () => {
+      const key = pin.getAttribute('data-region');
+      mapReadout.innerHTML = regionCopy[key] || '';
+    };
+    pin.addEventListener('click', show);
+    pin.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+  });
+
+  const pollData = [
+    { id: 'trapeze', label: 'Flying Trapeze Catcher', votes: 42 },
+    { id: 'stans', label: '50 States + All 5 \'Stans', votes: 58 },
+    { id: 'seastar', label: 'Sea Star Gene Knockdowns', votes: 31 },
+    { id: 'mums', label: 'Planting Chrysanthemums', votes: 24 }
+  ];
+  let voted = false;
+  const pollContainer = document.getElementById('poll-container');
+
+  function renderPoll() {
+    const total = pollData.reduce((s, o) => s + o.votes, 0);
+    pollContainer.innerHTML = pollData.map(o => {
+      const pct = Math.round((o.votes / total) * 100);
+      return `
+        <div class="poll-option">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+            <span>${o.label}</span>
+            ${voted
+              ? `<b>${pct}% (${o.votes})</b>`
+              : `<button type="button" class="win98-btn" data-vote="${o.id}">Vote!</button>`}
+          </div>
+          <div class="poll-bar-bg"><div class="poll-bar-fill" style="width:${pct}%"></div></div>
+        </div>
+      `;
+    }).join('') + (voted ? '<div class="muted">Thanks for voting!! (+100 NP)</div>' : '');
+
+    pollContainer.querySelectorAll('[data-vote]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = pollData.find(x => x.id === btn.getAttribute('data-vote'));
+        if (item) item.votes++;
+        voted = true;
+        np += 100;
+        npEl.textContent = np.toLocaleString();
+        renderPoll();
+      });
+    });
+  }
+  renderPoll();
+
+  const gbForm = document.getElementById('guestbook-form');
+  const gbList = document.getElementById('guestbook-list');
+  gbForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('gb-name').value.trim();
+    const msg = document.getElementById('gb-msg').value.trim();
+    if (!name || !msg) return;
+    const entry = document.createElement('div');
+    entry.className = 'guest-entry';
+    const b = document.createElement('b');
+    b.textContent = name;
+    const span = document.createElement('span');
+    span.className = 'muted';
+    span.textContent = ' (Just Now · 2002)';
+    const br = document.createElement('br');
+    const txt = document.createTextNode(msg);
+    entry.append(b, span, br, txt);
+    gbList.prepend(entry);
+    gbForm.reset();
+    np += 150;
+    npEl.textContent = np.toLocaleString();
+  });
+
+  const ringToast = document.getElementById('ring-toast');
+  const ringSites = [
+    'Teleporting to: GeoCities/SiliconValley/9393...',
+    'Teleporting to: Angelfire/ShoyruShrine2002...',
+    'Teleporting to: EatBrandBite.com (1999 Snack Wire)...'
+  ];
+  ['ring-prev', 'ring-rand', 'ring-next'].forEach((id, i) => {
+    document.getElementById(id).addEventListener('click', (e) => {
+      e.preventDefault();
+      ringToast.textContent = ringSites[i];
+    });
+  });
+
+  let hits = 14601;
+  const hitCounter = document.getElementById('hit-counter');
+  hitCounter.addEventListener('click', () => {
+    hits++;
+    const padded = String(hits).padStart(7, '0');
+    hitCounter.innerHTML = padded.split('').map(d => `<span class="hit-digit">${d}</span>`).join('');
+  });
+
+  let audioCtx = null;
+  let midiTimer = null;
+  let midiOn = false;
+  const midiBtn = document.getElementById('midi-btn');
+  const melody = [523.25, 659.25, 783.99, 659.25, 880.00, 783.99, 659.25, 587.33,
+                  523.25, 587.33, 659.25, 783.99, 659.25, 523.25, 587.33, 0];
+  let step = 0;
+
+  function playNote(freq) {
+    if (!audioCtx || freq === 0) return;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'square';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.035, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.22);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.23);
+  }
+
+  midiBtn.addEventListener('click', () => {
+    if (!midiOn) {
+      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      midiOn = true;
+      midiBtn.textContent = '♪ MIDI: ON';
+      midiBtn.classList.add('active-skin');
+      step = 0;
+      midiTimer = setInterval(() => {
+        playNote(melody[step % melody.length]);
+        step++;
+      }, 240);
+    } else {
+      midiOn = false;
+      clearInterval(midiTimer);
+      midiBtn.textContent = '♪ MIDI: OFF';
+      midiBtn.classList.remove('active-skin');
+    }
+  });
+})();
+</script>
+</body>
+</html>
