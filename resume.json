@@ -211,9 +211,9 @@
   ],
   "projects": [
     {
-      "name": "JustExplore — Real-World Fog of War (Flagship Passion Project)",
+      "name": "JustExplore — Real-World Exploration Map (Flagship Passion Project)",
       "url": "https://justexplore.app",
-      "description": "Cross-platform (iOS & Android, React Native + Expo TypeScript) real-world exploration app turning any neighborhood and the entire planet into a living Fog of War adventure. Built on an Uber H3 hexagonal grid (res 10, ~65m hexes) with strict O(viewport) spatial scaling for both day-1 walkers and multi-continent power users, dynamic OpenStreetMap Towers & Shrine Quests in any city on Earth, stylized twilight/parchment/midnight fog themes, ultra-low-power motion-gated GPS tracking (sleeping when stationary or in vehicles >36 km/h), and 100% local-only privacy in on-device SQLite (coordinates never leave the phone)."
+      "description": "Cross-platform (iOS & Android, React Native + Expo TypeScript) real-world exploration app turning any neighborhood and the entire planet into a living mist-clearing adventure. Built on an Uber H3 hexagonal grid (res 10, ~65m hexes) with strict O(viewport) spatial scaling for both day-1 walkers and multi-continent power users, dynamic OpenStreetMap Towers & Shrine Quests in any city on Earth, stylized twilight/parchment/midnight fog themes, ultra-low-power motion-gated GPS tracking (sleeping when stationary or in vehicles >36 km/h), and 100% local-only privacy in on-device SQLite (coordinates never leave the phone)."
     },
     {
       "name": "Arioso String Quartet (Mom's Site)",
