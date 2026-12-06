@@ -1133,12 +1133,48 @@
     color: var(--text-secondary);
   }
 
-  .featured-card {
-    background-color: var(--bg-surface);
-    border-color: var(--border-strong);
+  .justexplore-card {
+    background-color: light-dark(#faf7f2, #17212b);
+    background-image:
+      radial-gradient(280px 180px at 8% 0%, light-dark(rgba(92, 174, 232, 0.24), rgba(92, 174, 232, 0.2)), transparent 70%),
+      radial-gradient(260px 180px at 94% 12%, light-dark(rgba(181, 163, 229, 0.24), rgba(181, 163, 229, 0.18)), transparent 68%),
+      radial-gradient(240px 160px at 56% 100%, light-dark(rgba(238, 150, 119, 0.16), rgba(109, 194, 154, 0.12)), transparent 70%);
+    border-color: light-dark(rgba(58, 140, 200, 0.36), rgba(92, 174, 232, 0.34));
 
-    @media (min-width: 44rem) {
-      grid-column: 1 / -1;
+    &:hover {
+      border-color: light-dark(#3a8cc8, #5caee8);
+    }
+
+    & .badge {
+      background-color: light-dark(#dcebf7, rgba(92, 174, 232, 0.2));
+      color: light-dark(#246da3, #8ed0fa);
+      border-color: light-dark(rgba(58, 140, 200, 0.28), rgba(92, 174, 232, 0.32));
+    }
+
+    & .card-title-link:hover,
+    & .card-title-link:focus-visible {
+      color: light-dark(#2c78b3, #7cc4f5);
+      text-decoration-color: #f6d686;
+    }
+
+    & .tag-list li:nth-child(4n + 1) {
+      background-color: light-dark(#edf5fc, rgba(92, 174, 232, 0.16));
+      border-color: light-dark(rgba(92, 174, 232, 0.35), rgba(92, 174, 232, 0.3));
+    }
+
+    & .tag-list li:nth-child(4n + 2) {
+      background-color: light-dark(#fdebe3, rgba(238, 150, 119, 0.16));
+      border-color: light-dark(rgba(238, 150, 119, 0.4), rgba(238, 150, 119, 0.3));
+    }
+
+    & .tag-list li:nth-child(4n + 3) {
+      background-color: light-dark(#e6f6ee, rgba(109, 194, 154, 0.16));
+      border-color: light-dark(rgba(109, 194, 154, 0.4), rgba(109, 194, 154, 0.3));
+    }
+
+    & .tag-list li:nth-child(4n + 4) {
+      background-color: light-dark(#f0ecfb, rgba(181, 163, 229, 0.16));
+      border-color: light-dark(rgba(181, 163, 229, 0.42), rgba(181, 163, 229, 0.3));
     }
   }
 
