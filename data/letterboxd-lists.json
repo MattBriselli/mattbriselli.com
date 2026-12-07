@@ -1,6 +1,6 @@
 {
   "profileUrl": "https://letterboxd.com/brslli/lists/",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "totalListsCount": 12,
   "lists": [
     {
@@ -8,7 +8,7 @@
       "slug": "watched-in-2026",
       "title": "Watched in 2026",
       "url": "https://letterboxd.com/brslli/list/watched-in-2026/",
-      "filmCount": 294,
+      "filmCount": 298,
       "isRanked": true,
       "category": "yearly",
       "description": "An ordered list of (basically*) all of the things that I watched in 2026. * I’m not including shorts, so anything ~50mins or longer makes the cut.",
@@ -454,11 +454,463 @@
       ]
     },
     {
+      "id": "58695653",
+      "slug": "hey-thats-the-name-of-the-movie",
+      "title": "Hey! That’s the name of the movie",
+      "url": "https://letterboxd.com/brslli/list/hey-thats-the-name-of-the-movie/",
+      "filmCount": 202,
+      "isRanked": false,
+      "category": "tropes",
+      "description": "Cinematic movies in which the movie’s name is said aloud during the movie’s runtime (often, but not exclusively, in an obvious way).",
+      "films": [
+        {
+          "title": "Here",
+          "year": "2024",
+          "filmBoxdId": "zscS",
+          "link": "https://boxd.it/8Hf3nD",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/9/1/844991-here-2024-0-600-0-900-crop.jpg?v=49944d6ac0",
+          "rating": 1.5,
+          "reviewSnippet": "Have you ever gotten too high and stared at a wall sconce and thought, “what have you seen?” Then you  take another rip off you…"
+        },
+        {
+          "title": "Companion",
+          "year": "2025",
+          "filmBoxdId": "F04o",
+          "link": "https://boxd.it/8E9vFV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/7/2/977172-companion-2025-0-600-0-900-crop.jpg?v=66c5c946ec",
+          "rating": 3.5,
+          "reviewSnippet": "This was fun as hell. Go into this as blind as you can, don’t watch the trailers."
+        },
+        {
+          "title": "Presence",
+          "year": "2024",
+          "filmBoxdId": "H88i",
+          "link": "https://boxd.it/8G9dI1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/7/9/3/7/1027937-presence-2024-0-600-0-900-crop.jpg?v=e47f97445a",
+          "rating": 2.5,
+          "reviewSnippet": "Some very smooth camera work, but this just wasn’t for me. I didn’t love the story, I found it really predictable."
+        },
+        {
+          "title": "The Room Next Door",
+          "year": "2024",
+          "filmBoxdId": "Fb4k",
+          "link": "https://boxd.it/8voTT7",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/0/0/981400-the-room-next-door-0-600-0-900-crop.jpg?v=6eabb7ce9a",
+          "rating": 2.5,
+          "reviewSnippet": "I’m fairly mixed on this one, because while I found Julianne Moore and Tilda Swinton great, I really didn’t like either Tilda o…"
+        },
+        {
+          "title": "Erin Brockovich",
+          "year": "2000",
+          "filmBoxdId": "2al2",
+          "link": "https://boxd.it/8tXThp",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/6/4/0/51640-erin-brockovich-0-600-0-900-crop.jpg?v=6d5ed6af13",
+          "rating": 4,
+          "reviewSnippet": "It’s hard to think of a protagonist that you root for more than Erin. Sometime you need to trust your gut and find a way to get…"
+        },
+        {
+          "title": "Do the Right Thing",
+          "year": "1989",
+          "filmBoxdId": "29gA",
+          "link": "https://boxd.it/8l5jGj",
+          "poster": "https://a.ltrbxd.com/resized/sm/upload/zm/fz/vn/ie/obNQLtdeJy3IiKnExWoWBJH8V67-0-600-0-900-crop.jpg?v=b4926532f8",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "While I’m always going to root for some named Mookie wearing a Dodgers uniform, Mookie is an awful pizza delivery guy. That bei…"
+        },
+        {
+          "title": "Abigail",
+          "year": "2024",
+          "filmBoxdId": "G0NA",
+          "link": "https://boxd.it/8dYGS1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/0/1/2/8/5/1001285-abigail-0-600-0-900-crop.jpg?v=39f001008d",
+          "rating": 2.5,
+          "reviewSnippet": "The weakest part of this was the dialogue. I enjoyed the whole ensemble cast and the direction a decent amount."
+        },
+        {
+          "title": "Lee",
+          "year": "2023",
+          "filmBoxdId": "vpTG",
+          "link": "https://boxd.it/8d5b3B",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/8/7/7/2/748772-lee-2023-0-600-0-900-crop.jpg?v=e7b2eb09ce",
+          "rating": 2.5,
+          "reviewSnippet": "Going through all of the Oscar likelies, and this was just the most meh. I’m tired of doing WWII flicks, especially when they’r…"
+        },
+        {
+          "title": "Nosferatu",
+          "year": "2024",
+          "filmBoxdId": "f5eG",
+          "link": "https://boxd.it/8agEil",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/9/5/0/5/359505-nosferatu-2024-0-600-0-900-crop.jpg?v=a12d4ad648",
+          "rating": 3.5,
+          "reviewSnippet": "Robert Eggers’ Nosferatu was some really quality horror. More jump scares than I would’ve preferred, but a really haunting aest…"
+        },
+        {
+          "title": "A Complete Unknown",
+          "year": "2024",
+          "filmBoxdId": "oBYa",
+          "link": "https://boxd.it/85LBQB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/8/6/5/8/3/586583-a-complete-unknown-0-600-0-900-crop.jpg?v=f14ab6ecf6",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "Timmy could do it all: sing, play guitar, play harmonica, but the one skill that he didn’t pick up was motorcycle riding. The v…"
+        },
+        {
+          "title": "Maria",
+          "year": "2024",
+          "filmBoxdId": "Dh4c",
+          "link": "https://boxd.it/884Dwp",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/6/0/4/0/936040-maria-2024-0-600-0-900-crop.jpg?v=66ba1a738c",
+          "rating": 2.5,
+          "reviewSnippet": "Technically, this was well put together, but it really wasn’t for me and it felt quite flat. I really did like Angelina’s perfo…"
+        },
+        {
+          "title": "Juror #2",
+          "year": "2024",
+          "filmBoxdId": "FRwU",
+          "link": "https://boxd.it/7SOAcT",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/9/7/7/2/2/997722-juror-2-0-600-0-900-crop.jpg?v=14601fa694",
+          "rating": 3,
+          "reviewSnippet": "One Guilty Man"
+        },
+        {
+          "title": "Emilia Pérez",
+          "year": "2024",
+          "filmBoxdId": "AP3G",
+          "link": "https://boxd.it/7PrjSF",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/6/0/8/877608-emilia-perez-0-600-0-900-crop.jpg?v=cc7782128e",
+          "rating": 3,
+          "reviewSnippet": "This was good, but ironically I wish it was more of an operetta. Selena had a much larger arc in the second half, and didn’t si…"
+        },
+        {
+          "title": "Anora",
+          "year": "2024",
+          "filmBoxdId": "Egcw",
+          "link": "https://boxd.it/7E6HiP",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/9/5/4/0/959540-anora-0-600-0-900-crop.jpg?v=6f92877033",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "This was such a blast and a whirlwind of a time. Anora left me feeling so satisfied in the end, like I got to experience a whol…"
+        },
+        {
+          "title": "IF",
+          "year": "2024",
+          "filmBoxdId": "nJwG",
+          "link": "https://boxd.it/7z6PSL",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/6/5/6/5/5/565655-if-0-600-0-900-crop.jpg?v=21d87db193",
+          "rating": 1.5,
+          "reviewSnippet": "Fosters Home for Imaginary Friends walked so this movie could kinda stumble around for a bit. They even took the name Blue!"
+        },
+        {
+          "title": "The Substance",
+          "year": "2024",
+          "filmBoxdId": "zanS",
+          "link": "https://boxd.it/7xYiBH",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/8/1/4/0/838140-the-substance-0-600-0-900-crop.jpg?v=ab9e1072f8",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "I’m so glad that I started watching horror because of films like this. This was such a fun mix of body horror with a satire abo…"
+        },
+        {
+          "title": "Saturday Night",
+          "year": "2024",
+          "filmBoxdId": "Gpfo",
+          "link": "https://boxd.it/7t4g5V",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/0/6/8/3/1010683-saturday-night-0-600-0-900-crop.jpg?v=f4857efc36",
+          "rating": 3,
+          "reviewSnippet": "It’s the Lorne Michaels show and his life is stressful, but Lorne is always able to remain calm and composed and clear eyed for…"
+        },
+        {
+          "title": "Smile",
+          "year": "2022",
+          "filmBoxdId": "xjfE",
+          "link": "https://boxd.it/7hxYAj",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/9/3/8/8/3/793883-smile-0-600-0-900-crop.jpg?v=54791d7575",
+          "rating": 2.5,
+          "reviewSnippet": "Pretty simple horror, but quite effective. My main complaints were it felt a bit slow in a few places, and relied way too heavi…"
+        },
+        {
+          "title": "Reagan",
+          "year": "2024",
+          "filmBoxdId": "o2QA",
+          "link": "https://boxd.it/7ehsff",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/7/3/0/8/2/573082-reagan-0-600-0-900-crop.jpg?v=af733427cb",
+          "rating": 1.5,
+          "reviewSnippet": "Wow, what a weird movie. The whole thing is set from a 2020s Russian POV, and everything is narrated by these Soviet sympathize…"
+        },
+        {
+          "title": "Blink Twice",
+          "year": "2024",
+          "filmBoxdId": "vIOg",
+          "link": "https://boxd.it/7aa0SN",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/5/6/0/4/2/756042-blink-twice-0-600-0-900-crop.jpg?v=2f35ddcd4e",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "This is the spiritual successor to Get Out in so many ways, certainly including this being an extremely strong directorial debu…"
+        },
+        {
+          "title": "Late Night with the Devil",
+          "year": "2023",
+          "filmBoxdId": "zo6G",
+          "link": "https://boxd.it/8Hsj8l",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/3/4/1/5/843415-late-night-with-the-devil-0-600-0-900-crop.jpg?v=b6c384f7c5",
+          "rating": 3.5,
+          "reviewSnippet": "This was a lot of fun. The “found footage” documentary style intro worked for me, and David Dastmalchian was able to carry the…"
+        },
+        {
+          "title": "Paddington in Peru",
+          "year": "2024",
+          "filmBoxdId": "iJve",
+          "link": "https://boxd.it/8M8jjt",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/6/4/8/2/446482-paddington-in-peru-0-600-0-900-crop.jpg?v=929c78758b",
+          "rating": 3,
+          "reviewSnippet": "Antonio Banderas and Olivia Colman were giving it their all, everything else was fine and sweet."
+        },
+        {
+          "title": "Apple Cider Vinegar",
+          "year": "2025",
+          "filmBoxdId": "SMcm",
+          "link": "https://boxd.it/8N7CWB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/5/4/9/9/1305499-apple-cider-vinegar-2025-0-600-0-900-crop.jpg?v=ac065c657a",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "This is one of those “true story” miniseries where you immediately need to know what actually happened afterwards. It’s 6hrs lo…"
+        },
+        {
+          "title": "The Monkey",
+          "year": "2025",
+          "filmBoxdId": "Gwiu",
+          "link": "https://boxd.it/8W7hiL",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/9/3/1013393-the-monkey-2025-0-600-0-900-crop.jpg?v=ac27f20e5a",
+          "rating": 2.5,
+          "reviewSnippet": "Familial Destination"
+        },
+        {
+          "title": "Mickey 17",
+          "year": "2025",
+          "filmBoxdId": "q1Dk",
+          "link": "https://boxd.it/932ZTJ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/0/2/8/1/620281-mickey-17-0-600-0-900-crop.jpg?v=93e4d2af6d",
+          "rating": 3.5,
+          "reviewSnippet": "I loved a lot of this, and just would’ve preferred a bit less narration - despite how charming Robert Pattinson was at it. Mark…"
+        },
+        {
+          "title": "After Hours",
+          "year": "1985",
+          "filmBoxdId": "1VfS",
+          "link": "https://boxd.it/95O87B",
+          "poster": "https://a.ltrbxd.com/resized/sm/upload/2z/7c/vx/lo/qpr5tRmvyx4rbv1gKMKbW1v5JUC-0-600-0-900-crop.jpg?v=3f65cdcb25",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "And that’s why I never leave my house after dark"
+        },
+        {
+          "title": "I'm Thinking of Ending Things",
+          "year": "2020",
+          "filmBoxdId": "i4IQ",
+          "link": "https://boxd.it/98zR2N",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/0/8/0/6/430806-i-m-thinking-of-ending-things-0-600-0-900-crop.jpg?v=16bd3ec573",
+          "rating": 3,
+          "reviewSnippet": "A film made for someone smarter than me. I kinda got it, I think"
+        },
+        {
+          "title": "Black Bag",
+          "year": "2025",
+          "filmBoxdId": "KRbM",
+          "link": "https://boxd.it/99hCh7",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/6/7/5/5/1116755-black-bag-2025-0-600-0-900-crop.jpg?v=7dbc1baf6f",
+          "rating": 3,
+          "reviewSnippet": "Spies Who Fuck."
+        },
+        {
+          "title": "The Predator",
+          "year": "2018",
+          "filmBoxdId": "bDw2",
+          "link": "https://boxd.it/9a2nLZ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/2/7/7/3/5/1/277351-the-predator-0-600-0-900-crop.jpg?v=9ba96984b4",
+          "rating": 1.5,
+          "reviewSnippet": "Impressively bad script"
+        },
+        {
+          "title": "Thunderbolts*",
+          "year": "2025",
+          "filmBoxdId": "BfbQ",
+          "link": "https://boxd.it/9Aj18T",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
+          "rating": 3,
+          "reviewSnippet": "Very paint-by-numbers movie, which still managed to be better than the average Marvel movie. But those accents, oof"
+        },
+        {
+          "title": "Another Simple Favor",
+          "year": "2025",
+          "filmBoxdId": "AO6k",
+          "link": "https://boxd.it/9EXluV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/2/4/0/877240-another-simple-favor-0-600-0-900-crop.jpg?v=88c4688885",
+          "rating": 1.5,
+          "reviewSnippet": "This was ridiculous and stupid, but not in a good way."
+        },
+        {
+          "title": "Love Hurts",
+          "year": "2025",
+          "filmBoxdId": "KyBc",
+          "link": "https://boxd.it/9F5HpT",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/0/9/6/0/9/1109609-love-hurts-2025-0-600-0-900-crop.jpg?v=4369814548",
+          "rating": 2,
+          "reviewSnippet": "The action was very coherent, and that was about it. The dialogue, story, performance, basically everything else was really not…"
+        },
+        {
+          "title": "Rogue One: A Star Wars Story",
+          "year": "2016",
+          "filmBoxdId": "aPvy",
+          "link": "https://boxd.it/9HSj7R",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/2/5/8/1/2/8/258128-rogue-one-a-star-wars-story-0-600-0-900-crop.jpg?v=eff30d0282",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "Watching this just after finishing season two of Andor really hits different. They really landed the series finale perfectly ri…"
+        },
+        {
+          "title": "Heart Eyes",
+          "year": "2025",
+          "filmBoxdId": "NHOK",
+          "link": "https://boxd.it/9ITead",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/4/6/5/1/1184651-heart-eyes-0-600-0-900-crop.jpg?v=423007bf45",
+          "rating": 2.5,
+          "reviewSnippet": "The number of cops that were killed holding guns (pointed at Heart Eyes!!) without firing them. I hate when movies turn me into…"
+        },
+        {
+          "title": "Nonnas",
+          "year": "2025",
+          "filmBoxdId": "HxlQ",
+          "link": "https://boxd.it/9J1PcV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/3/1/1037631-nonnas-0-600-0-900-crop.jpg?v=bc0631c706",
+          "rating": 2.5,
+          "reviewSnippet": "One of the most paint-by-numbers movies I’ve seen, but it did feel like Nonnas was an actual passion project of Vince’s. The on…"
+        },
+        {
+          "title": "Mission: Impossible – The Final Reckoning",
+          "year": "2025",
+          "filmBoxdId": "l7A2",
+          "link": "https://boxd.it/9MWbtN",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/3/4/0/3/503403-mission-impossible-the-final-reckoning-0-600-0-900-crop.jpg?v=00eae3744d",
+          "rating": 3.5,
+          "reviewSnippet": "This was a bit less ridiculous than many of the entries in the series. It was a solid ending - though, as with so many of the M…"
+        },
+        {
+          "title": "The Phoenician Scheme",
+          "year": "2025",
+          "filmBoxdId": "H0Ca",
+          "link": "https://boxd.it/9QwySv",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/0/4/7/1025047-the-phoenician-scheme-0-600-0-900-crop.jpg?v=606059b69f",
+          "rating": 2.5,
+          "reviewSnippet": "In the pantheon of movies, this was one that existed. Everyone was good, Wes was Andersoning, but the movie just didn’t coalesc…"
+        },
+        {
+          "title": "Dog Man",
+          "year": "2025",
+          "filmBoxdId": "t6Iq",
+          "link": "https://boxd.it/9ShKe1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/6/9/3/7/3/3/693733-dog-man-0-600-0-900-crop.jpg?v=ac7ec8741e",
+          "rating": 2.5,
+          "reviewSnippet": "Certainly a kids movie, but it was fine. It’s been a while since I’ve disliked what Dreamworks has put out."
+        },
+        {
+          "title": "Predator: Killer of Killers",
+          "year": "2025",
+          "filmBoxdId": "QYvQ",
+          "link": "https://boxd.it/9Woj0h",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/5/6/7/1262567-predator-killer-of-killers-0-600-0-900-crop.jpg?v=937d8a8ccf",
+          "rating": 3,
+          "reviewSnippet": "A series of vignettes, told across centuries and continents, through lifelike dynamic animation. Each of the chapters weaves an…"
+        },
+        {
+          "title": "Snow White",
+          "year": "2025",
+          "filmBoxdId": "fVuc",
+          "link": "https://boxd.it/9ZATKr",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/9/5/9/0/379590-disneys-snow-white-0-600-0-900-crop.jpg?v=150e421404",
+          "rating": 1.5,
+          "reviewSnippet": "Who wants a mirror that can only tell them who’s the hottest person in your country? That’s more of a monkey’s paw curse than a…"
+        },
+        {
+          "title": "Are You There God? It's Me, Margaret.",
+          "year": "2023",
+          "filmBoxdId": "kiYC",
+          "link": "https://boxd.it/a3snYr",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/3/9/5/1/483951-are-you-there-god-it-s-me-margaret--0-600-0-900-crop.jpg?v=cbd73d07a9",
+          "rating": 4,
+          "reviewSnippet": "This was a really sweet, heartfelt, bildungsroman. Though it certainly didn’t feel like it was made for me, as a child that gre…"
+        },
+        {
+          "title": "A Minecraft Movie",
+          "year": "2025",
+          "filmBoxdId": "zRro",
+          "link": "https://boxd.it/a4xVWt",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/6/9/1/854691-a-minecraft-movie-0-600-0-900-crop.jpg?v=074e7fed9e",
+          "rating": 1.5,
+          "reviewSnippet": "I liked the part at the end, when the main kid is writing software with a soldering iron."
+        },
+        {
+          "title": "28 Days Later",
+          "year": "2002",
+          "filmBoxdId": "2aXU",
+          "link": "https://boxd.it/a4CyeN",
+          "poster": "https://a.ltrbxd.com/resized/sm/upload/qr/28/nz/3f/xaYdxi1PBEAYvqknvAmMPK5Eff3-0-600-0-900-crop.jpg?v=22d7237ed9",
+          "rating": 4,
+          "reviewSnippet": "Excellent zombie movie, even though it was shot on a potato."
+        },
+        {
+          "title": "28 Weeks Later",
+          "year": "2007",
+          "filmBoxdId": "28Bi",
+          "link": "https://boxd.it/a4GvL3",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/7/2/50972-28-weeks-later-0-600-0-900-crop.jpg?v=811010e540",
+          "rating": 2.5,
+          "reviewSnippet": "An interesting enough premise, but the execution just wasn’t there. If anything, this makes 28 Days Later look so much better b…"
+        },
+        {
+          "title": "28 Years Later",
+          "year": "2025",
+          "filmBoxdId": "FEGM",
+          "link": "https://boxd.it/a4OzTV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/9/2/7/8/6/992786-28-years-later-0-600-0-900-crop.jpg?v=014e09c066",
+          "rating": 3,
+          "reviewSnippet": "A fitting end to the trilogy (which I binged today). This script had a lot to say about everything from lip filler to death."
+        },
+        {
+          "title": "I Know What You Did Last Summer",
+          "year": "1997",
+          "filmBoxdId": "2588",
+          "link": "https://boxd.it/a6oCu1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/6/3/8/49638-i-know-what-you-did-last-summer-0-600-0-900-crop.jpg?v=0800c84ab8",
+          "rating": 2,
+          "reviewSnippet": "I hadn’t seen this movie before, but I’d seen about a dozen parodies of it, so nothing felt new or special. It was more nautica…"
+        },
+        {
+          "title": "My Mom Jayne",
+          "year": "2025",
+          "filmBoxdId": "Uajy",
+          "link": "https://boxd.it/acMn03",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/8/6/0/2/1338602-my-mom-jayne-0-600-0-900-crop.jpg?v=cead38776e",
+          "rating": 4,
+          "reviewSnippet": "A really beautiful and intimate telling of the lives of Jayne Mansfield and+by Mariska Hargitay, which leaves you loving both s…"
+        },
+        {
+          "title": "Pineapple Express",
+          "year": "2008",
+          "filmBoxdId": "1WRS",
+          "link": "https://boxd.it/al6fu7",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/4/6/2/46462-pineapple-express-0-600-0-900-crop.jpg?v=671682c7b0",
+          "rating": 2.5,
+          "reviewSnippet": "This felt extremely of its time, in all of the ways, good and bad. It’s aged about as well as Franco’s career in 2025, at some…"
+        }
+      ]
+    },
+    {
       "id": "39077657",
       "slug": "set-at-christmas",
       "title": "Set at Christmas 🎄",
       "url": "https://letterboxd.com/brslli/list/set-at-christmas/",
-      "filmCount": 61,
+      "filmCount": 62,
       "isRanked": false,
       "category": "places-seasons",
       "description": "At least one scene in the film is set during Christmas, or the Christmas season, or a Christmas-y activity is being done.",
@@ -893,6 +1345,464 @@
           "poster": "https://a.ltrbxd.com/resized/sm/upload/ou/6a/j4/uh/lvEenO2CikD4Zo3rFK1flAU99Pr-0-600-0-900-crop.jpg?v=1a3d11da89",
           "rating": 3,
           "reviewSnippet": "When Judge Reinhold is whacking it, I’m picturing an undercover Cameron Crowe, hidden in a bathroom closet, furiously scribblin…"
+        }
+      ]
+    },
+    {
+      "id": "36930838",
+      "slug": "opening-scene-is-a-later-scene-in-the-movie",
+      "title": "Opening Scene is a Later Scene in the Movie",
+      "url": "https://letterboxd.com/brslli/list/opening-scene-is-a-later-scene-in-the-movie/",
+      "filmCount": 51,
+      "isRanked": false,
+      "category": "tropes",
+      "description": "",
+      "films": [
+        {
+          "title": "Beautiful Boy",
+          "year": "2018",
+          "filmBoxdId": "g76Q",
+          "link": "https://boxd.it/4NLyJL",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/4/0/5/8/384058-beautiful-boy-0-600-0-900-crop.jpg?v=f926f71a50",
+          "rating": 3.5,
+          "reviewSnippet": "Timothée gives a captivating performance as a spiraling drug addict, and you can’t help but feel for, clearly excellent father,…"
+        },
+        {
+          "title": "Dumb Money",
+          "year": "2023",
+          "filmBoxdId": "tNdU",
+          "link": "https://boxd.it/4Rxup1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/1/0/0/7/3/710073-dumb-money-0-600-0-900-crop.jpg?v=3ec94863dd",
+          "rating": 3,
+          "reviewSnippet": "Every scene felt like it was stretched 30% longer than it needed to be to compensate for the super short story. Loved the “fuck…"
+        },
+        {
+          "title": "Lessons in Chemistry",
+          "year": "2023",
+          "filmBoxdId": "J6wm",
+          "link": "https://boxd.it/50K59f",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/4/9/8/3/1074983-lessons-in-chemistry-0-600-0-900-crop.jpg?v=15830ec867",
+          "rating": 3.5,
+          "reviewSnippet": "Elizabeth Zott is the new Lydia Tarr"
+        },
+        {
+          "title": "Saltburn",
+          "year": "2023",
+          "filmBoxdId": "z4eg",
+          "link": "https://boxd.it/5cLpIz",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/5/7/7/4/835774-saltburn-0-600-0-900-crop.jpg?v=b58cbd3b08",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "Legitimately one of the funniest movies of the year, with such an iconic ending."
+        },
+        {
+          "title": "Raging Bull",
+          "year": "1980",
+          "filmBoxdId": "28yI",
+          "link": "https://boxd.it/5eDFTZ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/5/6/50956-raging-bull-0-600-0-900-crop.jpg?v=b25f43f7b6",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "Jake LaMotto’s got a real problem with jealousy."
+        },
+        {
+          "title": "Maestro",
+          "year": "2023",
+          "filmBoxdId": "j0DE",
+          "link": "https://boxd.it/5x4N89",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/3/0/6/9/453069-maestro-0-600-0-900-crop.jpg?v=1dde1fa55f",
+          "rating": 2,
+          "reviewSnippet": "Similar to Mank, I found myself struggling to care about the characters (Leonard and any supporting part) or the story - I lay…"
+        },
+        {
+          "title": "Girls State",
+          "year": "2024",
+          "filmBoxdId": "BgaE",
+          "link": "https://boxd.it/6u11Gx",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/8/0/3/0/888030-girls-state-0-600-0-900-crop.jpg?v=ed290ac697",
+          "rating": 3.5,
+          "reviewSnippet": "Just to start out, I’m so glad that they figured out that the two teams need different colors. This was great to watch as a bac…"
+        },
+        {
+          "title": "Baby Reindeer",
+          "year": "2024",
+          "filmBoxdId": "MwSa",
+          "link": "https://boxd.it/6v48Iv",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/5/6/6/1/1/1156611-baby-reindeer-0-600-0-900-crop.jpg?v=fded89eeed",
+          "rating": 3.5,
+          "reviewSnippet": "This was seriously a lot. You watch one person go through a ton of harm (much of it self-inflicted), and not in a comedic way.…"
+        },
+        {
+          "title": "Back to Black",
+          "year": "2024",
+          "filmBoxdId": "BKV6",
+          "link": "https://boxd.it/6yq8eh",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/9/8/5/0/899850-back-to-black-0-600-0-900-crop.jpg?v=404729cbca",
+          "rating": 2,
+          "reviewSnippet": "A great performance and a pretty rough screenplay. If you like Amy’s music, you’ll get all the hits and some earlier tracks per…"
+        },
+        {
+          "title": "Brick",
+          "year": "2005",
+          "filmBoxdId": "1Z6A",
+          "link": "https://boxd.it/6GUi7x",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/3/2/2/47322-brick-0-600-0-900-crop.jpg?v=de1c77ff6b",
+          "rating": 3,
+          "reviewSnippet": "A really good directorial debut, though noir’s certainly aren’t my genre. You can really see the foundations for what would lat…"
+        },
+        {
+          "title": "The Bikeriders",
+          "year": "2023",
+          "filmBoxdId": "C6Ym",
+          "link": "https://boxd.it/6HoX5d",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/8/3/2/7/908327-the-bikeriders-0-600-0-900-crop.jpg?v=71c876af34",
+          "rating": 3,
+          "reviewSnippet": "Fun setting and subject but the story went nowhere and didn’t have much to say. Tom Hardy was doing his Marlon Brando and Jodie…"
+        },
+        {
+          "title": "Deadpool & Wolverine",
+          "year": "2024",
+          "filmBoxdId": "jq8s",
+          "link": "https://boxd.it/6XIfsV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/8/7/0/462870-deadpool-wolverine-0-600-0-900-crop.jpg?v=1aa778d2c6",
+          "rating": 2.5,
+          "reviewSnippet": "I went to the premiere of this at 7pm in IMAX, with various people in Deadpool costumes, applause at the Marvel logo, screams a…"
+        },
+        {
+          "title": "Reagan",
+          "year": "2024",
+          "filmBoxdId": "o2QA",
+          "link": "https://boxd.it/7ehsff",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/7/3/0/8/2/573082-reagan-0-600-0-900-crop.jpg?v=af733427cb",
+          "rating": 1.5,
+          "reviewSnippet": "Wow, what a weird movie. The whole thing is set from a 2020s Russian POV, and everything is narrated by these Soviet sympathize…"
+        },
+        {
+          "title": "Memoir of a Snail",
+          "year": "2024",
+          "filmBoxdId": "EgX8",
+          "link": "https://boxd.it/7IlFex",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/9/8/2/9/959829-memoir-of-a-snail-0-600-0-900-crop.jpg?v=e23dff99a0",
+          "rating": 3.5,
+          "reviewSnippet": "I was shocked that this wasn’t an autobiographical film debut from a middle aged woman."
+        },
+        {
+          "title": "The Last Showgirl",
+          "year": "2024",
+          "filmBoxdId": "KWtm",
+          "link": "https://boxd.it/8nWyAJ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/8/7/8/6/1118786-the-last-showgirl-0-600-0-900-crop.jpg?v=811b7fc7a2",
+          "rating": 3,
+          "reviewSnippet": "This was pretty good despite the camerawork, I did not need all of the shaky cam during fairly static shots. That being said, P…"
+        },
+        {
+          "title": "Companion",
+          "year": "2025",
+          "filmBoxdId": "F04o",
+          "link": "https://boxd.it/8E9vFV",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/7/2/977172-companion-2025-0-600-0-900-crop.jpg?v=66c5c946ec",
+          "rating": 3.5,
+          "reviewSnippet": "This was fun as hell. Go into this as blind as you can, don’t watch the trailers."
+        },
+        {
+          "title": "Apple Cider Vinegar",
+          "year": "2025",
+          "filmBoxdId": "SMcm",
+          "link": "https://boxd.it/8N7CWB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/5/4/9/9/1305499-apple-cider-vinegar-2025-0-600-0-900-crop.jpg?v=ac065c657a",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "This is one of those “true story” miniseries where you immediately need to know what actually happened afterwards. It’s 6hrs lo…"
+        },
+        {
+          "title": "Mickey 17",
+          "year": "2025",
+          "filmBoxdId": "q1Dk",
+          "link": "https://boxd.it/932ZTJ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/0/2/8/1/620281-mickey-17-0-600-0-900-crop.jpg?v=93e4d2af6d",
+          "rating": 3.5,
+          "reviewSnippet": "I loved a lot of this, and just would’ve preferred a bit less narration - despite how charming Robert Pattinson was at it. Mark…"
+        },
+        {
+          "title": "Sinners",
+          "year": "2025",
+          "filmBoxdId": "KQMM",
+          "link": "https://boxd.it/bzhKcJ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/6/6/0/0/1116600-sinners-2025-0-600-0-900-crop.jpg?v=5996b7d555",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "Caught a lot more on the second viewing, like the fact that the main story takes place on my birthday! Sinners remains incredible"
+        },
+        {
+          "title": "The Fantastic 4: First Steps",
+          "year": "2025",
+          "filmBoxdId": "mP6C",
+          "link": "https://boxd.it/atGCTt",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/3/9/6/7/543967-the-fantastic-four-first-steps-0-600-0-900-crop.jpg?v=ab7c919b04",
+          "rating": 3,
+          "reviewSnippet": "I like that Natasha Lyonne was included just to confirm that Ben was Jewish."
+        },
+        {
+          "title": "Oh, Hi!",
+          "year": "2025",
+          "filmBoxdId": "PLns",
+          "link": "https://boxd.it/avpNkt",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/3/3/6/8/5/1233685-oh-hi-0-600-0-900-crop.jpg?v=74221a07f8",
+          "rating": 1.5,
+          "reviewSnippet": "They lost me pretty early and unfortunately never got me back. I saw this in a packed NYC theatre which laughed throughout, I s…"
+        },
+        {
+          "title": "Hitchcock",
+          "year": "2012",
+          "filmBoxdId": "3LDa",
+          "link": "https://boxd.it/ay3faH",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/8/0/8/89808-hitchcock-0-600-0-900-crop.jpg?v=cc52645636",
+          "rating": 2.5,
+          "reviewSnippet": "DO NOT WATCH THIS MOVIE BEFORE PSYCHO (1960)!!!"
+        },
+        {
+          "title": "Nobody 2",
+          "year": "2025",
+          "filmBoxdId": "C5Lc",
+          "link": "https://boxd.it/aJzUCZ",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/7/8/6/1/907861-nobody-2-0-600-0-900-crop.jpg?v=2e34255620",
+          "rating": 2,
+          "reviewSnippet": "This is not a spoiler, it’s only mentioned twice in passing, and this is a movie that can’t be spoiled. One of the things that…"
+        },
+        {
+          "title": "Americana",
+          "year": "2023",
+          "filmBoxdId": "zdXO",
+          "link": "https://boxd.it/aKXs8p",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/9/5/1/6/839516-americana-2023-0-600-0-900-crop.jpg?v=a3ac7282a0",
+          "rating": 3,
+          "reviewSnippet": "Gavin Maddox Bergman was the best part of this movie, closely followed by Halsey. This was a bit funnier than I was expecting."
+        },
+        {
+          "title": "Bird Box",
+          "year": "2018",
+          "filmBoxdId": "eh1i",
+          "link": "https://boxd.it/aL6Fn1",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/0/2/0/2/340202-bird-box-0-600-0-900-crop.jpg?v=865f10f90a",
+          "rating": 2.5,
+          "reviewSnippet": "An interesting enough post-apocalyptic world story, and certainly a unique set of survival parameters. The story never really w…"
+        },
+        {
+          "title": "The Roses",
+          "year": "2025",
+          "filmBoxdId": "MjnI",
+          "link": "https://boxd.it/aSZk9v",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/5/1/4/2/5/1151425-the-roses-2025-0-600-0-900-crop.jpg?v=50088985de",
+          "rating": 2.5,
+          "reviewSnippet": "A bunch of the humor worked, but I grew tired of all of the characters in the short 90min runtime."
+        },
+        {
+          "title": "Black Phone 2",
+          "year": "2025",
+          "filmBoxdId": "JpbW",
+          "link": "https://boxd.it/boTEbR",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/2/1/6/0/1082160-black-phone-2-0-600-0-900-crop.jpg?v=5ff6eeb27d",
+          "rating": 3,
+          "reviewSnippet": "Probably a little bit better than the first one, but still not excellent. You really need to see the first one first."
+        },
+        {
+          "title": "Frankenstein",
+          "year": "2025",
+          "filmBoxdId": "Ecsg",
+          "link": "https://boxd.it/bDrKOp",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/8/1/0/0/958100-frankenstein-2025-0-600-0-900-crop.jpg?v=49a1ca2305",
+          "rating": 3,
+          "reviewSnippet": "The subtext was the text"
+        },
+        {
+          "title": "Wake Up Dead Man",
+          "year": "2025",
+          "filmBoxdId": "uAKS",
+          "link": "https://boxd.it/c2dw3r",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/2/9/1/1/3/729113-wake-up-dead-man-0-600-0-900-crop.jpg?v=85f3366617",
+          "rating": 3.5,
+          "reviewSnippet": "There’s no mystery like a good Benoit Blanc mystery."
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "year": "2026",
+          "filmBoxdId": "D8ME",
+          "link": "https://boxd.it/cAdEkh",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/2/8/5/6/932856-people-we-meet-on-vacation-0-600-0-900-crop.jpg?v=c98853a2fc",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "Best Pixel Bud advert of all time"
+        },
+        {
+          "title": "Primate",
+          "year": "2025",
+          "filmBoxdId": "Obz6",
+          "link": "https://boxd.it/cAtpqB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/0/8/6/1196086-primate-2025-0-600-0-900-crop.jpg?v=a12c6e9ce8",
+          "rating": 2,
+          "reviewSnippet": "“Who the fuck has a pet chimp?” My thoughts exactly."
+        },
+        {
+          "title": "The Lost Daughter",
+          "year": "2021",
+          "filmBoxdId": "kgww",
+          "link": "https://boxd.it/cGM5H5",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/3/0/0/8/483008-the-lost-daughter-0-600-0-900-crop.jpg?v=d94060af3e",
+          "rating": 3,
+          "reviewSnippet": "Seeing Dakota Johnson on my holiday would also set me off"
+        },
+        {
+          "title": "Twinless",
+          "year": "2025",
+          "filmBoxdId": "LkKc",
+          "link": "https://boxd.it/cHXMNr",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/8/1/1/6/1128116-twinless-0-600-0-900-crop.jpg?v=685774222b",
+          "rating": 3,
+          "reviewSnippet": "Any time you’re doing a Dear Evan Hansen, where someone’s taking advantage of the dead to gain proximity to the grieving, it ma…"
+        },
+        {
+          "title": "Tuesday",
+          "year": "2023",
+          "filmBoxdId": "vlQI",
+          "link": "https://boxd.it/cPqirh",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/7/2/1/6/747216-tuesday-0-600-0-900-crop.jpg?v=37c94d2cbd",
+          "rating": 2.5,
+          "reviewSnippet": "Magical surrealism is usually very hit or miss for me, but not Tuesday. I found Tuesday to be perfectly fine, pretty close to r…"
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "year": "2025",
+          "filmBoxdId": "HG9a",
+          "link": "https://boxd.it/d95sZB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/0/1/2/1041012-nirvanna-the-band-the-show-the-movie-0-600-0-900-crop.jpg?v=4d80f82f8a",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "What would’ve happened if Nathan Fielder didn’t graduate from one of Canada’s top business schools (with really good grades)"
+        },
+        {
+          "title": "Good Luck, Have Fun, Don't Die",
+          "year": "2025",
+          "filmBoxdId": "Glua",
+          "link": "https://boxd.it/daf8Od",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/0/9/2/3/7/1009237-good-luck-have-fun-dont-die-0-600-0-900-crop.jpg?v=be79007f48",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "You’ve seen every bit of the runtime in multiple excellent movies before, but for some reason (similar to Everything, Everywher…"
+        },
+        {
+          "title": "Molly's Game",
+          "year": "2017",
+          "filmBoxdId": "dSl8",
+          "link": "https://boxd.it/dgvJCJ",
+          "poster": "https://a.ltrbxd.com/resized/sm/upload/te/bh/hd/ib/h9hUP5ZJGsjL2wbERrGlj4dMjZq-0-600-0-900-crop.jpg?v=cd55a90634",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "Nothing punches you in the face like some good Aaron Sorkin writing. He’s pulling out all the stops to make you want to side wi…"
+        },
+        {
+          "title": "Magnolia",
+          "year": "1999",
+          "filmBoxdId": "2aze",
+          "link": "https://boxd.it/duTfBF",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "An absolute marvel of storytelling and cinema, and character!"
+        },
+        {
+          "title": "Michael",
+          "year": "2026",
+          "filmBoxdId": "zi5M",
+          "link": "https://boxd.it/e76sGB",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/1/1/0/3/841103-michael-2026-0-600-0-900-crop.jpg?v=1e8e478e40",
+          "rating": 1.5,
+          "reviewSnippet": "A Jimmy Savile biopic, but the last quarter is all media appearances, and they stop showing his personal life entirely"
+        },
+        {
+          "title": "Fruitvale Station",
+          "year": "2013",
+          "filmBoxdId": "4VRy",
+          "link": "https://boxd.it/eHu99v",
+          "poster": "https://a.ltrbxd.com/resized/sm/upload/4i/ao/9w/sf/zwPYTHFCgWYHRW1OoxE23dxZZRX-0-600-0-900-crop.jpg?v=f56e9553ca",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "The B. stands for Baby in this one What a powerful debut"
+        },
+        {
+          "title": "Minions & Monsters",
+          "year": "2026",
+          "filmBoxdId": "Odry",
+          "link": "https://boxd.it/f2MorT",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
+          "rating": 3,
+          "reviewSnippet": "The movie Babylon wishes it was"
+        },
+        {
+          "title": "The Wizard of the Kremlin",
+          "year": "2025",
+          "filmBoxdId": "NhhA",
+          "link": "https://boxd.it/g0TsXt",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/4/4/5/1/1174451-the-wizard-of-the-kremlin-0-600-0-900-crop.jpg?v=7c3ac03cd2",
+          "rating": 2,
+          "reviewSnippet": "The inconsistency of the Russian accents killed me, when none of the lead actors are doing one."
+        },
+        {
+          "title": "Buddy",
+          "year": "2026",
+          "filmBoxdId": "Wjhq",
+          "link": "https://boxd.it/g5m0oT",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/8/9/7/1/4/1389714-buddy-2026-0-600-0-900-crop.jpg?v=6a078eb95a",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "Really fun and inventive; this almost has a modern Grimms’ element to it"
+        },
+        {
+          "title": "Mutiny",
+          "year": "2026",
+          "filmBoxdId": "Na66",
+          "link": "https://boxd.it/g6tFsP",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/1/6/8/9/1171689-mutiny-2026-0-600-0-900-crop.jpg?v=71650d2444",
+          "rating": 1.5,
+          "reviewSnippet": "Boat"
+        },
+        {
+          "title": "Paprika",
+          "year": "2006",
+          "filmBoxdId": "23wW",
+          "link": "https://boxd.it/g6SM25",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/2/3/49023-paprika-0-600-0-900-crop.jpg?v=bdcabb9981",
+          "rating": 4,
+          "liked": true,
+          "reviewSnippet": "Extremely imaginative and original. It definitely tried to make a point about society, but that kinda got lost somewhere along…"
+        },
+        {
+          "title": "You Can See Everything",
+          "year": "2026",
+          "filmBoxdId": "16mVo",
+          "link": "https://letterboxd.com/brslli/film/you-can-see-everything/",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
+          "rating": 4.5,
+          "liked": true,
+          "reviewSnippet": "You Can See Everything, sure, but can you understand what it’s trying to say"
+        },
+        {
+          "title": "Wildwood",
+          "year": "2026",
+          "filmBoxdId": "tLD2",
+          "link": "https://letterboxd.com/brslli/film/wildwood-2026/",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
+          "rating": 3.5,
+          "liked": true,
+          "reviewSnippet": "Spirited Away meets Zootopia meets some Lord of the Rings / Narnia high fantasy meets Portland, Oregon."
+        },
+        {
+          "title": "Hokum",
+          "year": "2026",
+          "filmBoxdId": "SUeq",
+          "link": "https://letterboxd.com/brslli/film/hokum/",
+          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/8/5/8/7/1308587-hokum-0-600-0-900-crop.jpg?v=29deb57767",
+          "rating": 3.5,
+          "reviewSnippet": "Definitely a spookier one; I couldn’t finish this one at night"
         }
       ]
     },
@@ -1584,458 +2494,6 @@
       ]
     },
     {
-      "id": "58695653",
-      "slug": "hey-thats-the-name-of-the-movie",
-      "title": "Hey! That’s the name of the movie",
-      "url": "https://letterboxd.com/brslli/list/hey-thats-the-name-of-the-movie/",
-      "filmCount": 201,
-      "isRanked": false,
-      "category": "tropes",
-      "description": "Cinematic movies in which the movie’s name is said aloud during the movie’s runtime (often, but not exclusively, in an obvious way).",
-      "films": [
-        {
-          "title": "Here",
-          "year": "2024",
-          "filmBoxdId": "zscS",
-          "link": "https://boxd.it/8Hf3nD",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/9/1/844991-here-2024-0-600-0-900-crop.jpg?v=49944d6ac0",
-          "rating": 1.5,
-          "reviewSnippet": "Have you ever gotten too high and stared at a wall sconce and thought, “what have you seen?” Then you  take another rip off you…"
-        },
-        {
-          "title": "Companion",
-          "year": "2025",
-          "filmBoxdId": "F04o",
-          "link": "https://boxd.it/8E9vFV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/7/2/977172-companion-2025-0-600-0-900-crop.jpg?v=66c5c946ec",
-          "rating": 3.5,
-          "reviewSnippet": "This was fun as hell. Go into this as blind as you can, don’t watch the trailers."
-        },
-        {
-          "title": "Presence",
-          "year": "2024",
-          "filmBoxdId": "H88i",
-          "link": "https://boxd.it/8G9dI1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/7/9/3/7/1027937-presence-2024-0-600-0-900-crop.jpg?v=e47f97445a",
-          "rating": 2.5,
-          "reviewSnippet": "Some very smooth camera work, but this just wasn’t for me. I didn’t love the story, I found it really predictable."
-        },
-        {
-          "title": "The Room Next Door",
-          "year": "2024",
-          "filmBoxdId": "Fb4k",
-          "link": "https://boxd.it/8voTT7",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/0/0/981400-the-room-next-door-0-600-0-900-crop.jpg?v=6eabb7ce9a",
-          "rating": 2.5,
-          "reviewSnippet": "I’m fairly mixed on this one, because while I found Julianne Moore and Tilda Swinton great, I really didn’t like either Tilda o…"
-        },
-        {
-          "title": "Erin Brockovich",
-          "year": "2000",
-          "filmBoxdId": "2al2",
-          "link": "https://boxd.it/8tXThp",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/6/4/0/51640-erin-brockovich-0-600-0-900-crop.jpg?v=6d5ed6af13",
-          "rating": 4,
-          "reviewSnippet": "It’s hard to think of a protagonist that you root for more than Erin. Sometime you need to trust your gut and find a way to get…"
-        },
-        {
-          "title": "Do the Right Thing",
-          "year": "1989",
-          "filmBoxdId": "29gA",
-          "link": "https://boxd.it/8l5jGj",
-          "poster": "https://a.ltrbxd.com/resized/sm/upload/zm/fz/vn/ie/obNQLtdeJy3IiKnExWoWBJH8V67-0-600-0-900-crop.jpg?v=b4926532f8",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "While I’m always going to root for some named Mookie wearing a Dodgers uniform, Mookie is an awful pizza delivery guy. That bei…"
-        },
-        {
-          "title": "Abigail",
-          "year": "2024",
-          "filmBoxdId": "G0NA",
-          "link": "https://boxd.it/8dYGS1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/0/1/2/8/5/1001285-abigail-0-600-0-900-crop.jpg?v=39f001008d",
-          "rating": 2.5,
-          "reviewSnippet": "The weakest part of this was the dialogue. I enjoyed the whole ensemble cast and the direction a decent amount."
-        },
-        {
-          "title": "Lee",
-          "year": "2023",
-          "filmBoxdId": "vpTG",
-          "link": "https://boxd.it/8d5b3B",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/8/7/7/2/748772-lee-2023-0-600-0-900-crop.jpg?v=e7b2eb09ce",
-          "rating": 2.5,
-          "reviewSnippet": "Going through all of the Oscar likelies, and this was just the most meh. I’m tired of doing WWII flicks, especially when they’r…"
-        },
-        {
-          "title": "Nosferatu",
-          "year": "2024",
-          "filmBoxdId": "f5eG",
-          "link": "https://boxd.it/8agEil",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/9/5/0/5/359505-nosferatu-2024-0-600-0-900-crop.jpg?v=a12d4ad648",
-          "rating": 3.5,
-          "reviewSnippet": "Robert Eggers’ Nosferatu was some really quality horror. More jump scares than I would’ve preferred, but a really haunting aest…"
-        },
-        {
-          "title": "A Complete Unknown",
-          "year": "2024",
-          "filmBoxdId": "oBYa",
-          "link": "https://boxd.it/85LBQB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/8/6/5/8/3/586583-a-complete-unknown-0-600-0-900-crop.jpg?v=f14ab6ecf6",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "Timmy could do it all: sing, play guitar, play harmonica, but the one skill that he didn’t pick up was motorcycle riding. The v…"
-        },
-        {
-          "title": "Maria",
-          "year": "2024",
-          "filmBoxdId": "Dh4c",
-          "link": "https://boxd.it/884Dwp",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/6/0/4/0/936040-maria-2024-0-600-0-900-crop.jpg?v=66ba1a738c",
-          "rating": 2.5,
-          "reviewSnippet": "Technically, this was well put together, but it really wasn’t for me and it felt quite flat. I really did like Angelina’s perfo…"
-        },
-        {
-          "title": "Juror #2",
-          "year": "2024",
-          "filmBoxdId": "FRwU",
-          "link": "https://boxd.it/7SOAcT",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/9/7/7/2/2/997722-juror-2-0-600-0-900-crop.jpg?v=14601fa694",
-          "rating": 3,
-          "reviewSnippet": "One Guilty Man"
-        },
-        {
-          "title": "Emilia Pérez",
-          "year": "2024",
-          "filmBoxdId": "AP3G",
-          "link": "https://boxd.it/7PrjSF",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/6/0/8/877608-emilia-perez-0-600-0-900-crop.jpg?v=cc7782128e",
-          "rating": 3,
-          "reviewSnippet": "This was good, but ironically I wish it was more of an operetta. Selena had a much larger arc in the second half, and didn’t si…"
-        },
-        {
-          "title": "Anora",
-          "year": "2024",
-          "filmBoxdId": "Egcw",
-          "link": "https://boxd.it/7E6HiP",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/9/5/4/0/959540-anora-0-600-0-900-crop.jpg?v=6f92877033",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "This was such a blast and a whirlwind of a time. Anora left me feeling so satisfied in the end, like I got to experience a whol…"
-        },
-        {
-          "title": "IF",
-          "year": "2024",
-          "filmBoxdId": "nJwG",
-          "link": "https://boxd.it/7z6PSL",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/6/5/6/5/5/565655-if-0-600-0-900-crop.jpg?v=21d87db193",
-          "rating": 1.5,
-          "reviewSnippet": "Fosters Home for Imaginary Friends walked so this movie could kinda stumble around for a bit. They even took the name Blue!"
-        },
-        {
-          "title": "The Substance",
-          "year": "2024",
-          "filmBoxdId": "zanS",
-          "link": "https://boxd.it/7xYiBH",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/8/1/4/0/838140-the-substance-0-600-0-900-crop.jpg?v=ab9e1072f8",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "I’m so glad that I started watching horror because of films like this. This was such a fun mix of body horror with a satire abo…"
-        },
-        {
-          "title": "Saturday Night",
-          "year": "2024",
-          "filmBoxdId": "Gpfo",
-          "link": "https://boxd.it/7t4g5V",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/0/6/8/3/1010683-saturday-night-0-600-0-900-crop.jpg?v=f4857efc36",
-          "rating": 3,
-          "reviewSnippet": "It’s the Lorne Michaels show and his life is stressful, but Lorne is always able to remain calm and composed and clear eyed for…"
-        },
-        {
-          "title": "Smile",
-          "year": "2022",
-          "filmBoxdId": "xjfE",
-          "link": "https://boxd.it/7hxYAj",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/9/3/8/8/3/793883-smile-0-600-0-900-crop.jpg?v=54791d7575",
-          "rating": 2.5,
-          "reviewSnippet": "Pretty simple horror, but quite effective. My main complaints were it felt a bit slow in a few places, and relied way too heavi…"
-        },
-        {
-          "title": "Reagan",
-          "year": "2024",
-          "filmBoxdId": "o2QA",
-          "link": "https://boxd.it/7ehsff",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/7/3/0/8/2/573082-reagan-0-600-0-900-crop.jpg?v=af733427cb",
-          "rating": 1.5,
-          "reviewSnippet": "Wow, what a weird movie. The whole thing is set from a 2020s Russian POV, and everything is narrated by these Soviet sympathize…"
-        },
-        {
-          "title": "Blink Twice",
-          "year": "2024",
-          "filmBoxdId": "vIOg",
-          "link": "https://boxd.it/7aa0SN",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/5/6/0/4/2/756042-blink-twice-0-600-0-900-crop.jpg?v=2f35ddcd4e",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "This is the spiritual successor to Get Out in so many ways, certainly including this being an extremely strong directorial debu…"
-        },
-        {
-          "title": "Late Night with the Devil",
-          "year": "2023",
-          "filmBoxdId": "zo6G",
-          "link": "https://boxd.it/8Hsj8l",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/3/4/1/5/843415-late-night-with-the-devil-0-600-0-900-crop.jpg?v=b6c384f7c5",
-          "rating": 3.5,
-          "reviewSnippet": "This was a lot of fun. The “found footage” documentary style intro worked for me, and David Dastmalchian was able to carry the…"
-        },
-        {
-          "title": "Paddington in Peru",
-          "year": "2024",
-          "filmBoxdId": "iJve",
-          "link": "https://boxd.it/8M8jjt",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/6/4/8/2/446482-paddington-in-peru-0-600-0-900-crop.jpg?v=929c78758b",
-          "rating": 3,
-          "reviewSnippet": "Antonio Banderas and Olivia Colman were giving it their all, everything else was fine and sweet."
-        },
-        {
-          "title": "Apple Cider Vinegar",
-          "year": "2025",
-          "filmBoxdId": "SMcm",
-          "link": "https://boxd.it/8N7CWB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/5/4/9/9/1305499-apple-cider-vinegar-2025-0-600-0-900-crop.jpg?v=ac065c657a",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "This is one of those “true story” miniseries where you immediately need to know what actually happened afterwards. It’s 6hrs lo…"
-        },
-        {
-          "title": "The Monkey",
-          "year": "2025",
-          "filmBoxdId": "Gwiu",
-          "link": "https://boxd.it/8W7hiL",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/9/3/1013393-the-monkey-2025-0-600-0-900-crop.jpg?v=ac27f20e5a",
-          "rating": 2.5,
-          "reviewSnippet": "Familial Destination"
-        },
-        {
-          "title": "Mickey 17",
-          "year": "2025",
-          "filmBoxdId": "q1Dk",
-          "link": "https://boxd.it/932ZTJ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/0/2/8/1/620281-mickey-17-0-600-0-900-crop.jpg?v=93e4d2af6d",
-          "rating": 3.5,
-          "reviewSnippet": "I loved a lot of this, and just would’ve preferred a bit less narration - despite how charming Robert Pattinson was at it. Mark…"
-        },
-        {
-          "title": "After Hours",
-          "year": "1985",
-          "filmBoxdId": "1VfS",
-          "link": "https://boxd.it/95O87B",
-          "poster": "https://a.ltrbxd.com/resized/sm/upload/2z/7c/vx/lo/qpr5tRmvyx4rbv1gKMKbW1v5JUC-0-600-0-900-crop.jpg?v=3f65cdcb25",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "And that’s why I never leave my house after dark"
-        },
-        {
-          "title": "I'm Thinking of Ending Things",
-          "year": "2020",
-          "filmBoxdId": "i4IQ",
-          "link": "https://boxd.it/98zR2N",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/0/8/0/6/430806-i-m-thinking-of-ending-things-0-600-0-900-crop.jpg?v=16bd3ec573",
-          "rating": 3,
-          "reviewSnippet": "A film made for someone smarter than me. I kinda got it, I think"
-        },
-        {
-          "title": "Black Bag",
-          "year": "2025",
-          "filmBoxdId": "KRbM",
-          "link": "https://boxd.it/99hCh7",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/6/7/5/5/1116755-black-bag-2025-0-600-0-900-crop.jpg?v=7dbc1baf6f",
-          "rating": 3,
-          "reviewSnippet": "Spies Who Fuck."
-        },
-        {
-          "title": "The Predator",
-          "year": "2018",
-          "filmBoxdId": "bDw2",
-          "link": "https://boxd.it/9a2nLZ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/2/7/7/3/5/1/277351-the-predator-0-600-0-900-crop.jpg?v=9ba96984b4",
-          "rating": 1.5,
-          "reviewSnippet": "Impressively bad script"
-        },
-        {
-          "title": "Thunderbolts*",
-          "year": "2025",
-          "filmBoxdId": "BfbQ",
-          "link": "https://boxd.it/9Aj18T",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
-          "rating": 3,
-          "reviewSnippet": "Very paint-by-numbers movie, which still managed to be better than the average Marvel movie. But those accents, oof"
-        },
-        {
-          "title": "Another Simple Favor",
-          "year": "2025",
-          "filmBoxdId": "AO6k",
-          "link": "https://boxd.it/9EXluV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/2/4/0/877240-another-simple-favor-0-600-0-900-crop.jpg?v=88c4688885",
-          "rating": 1.5,
-          "reviewSnippet": "This was ridiculous and stupid, but not in a good way."
-        },
-        {
-          "title": "Love Hurts",
-          "year": "2025",
-          "filmBoxdId": "KyBc",
-          "link": "https://boxd.it/9F5HpT",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/0/9/6/0/9/1109609-love-hurts-2025-0-600-0-900-crop.jpg?v=4369814548",
-          "rating": 2,
-          "reviewSnippet": "The action was very coherent, and that was about it. The dialogue, story, performance, basically everything else was really not…"
-        },
-        {
-          "title": "Rogue One: A Star Wars Story",
-          "year": "2016",
-          "filmBoxdId": "aPvy",
-          "link": "https://boxd.it/9HSj7R",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/2/5/8/1/2/8/258128-rogue-one-a-star-wars-story-0-600-0-900-crop.jpg?v=eff30d0282",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "Watching this just after finishing season two of Andor really hits different. They really landed the series finale perfectly ri…"
-        },
-        {
-          "title": "Heart Eyes",
-          "year": "2025",
-          "filmBoxdId": "NHOK",
-          "link": "https://boxd.it/9ITead",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/4/6/5/1/1184651-heart-eyes-0-600-0-900-crop.jpg?v=423007bf45",
-          "rating": 2.5,
-          "reviewSnippet": "The number of cops that were killed holding guns (pointed at Heart Eyes!!) without firing them. I hate when movies turn me into…"
-        },
-        {
-          "title": "Nonnas",
-          "year": "2025",
-          "filmBoxdId": "HxlQ",
-          "link": "https://boxd.it/9J1PcV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/3/1/1037631-nonnas-0-600-0-900-crop.jpg?v=bc0631c706",
-          "rating": 2.5,
-          "reviewSnippet": "One of the most paint-by-numbers movies I’ve seen, but it did feel like Nonnas was an actual passion project of Vince’s. The on…"
-        },
-        {
-          "title": "Mission: Impossible – The Final Reckoning",
-          "year": "2025",
-          "filmBoxdId": "l7A2",
-          "link": "https://boxd.it/9MWbtN",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/3/4/0/3/503403-mission-impossible-the-final-reckoning-0-600-0-900-crop.jpg?v=00eae3744d",
-          "rating": 3.5,
-          "reviewSnippet": "This was a bit less ridiculous than many of the entries in the series. It was a solid ending - though, as with so many of the M…"
-        },
-        {
-          "title": "The Phoenician Scheme",
-          "year": "2025",
-          "filmBoxdId": "H0Ca",
-          "link": "https://boxd.it/9QwySv",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/0/4/7/1025047-the-phoenician-scheme-0-600-0-900-crop.jpg?v=606059b69f",
-          "rating": 2.5,
-          "reviewSnippet": "In the pantheon of movies, this was one that existed. Everyone was good, Wes was Andersoning, but the movie just didn’t coalesc…"
-        },
-        {
-          "title": "Dog Man",
-          "year": "2025",
-          "filmBoxdId": "t6Iq",
-          "link": "https://boxd.it/9ShKe1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/6/9/3/7/3/3/693733-dog-man-0-600-0-900-crop.jpg?v=ac7ec8741e",
-          "rating": 2.5,
-          "reviewSnippet": "Certainly a kids movie, but it was fine. It’s been a while since I’ve disliked what Dreamworks has put out."
-        },
-        {
-          "title": "Predator: Killer of Killers",
-          "year": "2025",
-          "filmBoxdId": "QYvQ",
-          "link": "https://boxd.it/9Woj0h",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/5/6/7/1262567-predator-killer-of-killers-0-600-0-900-crop.jpg?v=937d8a8ccf",
-          "rating": 3,
-          "reviewSnippet": "A series of vignettes, told across centuries and continents, through lifelike dynamic animation. Each of the chapters weaves an…"
-        },
-        {
-          "title": "Snow White",
-          "year": "2025",
-          "filmBoxdId": "fVuc",
-          "link": "https://boxd.it/9ZATKr",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/9/5/9/0/379590-disneys-snow-white-0-600-0-900-crop.jpg?v=150e421404",
-          "rating": 1.5,
-          "reviewSnippet": "Who wants a mirror that can only tell them who’s the hottest person in your country? That’s more of a monkey’s paw curse than a…"
-        },
-        {
-          "title": "Are You There God? It's Me, Margaret.",
-          "year": "2023",
-          "filmBoxdId": "kiYC",
-          "link": "https://boxd.it/a3snYr",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/3/9/5/1/483951-are-you-there-god-it-s-me-margaret--0-600-0-900-crop.jpg?v=cbd73d07a9",
-          "rating": 4,
-          "reviewSnippet": "This was a really sweet, heartfelt, bildungsroman. Though it certainly didn’t feel like it was made for me, as a child that gre…"
-        },
-        {
-          "title": "A Minecraft Movie",
-          "year": "2025",
-          "filmBoxdId": "zRro",
-          "link": "https://boxd.it/a4xVWt",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/6/9/1/854691-a-minecraft-movie-0-600-0-900-crop.jpg?v=074e7fed9e",
-          "rating": 1.5,
-          "reviewSnippet": "I liked the part at the end, when the main kid is writing software with a soldering iron."
-        },
-        {
-          "title": "28 Days Later",
-          "year": "2002",
-          "filmBoxdId": "2aXU",
-          "link": "https://boxd.it/a4CyeN",
-          "poster": "https://a.ltrbxd.com/resized/sm/upload/qr/28/nz/3f/xaYdxi1PBEAYvqknvAmMPK5Eff3-0-600-0-900-crop.jpg?v=22d7237ed9",
-          "rating": 4,
-          "reviewSnippet": "Excellent zombie movie, even though it was shot on a potato."
-        },
-        {
-          "title": "28 Weeks Later",
-          "year": "2007",
-          "filmBoxdId": "28Bi",
-          "link": "https://boxd.it/a4GvL3",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/7/2/50972-28-weeks-later-0-600-0-900-crop.jpg?v=811010e540",
-          "rating": 2.5,
-          "reviewSnippet": "An interesting enough premise, but the execution just wasn’t there. If anything, this makes 28 Days Later look so much better b…"
-        },
-        {
-          "title": "28 Years Later",
-          "year": "2025",
-          "filmBoxdId": "FEGM",
-          "link": "https://boxd.it/a4OzTV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/9/2/7/8/6/992786-28-years-later-0-600-0-900-crop.jpg?v=014e09c066",
-          "rating": 3,
-          "reviewSnippet": "A fitting end to the trilogy (which I binged today). This script had a lot to say about everything from lip filler to death."
-        },
-        {
-          "title": "I Know What You Did Last Summer",
-          "year": "1997",
-          "filmBoxdId": "2588",
-          "link": "https://boxd.it/a6oCu1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/6/3/8/49638-i-know-what-you-did-last-summer-0-600-0-900-crop.jpg?v=0800c84ab8",
-          "rating": 2,
-          "reviewSnippet": "I hadn’t seen this movie before, but I’d seen about a dozen parodies of it, so nothing felt new or special. It was more nautica…"
-        },
-        {
-          "title": "My Mom Jayne",
-          "year": "2025",
-          "filmBoxdId": "Uajy",
-          "link": "https://boxd.it/acMn03",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/8/6/0/2/1338602-my-mom-jayne-0-600-0-900-crop.jpg?v=cead38776e",
-          "rating": 4,
-          "reviewSnippet": "A really beautiful and intimate telling of the lives of Jayne Mansfield and+by Mariska Hargitay, which leaves you loving both s…"
-        },
-        {
-          "title": "Pineapple Express",
-          "year": "2008",
-          "filmBoxdId": "1WRS",
-          "link": "https://boxd.it/al6fu7",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/4/6/2/46462-pineapple-express-0-600-0-900-crop.jpg?v=671682c7b0",
-          "rating": 2.5,
-          "reviewSnippet": "This felt extremely of its time, in all of the ways, good and bad. It’s aged about as well as Franco’s career in 2025, at some…"
-        }
-      ]
-    },
-    {
       "id": "78733966",
       "slug": "powered-by-google",
       "title": "Powered by Google",
@@ -2319,464 +2777,6 @@
           "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74",
           "rating": 2,
           "reviewSnippet": "But for a few funny moments, this was largely just fine"
-        }
-      ]
-    },
-    {
-      "id": "36930838",
-      "slug": "opening-scene-is-a-later-scene-in-the-movie",
-      "title": "Opening Scene is a Later Scene in the Movie",
-      "url": "https://letterboxd.com/brslli/list/opening-scene-is-a-later-scene-in-the-movie/",
-      "filmCount": 50,
-      "isRanked": false,
-      "category": "tropes",
-      "description": "",
-      "films": [
-        {
-          "title": "Beautiful Boy",
-          "year": "2018",
-          "filmBoxdId": "g76Q",
-          "link": "https://boxd.it/4NLyJL",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/4/0/5/8/384058-beautiful-boy-0-600-0-900-crop.jpg?v=f926f71a50",
-          "rating": 3.5,
-          "reviewSnippet": "Timothée gives a captivating performance as a spiraling drug addict, and you can’t help but feel for, clearly excellent father,…"
-        },
-        {
-          "title": "Dumb Money",
-          "year": "2023",
-          "filmBoxdId": "tNdU",
-          "link": "https://boxd.it/4Rxup1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/1/0/0/7/3/710073-dumb-money-0-600-0-900-crop.jpg?v=3ec94863dd",
-          "rating": 3,
-          "reviewSnippet": "Every scene felt like it was stretched 30% longer than it needed to be to compensate for the super short story. Loved the “fuck…"
-        },
-        {
-          "title": "Lessons in Chemistry",
-          "year": "2023",
-          "filmBoxdId": "J6wm",
-          "link": "https://boxd.it/50K59f",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/4/9/8/3/1074983-lessons-in-chemistry-0-600-0-900-crop.jpg?v=15830ec867",
-          "rating": 3.5,
-          "reviewSnippet": "Elizabeth Zott is the new Lydia Tarr"
-        },
-        {
-          "title": "Saltburn",
-          "year": "2023",
-          "filmBoxdId": "z4eg",
-          "link": "https://boxd.it/5cLpIz",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/5/7/7/4/835774-saltburn-0-600-0-900-crop.jpg?v=b58cbd3b08",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "Legitimately one of the funniest movies of the year, with such an iconic ending."
-        },
-        {
-          "title": "Raging Bull",
-          "year": "1980",
-          "filmBoxdId": "28yI",
-          "link": "https://boxd.it/5eDFTZ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/5/6/50956-raging-bull-0-600-0-900-crop.jpg?v=b25f43f7b6",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "Jake LaMotto’s got a real problem with jealousy."
-        },
-        {
-          "title": "Maestro",
-          "year": "2023",
-          "filmBoxdId": "j0DE",
-          "link": "https://boxd.it/5x4N89",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/3/0/6/9/453069-maestro-0-600-0-900-crop.jpg?v=1dde1fa55f",
-          "rating": 2,
-          "reviewSnippet": "Similar to Mank, I found myself struggling to care about the characters (Leonard and any supporting part) or the story - I lay…"
-        },
-        {
-          "title": "Girls State",
-          "year": "2024",
-          "filmBoxdId": "BgaE",
-          "link": "https://boxd.it/6u11Gx",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/8/0/3/0/888030-girls-state-0-600-0-900-crop.jpg?v=ed290ac697",
-          "rating": 3.5,
-          "reviewSnippet": "Just to start out, I’m so glad that they figured out that the two teams need different colors. This was great to watch as a bac…"
-        },
-        {
-          "title": "Baby Reindeer",
-          "year": "2024",
-          "filmBoxdId": "MwSa",
-          "link": "https://boxd.it/6v48Iv",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/5/6/6/1/1/1156611-baby-reindeer-0-600-0-900-crop.jpg?v=fded89eeed",
-          "rating": 3.5,
-          "reviewSnippet": "This was seriously a lot. You watch one person go through a ton of harm (much of it self-inflicted), and not in a comedic way.…"
-        },
-        {
-          "title": "Back to Black",
-          "year": "2024",
-          "filmBoxdId": "BKV6",
-          "link": "https://boxd.it/6yq8eh",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/9/8/5/0/899850-back-to-black-0-600-0-900-crop.jpg?v=404729cbca",
-          "rating": 2,
-          "reviewSnippet": "A great performance and a pretty rough screenplay. If you like Amy’s music, you’ll get all the hits and some earlier tracks per…"
-        },
-        {
-          "title": "Brick",
-          "year": "2005",
-          "filmBoxdId": "1Z6A",
-          "link": "https://boxd.it/6GUi7x",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/3/2/2/47322-brick-0-600-0-900-crop.jpg?v=de1c77ff6b",
-          "rating": 3,
-          "reviewSnippet": "A really good directorial debut, though noir’s certainly aren’t my genre. You can really see the foundations for what would lat…"
-        },
-        {
-          "title": "The Bikeriders",
-          "year": "2023",
-          "filmBoxdId": "C6Ym",
-          "link": "https://boxd.it/6HoX5d",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/8/3/2/7/908327-the-bikeriders-0-600-0-900-crop.jpg?v=71c876af34",
-          "rating": 3,
-          "reviewSnippet": "Fun setting and subject but the story went nowhere and didn’t have much to say. Tom Hardy was doing his Marlon Brando and Jodie…"
-        },
-        {
-          "title": "Deadpool & Wolverine",
-          "year": "2024",
-          "filmBoxdId": "jq8s",
-          "link": "https://boxd.it/6XIfsV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/8/7/0/462870-deadpool-wolverine-0-600-0-900-crop.jpg?v=1aa778d2c6",
-          "rating": 2.5,
-          "reviewSnippet": "I went to the premiere of this at 7pm in IMAX, with various people in Deadpool costumes, applause at the Marvel logo, screams a…"
-        },
-        {
-          "title": "Reagan",
-          "year": "2024",
-          "filmBoxdId": "o2QA",
-          "link": "https://boxd.it/7ehsff",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/7/3/0/8/2/573082-reagan-0-600-0-900-crop.jpg?v=af733427cb",
-          "rating": 1.5,
-          "reviewSnippet": "Wow, what a weird movie. The whole thing is set from a 2020s Russian POV, and everything is narrated by these Soviet sympathize…"
-        },
-        {
-          "title": "Memoir of a Snail",
-          "year": "2024",
-          "filmBoxdId": "EgX8",
-          "link": "https://boxd.it/7IlFex",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/9/8/2/9/959829-memoir-of-a-snail-0-600-0-900-crop.jpg?v=e23dff99a0",
-          "rating": 3.5,
-          "reviewSnippet": "I was shocked that this wasn’t an autobiographical film debut from a middle aged woman."
-        },
-        {
-          "title": "The Last Showgirl",
-          "year": "2024",
-          "filmBoxdId": "KWtm",
-          "link": "https://boxd.it/8nWyAJ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/8/7/8/6/1118786-the-last-showgirl-0-600-0-900-crop.jpg?v=811b7fc7a2",
-          "rating": 3,
-          "reviewSnippet": "This was pretty good despite the camerawork, I did not need all of the shaky cam during fairly static shots. That being said, P…"
-        },
-        {
-          "title": "Companion",
-          "year": "2025",
-          "filmBoxdId": "F04o",
-          "link": "https://boxd.it/8E9vFV",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/7/2/977172-companion-2025-0-600-0-900-crop.jpg?v=66c5c946ec",
-          "rating": 3.5,
-          "reviewSnippet": "This was fun as hell. Go into this as blind as you can, don’t watch the trailers."
-        },
-        {
-          "title": "Apple Cider Vinegar",
-          "year": "2025",
-          "filmBoxdId": "SMcm",
-          "link": "https://boxd.it/8N7CWB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/5/4/9/9/1305499-apple-cider-vinegar-2025-0-600-0-900-crop.jpg?v=ac065c657a",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "This is one of those “true story” miniseries where you immediately need to know what actually happened afterwards. It’s 6hrs lo…"
-        },
-        {
-          "title": "Mickey 17",
-          "year": "2025",
-          "filmBoxdId": "q1Dk",
-          "link": "https://boxd.it/932ZTJ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/0/2/8/1/620281-mickey-17-0-600-0-900-crop.jpg?v=93e4d2af6d",
-          "rating": 3.5,
-          "reviewSnippet": "I loved a lot of this, and just would’ve preferred a bit less narration - despite how charming Robert Pattinson was at it. Mark…"
-        },
-        {
-          "title": "Sinners",
-          "year": "2025",
-          "filmBoxdId": "KQMM",
-          "link": "https://boxd.it/bzhKcJ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/6/6/0/0/1116600-sinners-2025-0-600-0-900-crop.jpg?v=5996b7d555",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "Caught a lot more on the second viewing, like the fact that the main story takes place on my birthday! Sinners remains incredible"
-        },
-        {
-          "title": "The Fantastic 4: First Steps",
-          "year": "2025",
-          "filmBoxdId": "mP6C",
-          "link": "https://boxd.it/atGCTt",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/3/9/6/7/543967-the-fantastic-four-first-steps-0-600-0-900-crop.jpg?v=ab7c919b04",
-          "rating": 3,
-          "reviewSnippet": "I like that Natasha Lyonne was included just to confirm that Ben was Jewish."
-        },
-        {
-          "title": "Oh, Hi!",
-          "year": "2025",
-          "filmBoxdId": "PLns",
-          "link": "https://boxd.it/avpNkt",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/3/3/6/8/5/1233685-oh-hi-0-600-0-900-crop.jpg?v=74221a07f8",
-          "rating": 1.5,
-          "reviewSnippet": "They lost me pretty early and unfortunately never got me back. I saw this in a packed NYC theatre which laughed throughout, I s…"
-        },
-        {
-          "title": "Hitchcock",
-          "year": "2012",
-          "filmBoxdId": "3LDa",
-          "link": "https://boxd.it/ay3faH",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/8/0/8/89808-hitchcock-0-600-0-900-crop.jpg?v=cc52645636",
-          "rating": 2.5,
-          "reviewSnippet": "DO NOT WATCH THIS MOVIE BEFORE PSYCHO (1960)!!!"
-        },
-        {
-          "title": "Nobody 2",
-          "year": "2025",
-          "filmBoxdId": "C5Lc",
-          "link": "https://boxd.it/aJzUCZ",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/7/8/6/1/907861-nobody-2-0-600-0-900-crop.jpg?v=2e34255620",
-          "rating": 2,
-          "reviewSnippet": "This is not a spoiler, it’s only mentioned twice in passing, and this is a movie that can’t be spoiled. One of the things that…"
-        },
-        {
-          "title": "Americana",
-          "year": "2023",
-          "filmBoxdId": "zdXO",
-          "link": "https://boxd.it/aKXs8p",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/9/5/1/6/839516-americana-2023-0-600-0-900-crop.jpg?v=a3ac7282a0",
-          "rating": 3,
-          "reviewSnippet": "Gavin Maddox Bergman was the best part of this movie, closely followed by Halsey. This was a bit funnier than I was expecting."
-        },
-        {
-          "title": "Bird Box",
-          "year": "2018",
-          "filmBoxdId": "eh1i",
-          "link": "https://boxd.it/aL6Fn1",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/0/2/0/2/340202-bird-box-0-600-0-900-crop.jpg?v=865f10f90a",
-          "rating": 2.5,
-          "reviewSnippet": "An interesting enough post-apocalyptic world story, and certainly a unique set of survival parameters. The story never really w…"
-        },
-        {
-          "title": "The Roses",
-          "year": "2025",
-          "filmBoxdId": "MjnI",
-          "link": "https://boxd.it/aSZk9v",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/5/1/4/2/5/1151425-the-roses-2025-0-600-0-900-crop.jpg?v=50088985de",
-          "rating": 2.5,
-          "reviewSnippet": "A bunch of the humor worked, but I grew tired of all of the characters in the short 90min runtime."
-        },
-        {
-          "title": "Black Phone 2",
-          "year": "2025",
-          "filmBoxdId": "JpbW",
-          "link": "https://boxd.it/boTEbR",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/2/1/6/0/1082160-black-phone-2-0-600-0-900-crop.jpg?v=5ff6eeb27d",
-          "rating": 3,
-          "reviewSnippet": "Probably a little bit better than the first one, but still not excellent. You really need to see the first one first."
-        },
-        {
-          "title": "Frankenstein",
-          "year": "2025",
-          "filmBoxdId": "Ecsg",
-          "link": "https://boxd.it/bDrKOp",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/8/1/0/0/958100-frankenstein-2025-0-600-0-900-crop.jpg?v=49a1ca2305",
-          "rating": 3,
-          "reviewSnippet": "The subtext was the text"
-        },
-        {
-          "title": "Wake Up Dead Man",
-          "year": "2025",
-          "filmBoxdId": "uAKS",
-          "link": "https://boxd.it/c2dw3r",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/2/9/1/1/3/729113-wake-up-dead-man-0-600-0-900-crop.jpg?v=85f3366617",
-          "rating": 3.5,
-          "reviewSnippet": "There’s no mystery like a good Benoit Blanc mystery."
-        },
-        {
-          "title": "People We Meet on Vacation",
-          "year": "2026",
-          "filmBoxdId": "D8ME",
-          "link": "https://boxd.it/cAdEkh",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/2/8/5/6/932856-people-we-meet-on-vacation-0-600-0-900-crop.jpg?v=c98853a2fc",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "Best Pixel Bud advert of all time"
-        },
-        {
-          "title": "Primate",
-          "year": "2025",
-          "filmBoxdId": "Obz6",
-          "link": "https://boxd.it/cAtpqB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/0/8/6/1196086-primate-2025-0-600-0-900-crop.jpg?v=a12c6e9ce8",
-          "rating": 2,
-          "reviewSnippet": "“Who the fuck has a pet chimp?” My thoughts exactly."
-        },
-        {
-          "title": "The Lost Daughter",
-          "year": "2021",
-          "filmBoxdId": "kgww",
-          "link": "https://boxd.it/cGM5H5",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/3/0/0/8/483008-the-lost-daughter-0-600-0-900-crop.jpg?v=d94060af3e",
-          "rating": 3,
-          "reviewSnippet": "Seeing Dakota Johnson on my holiday would also set me off"
-        },
-        {
-          "title": "Twinless",
-          "year": "2025",
-          "filmBoxdId": "LkKc",
-          "link": "https://boxd.it/cHXMNr",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/8/1/1/6/1128116-twinless-0-600-0-900-crop.jpg?v=685774222b",
-          "rating": 3,
-          "reviewSnippet": "Any time you’re doing a Dear Evan Hansen, where someone’s taking advantage of the dead to gain proximity to the grieving, it ma…"
-        },
-        {
-          "title": "Tuesday",
-          "year": "2023",
-          "filmBoxdId": "vlQI",
-          "link": "https://boxd.it/cPqirh",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/7/2/1/6/747216-tuesday-0-600-0-900-crop.jpg?v=37c94d2cbd",
-          "rating": 2.5,
-          "reviewSnippet": "Magical surrealism is usually very hit or miss for me, but not Tuesday. I found Tuesday to be perfectly fine, pretty close to r…"
-        },
-        {
-          "title": "Nirvanna the Band the Show the Movie",
-          "year": "2025",
-          "filmBoxdId": "HG9a",
-          "link": "https://boxd.it/d95sZB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/0/1/2/1041012-nirvanna-the-band-the-show-the-movie-0-600-0-900-crop.jpg?v=4d80f82f8a",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "What would’ve happened if Nathan Fielder didn’t graduate from one of Canada’s top business schools (with really good grades)"
-        },
-        {
-          "title": "Good Luck, Have Fun, Don't Die",
-          "year": "2025",
-          "filmBoxdId": "Glua",
-          "link": "https://boxd.it/daf8Od",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/0/9/2/3/7/1009237-good-luck-have-fun-dont-die-0-600-0-900-crop.jpg?v=be79007f48",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "You’ve seen every bit of the runtime in multiple excellent movies before, but for some reason (similar to Everything, Everywher…"
-        },
-        {
-          "title": "Molly's Game",
-          "year": "2017",
-          "filmBoxdId": "dSl8",
-          "link": "https://boxd.it/dgvJCJ",
-          "poster": "https://a.ltrbxd.com/resized/sm/upload/te/bh/hd/ib/h9hUP5ZJGsjL2wbERrGlj4dMjZq-0-600-0-900-crop.jpg?v=cd55a90634",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "Nothing punches you in the face like some good Aaron Sorkin writing. He’s pulling out all the stops to make you want to side wi…"
-        },
-        {
-          "title": "Magnolia",
-          "year": "1999",
-          "filmBoxdId": "2aze",
-          "link": "https://boxd.it/duTfBF",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "An absolute marvel of storytelling and cinema, and character!"
-        },
-        {
-          "title": "Michael",
-          "year": "2026",
-          "filmBoxdId": "zi5M",
-          "link": "https://boxd.it/e76sGB",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/1/1/0/3/841103-michael-2026-0-600-0-900-crop.jpg?v=1e8e478e40",
-          "rating": 1.5,
-          "reviewSnippet": "A Jimmy Savile biopic, but the last quarter is all media appearances, and they stop showing his personal life entirely"
-        },
-        {
-          "title": "Fruitvale Station",
-          "year": "2013",
-          "filmBoxdId": "4VRy",
-          "link": "https://boxd.it/eHu99v",
-          "poster": "https://a.ltrbxd.com/resized/sm/upload/4i/ao/9w/sf/zwPYTHFCgWYHRW1OoxE23dxZZRX-0-600-0-900-crop.jpg?v=f56e9553ca",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "The B. stands for Baby in this one What a powerful debut"
-        },
-        {
-          "title": "Minions & Monsters",
-          "year": "2026",
-          "filmBoxdId": "Odry",
-          "link": "https://boxd.it/f2MorT",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
-          "rating": 3,
-          "reviewSnippet": "The movie Babylon wishes it was"
-        },
-        {
-          "title": "The Wizard of the Kremlin",
-          "year": "2025",
-          "filmBoxdId": "NhhA",
-          "link": "https://boxd.it/g0TsXt",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/4/4/5/1/1174451-the-wizard-of-the-kremlin-0-600-0-900-crop.jpg?v=7c3ac03cd2",
-          "rating": 2,
-          "reviewSnippet": "The inconsistency of the Russian accents killed me, when none of the lead actors are doing one."
-        },
-        {
-          "title": "Buddy",
-          "year": "2026",
-          "filmBoxdId": "Wjhq",
-          "link": "https://boxd.it/g5m0oT",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/8/9/7/1/4/1389714-buddy-2026-0-600-0-900-crop.jpg?v=6a078eb95a",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "Really fun and inventive; this almost has a modern Grimms’ element to it"
-        },
-        {
-          "title": "Mutiny",
-          "year": "2026",
-          "filmBoxdId": "Na66",
-          "link": "https://boxd.it/g6tFsP",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/1/6/8/9/1171689-mutiny-2026-0-600-0-900-crop.jpg?v=71650d2444",
-          "rating": 1.5,
-          "reviewSnippet": "Boat"
-        },
-        {
-          "title": "Paprika",
-          "year": "2006",
-          "filmBoxdId": "23wW",
-          "link": "https://boxd.it/g6SM25",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/2/3/49023-paprika-0-600-0-900-crop.jpg?v=bdcabb9981",
-          "rating": 4,
-          "liked": true,
-          "reviewSnippet": "Extremely imaginative and original. It definitely tried to make a point about society, but that kinda got lost somewhere along…"
-        },
-        {
-          "title": "You Can See Everything",
-          "year": "2026",
-          "filmBoxdId": "16mVo",
-          "link": "https://letterboxd.com/brslli/film/you-can-see-everything/",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
-          "rating": 4.5,
-          "liked": true,
-          "reviewSnippet": "You Can See Everything, sure, but can you understand what it’s trying to say"
-        },
-        {
-          "title": "Wildwood",
-          "year": "2026",
-          "filmBoxdId": "tLD2",
-          "link": "https://letterboxd.com/brslli/film/wildwood-2026/",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
-          "rating": 3.5,
-          "liked": true,
-          "reviewSnippet": "Spirited Away meets Zootopia meets some Lord of the Rings / Narnia high fantasy meets Portland, Oregon."
-        },
-        {
-          "title": "Hokum",
-          "year": "2026",
-          "filmBoxdId": "SUeq",
-          "link": "https://letterboxd.com/brslli/film/hokum/",
-          "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/8/5/8/7/1308587-hokum-0-600-0-900-crop.jpg?v=29deb57767",
-          "rating": 3.5,
-          "reviewSnippet": "Definitely a spookier one; I couldn’t finish this one at night"
         }
       ]
     },

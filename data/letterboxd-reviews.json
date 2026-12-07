@@ -6,16 +6,16 @@
     "tagline": "a movie a day or so i say",
     "joined": "2016-07-01"
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "stats": {
-    "watchedCount": 2923,
-    "ratedCount": 2907,
-    "reviewCount": 1426,
-    "likedCount": 496,
+    "watchedCount": 2927,
+    "ratedCount": 2911,
+    "reviewCount": 1430,
+    "likedCount": 498,
     "theatreCount": 599,
     "theatreReviewCount": 331,
     "fiveStarReviewCount": 16,
-    "fourPlusReviewCount": 255
+    "fourPlusReviewCount": 256
   },
   "favorites": [
     {
@@ -52,6 +52,74 @@
     }
   ],
   "reviews": [
+    {
+      "id": "letterboxd-review-1619133927",
+      "filmTitle": "Craig Simons Is James Acaster",
+      "filmYear": "2026",
+      "rating": 4.5,
+      "liked": true,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-06",
+      "loggedDate": "2026-12-06",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/craig-simons-is-james-acaster/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/6/4/8/9/6/1664896-craig-simons-is-james-acaster-0-600-0-900-crop.jpg?v=c54164fd34",
+      "paragraphs": [
+        "Simply incredible, about as good as stand up gets"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1617427199",
+      "filmTitle": "The Baltimorons",
+      "filmYear": "2025",
+      "rating": 3,
+      "liked": true,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-05",
+      "loggedDate": "2026-12-05",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/the-baltimorons/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/5/6/7/1301567-the-baltimorons-0-600-0-900-crop.jpg?v=36f35c82d2",
+      "paragraphs": [
+        "Scrapple mentioned!!"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1616944846",
+      "filmTitle": "I Want Your Sex",
+      "filmYear": "2026",
+      "rating": 2.5,
+      "liked": false,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-05",
+      "loggedDate": "2026-12-05",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/i-want-your-sex/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/9/5/4/1170954-i-want-your-sex-0-600-0-900-crop.jpg?v=c13a0c57b7",
+      "paragraphs": [
+        "Sunsex Blvd"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1610639223",
+      "filmTitle": "Ed Byrne: Tragedy Plus Time",
+      "filmYear": "2026",
+      "rating": 3.5,
+      "liked": false,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-11-30",
+      "loggedDate": "2026-11-30",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/ed-byrne-tragedy-plus-time/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/8/0/9/3/2/1680932-ed-byrne-tragedy-plus-time-0-600-0-900-crop.jpg?v=a726596fb9",
+      "paragraphs": [
+        "Admittedly this was a bit tough to watch at times. I typically go to stand up to laugh, and while there were laughs to be had here, and the overarching story was framed positively, you trudge through a lot of grief to get there."
+      ]
+    },
     {
       "id": "letterboxd-review-1608564361",
       "filmTitle": "Primetime Preacher$",
@@ -24946,6 +25014,10 @@
     "letterboxd-review-1608564361",
     "letterboxd-review-1607488972",
     "letterboxd-review-1605282812",
-    "letterboxd-review-1605275437"
+    "letterboxd-review-1605275437",
+    "letterboxd-review-1619133927",
+    "letterboxd-review-1617427199",
+    "letterboxd-review-1616944846",
+    "letterboxd-review-1610639223"
   ]
 }
