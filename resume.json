@@ -213,7 +213,7 @@
     {
       "name": "JustExplore — Real-World Exploration Map",
       "url": "https://justexplore.app",
-      "description": "Cross-platform (iOS & Android, Private Beta — React Native + Expo TypeScript + MapLibre) real-world fog-of-war exploration map built on an immutable Uber H3 grid (res 11, ~25m cells with 3-of-7 block completion) rendered at O(viewport), covering 955 walkable neighborhoods, 23 city waterways, 32 Major 3D Landmarks, timed Weekly Quests, 3,200+ Side Quests, and 28 milestone badges with live rarity across 10 US metros plus Open World Mode, with opt-in Autolog background GPS (>36 km/h vehicle auto-pause), optional zero-location Weekly Leaderboards on Cloudflare D1, and 100% local-only on-device SQLite storage."
+      "description": "Cross-platform (iOS Open Beta live on TestFlight at https://testflight.apple.com/join/qd9UJGRf, Android coming soon — React Native + Expo TypeScript + MapLibre) real-world fog-of-war exploration map built on an immutable Uber H3 grid (res 11, ~25m cells with 3-of-7 block completion) rendered at O(viewport), covering 955 walkable neighborhoods, 23 clickable city waterways, 32 Major 3D Landmarks, timed Weekly Quests, 3,200+ Side Quests, and 28 milestone badges with live rarity across 10 US metros, with opt-in Autolog background GPS (anti-car-traffic motion gating & adaptive out-of-city standby), optional zero-location Weekly Leaderboards on Cloudflare D1, and 100% local-only on-device SQLite storage."
     },
     {
       "name": "Arioso String Quartet (Mom's Site)",
