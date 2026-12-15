@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-07",
-  "count": 419,
+  "lastUpdated": "2026-12-15",
+  "count": 420,
   "reviews": [
+    {
+      "id": "/g/11z90jvwqk",
+      "name": "Jake's Bagels",
+      "location": "Philadelphia, PA",
+      "countryIso": "US",
+      "rating": 4,
+      "date": "2026-12-05",
+      "dateText": "",
+      "text": "There’s a ton of potential for Jake’s Bagels. The bagels themselves are quite good, but the first week was really chaotic. I’m confident they’ll figure out how to handle a breakfast rush eventually - they should have a second line just for pickups, that would help",
+      "photo": "lh3:grass-cs/AABkmLch0yFIx9cS3Tz7PwXDUgZUrSi72gjtNIzFu1DpJpvrmMg_2UIKAhgU14rbVDya9FLVq4Z59sPkKdotWTle89M-Jok_V4YnMXg5iVDh19IF0LoXlnH5Nd7HkRznmwHFGkwm5VRmOc8ZGV8"
+    },
     {
       "id": "swarm-506e53abe4b0f7e685606e41",
       "name": "Scobell House",
@@ -15839,6 +15850,16 @@
       "CIABIhDZ4D7Zz60XIz8WBSKEqZn9",
       "CIABIhANG82nB3aBqaNWtAy-CiR0",
       "CIABIhBRUpUfxy0dCJaWO71dq02k"
+    ],
+    "/g/11z90jvwqk": [
+      "CIABIhBcnKMT7ox7KJ5mIeVMIJDR",
+      "CIABIhDd_JLg31wFHk_tw3hSEZr9",
+      "CIABIhDpibp_T0cfWWXROK66DCvX",
+      "CIABIhBaE3703mfJJT1QqRaDQ4F-"
+    ],
+    "https://www.google.com/maps/place//data=!4m2!3m1!1s0x89c6c8383139bffb:0x1c3b9d7cb571a353?authuser=-1&hl=en&gl=us": [
+      "CIABIhA44a0PF63e3-boZLoiQpk2",
+      "CIABIhAGssc-KozzvFOHgIb8_GVV"
     ]
   }
 }
