@@ -6,11 +6,11 @@
     "tagline": "a movie a day or so i say",
     "joined": "2016-07-01"
   },
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "stats": {
-    "watchedCount": 2929,
-    "ratedCount": 2913,
-    "reviewCount": 1432,
+    "watchedCount": 2932,
+    "ratedCount": 2916,
+    "reviewCount": 1435,
     "likedCount": 499,
     "theatreCount": 599,
     "theatreReviewCount": 331,
@@ -52,6 +52,45 @@
     }
   ],
   "reviews": [
+    {
+      "id": "letterboxd-review-1644437338",
+      "filmTitle": "Ray Gunn",
+      "filmYear": "2026",
+      "rating": 3,
+      "liked": false,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-21",
+      "loggedDate": "2026-12-21",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/ray-gunn/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d",
+      "paragraphs": [
+        "Yea, this was fine / fair / fun. While the plot wasn’t the most original or exciting, I did really enjoy the animation and the visuals"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1641683589",
+      "filmTitle": "Avengers: Doomsday",
+      "filmYear": "2026",
+      "rating": 1.5,
+      "liked": false,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-20",
+      "loggedDate": "2026-12-20",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "paragraphs": [
+        "When I think about the Roman Empire, it’s to remind myself that even one of the greatest civilizations fell because it overextended itself.",
+        "I’m the target audience that the Russos made this movie for: I had 0 homework going into this movie as I’ve seen everything Marvel has put out in the last three decades but 4 episodes of Marvel Zombies and Agents of Shield, and still this was just so, so bad.",
+        "Every scene is composed of quips - which don’t land, incoherently dark and confusingly cloudy action, tired soliloquies/monologues, and extreme close ups of A- list actors (someone tell the Russos’ DP to take two big steps back).",
+        "And yet, with all that being said, my dumb ass is still going to tune in next year to see how Riri Williams, She-Hulk, Moon Knight, Inde’s Rouge, Gamora, Elektra, Harry Styles, Charlize Theron, Miley Cyrus robot + Sly Stallone, and Madame Web manage to take down Doom.",
+        "Someone please put me, and the spasming corpse of the MCU, out of our collective misery.",
+        "The one silver lining was that I saw this in Bosnia (canonically, very close to Latveria), with Bosnian subtitles. So even when the speeches were boring, I could read the translations, and see what Doktora Dooma was up to."
+      ]
+    },
     {
       "id": "letterboxd-review-1628832249",
       "filmTitle": "Russell Howard: Live at the London Palladium",
@@ -101,6 +140,24 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/6/4/8/9/6/1664896-craig-simons-is-james-acaster-0-600-0-900-crop.jpg?v=c54164fd34",
       "paragraphs": [
         "Simply incredible, about as good as stand up gets"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1636853495",
+      "filmTitle": "High Value Target",
+      "filmYear": "2026",
+      "rating": 2,
+      "liked": false,
+      "rewatch": false,
+      "inTheatres": false,
+      "watchedDate": "2026-12-06",
+      "loggedDate": "2026-12-06",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/high-value-target/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/3/8/7/9/7/1638797-high-value-target-0-600-0-900-crop.jpg?v=e03422179a",
+      "paragraphs": [
+        "HBO is no longer HBO, and I made the mistake of assuming that the old prestige brand still equated to quality.",
+        "I’m sure that this was the show for some people, but this just wasn’t what I wanted wrt. a Saddam show. I got two episodes in before I quit"
       ]
     },
     {
@@ -25054,6 +25111,9 @@
     "letterboxd-review-1616944846",
     "letterboxd-review-1610639223",
     "letterboxd-review-1628832249",
-    "letterboxd-review-1623529222"
+    "letterboxd-review-1623529222",
+    "letterboxd-review-1644437338",
+    "letterboxd-review-1641683589",
+    "letterboxd-review-1636853495"
   ]
 }
