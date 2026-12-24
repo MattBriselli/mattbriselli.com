@@ -17,6 +17,7 @@ const rootFiles = [
   "llms.txt",
   "resume.json",
   "robots.txt",
+  "app-ads.txt",
   "sitemap.xml",
   "favicon.ico",
   "favicon.svg",
@@ -65,6 +66,11 @@ const headers = `/
 /resume.json
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
+
+/app-ads.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
 
 /favicon.svg
   Content-Type: image/svg+xml
