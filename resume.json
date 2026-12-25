@@ -227,8 +227,8 @@
     },
     {
       "name": "GamerBoy Solitaire",
-      "url": "https://mattbriselli.github.io/GamerBoy/",
-      "description": "Klondike Solitaire (GB Solitaire) built for iOS & Android on a shared React Native (Fabric) + Expo (TypeScript) studio monorepo (core, card-kit, monetization, multiplayer), with a heuristic solver guaranteeing 100%-solvable winning deals, deterministic daily challenges, 52-card persistent 60fps card physics, Global Daily & Weekly Leaderboards (Score/Time/Moves/Streak sorting, generated Studio Handles & Champion Badges) backed by Cloudflare Workers + D1, zero-PII daily telemetry, and silent gameplay-only AdMob banners with ATT/UMP consent (zero video ads or popups)."
+      "url": "https://apps.apple.com/us/app/gamerboy-solitaire/id6843199668",
+      "description": "Klondike Solitaire (GB Solitaire) live on the iOS App Store (studio page: https://mattbriselli.github.io/GamerBoy/), built on a shared React Native (Fabric) + Expo (TypeScript) studio monorepo (core, card-kit, monetization, multiplayer), with a heuristic solver guaranteeing 100%-solvable winning deals, deterministic daily challenges, 52-card persistent 60fps card physics, Global Daily & Weekly Leaderboards (Score/Time/Moves/Streak sorting, generated Studio Handles & Champion Badges) backed by Cloudflare Workers + D1, zero-PII daily telemetry, and silent gameplay-only AdMob banners with ATT/UMP consent (zero video ads or popups)."
     },
     {
       "name": "Personal Atlas & Film Archive (mattbriselli.com)",
