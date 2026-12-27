@@ -358,20 +358,67 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
-    if (url.pathname === "/api/neomatt-hits" && (request.method === "GET" || request.method === "POST")) {
-      return handleNeomattHits(request, env);
+    if (url.pathname === "/api/neomatt-hits") {
+      if (request.method === "GET" || request.method === "POST") {
+        return handleNeomattHits(request, env);
+      }
+      if (request.method === "HEAD") {
+        return new Response(null, {
+          status: 200,
+          headers: { "Cache-Control": "no-store, max-age=0", "Content-Type": "application/json; charset=utf-8" }
+        });
+      }
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: { Allow: "GET, POST, HEAD, OPTIONS" } });
+      }
+      return Response.json(
+        { ok: false, error: "Method not allowed." },
+        { status: 405, headers: { Allow: "GET, POST, HEAD, OPTIONS" } }
+      );
     }
 
-    if (url.pathname === "/api/contact" && request.method === "POST") {
-      return handleDirectContact(request, env);
+    if (url.pathname === "/api/contact") {
+      if (request.method === "POST") {
+        return handleDirectContact(request, env);
+      }
+      if (request.method === "GET" || request.method === "HEAD") {
+        return Response.redirect(new URL("/#contact", url.origin).toString(), 303);
+      }
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: { Allow: "POST, OPTIONS" } });
+      }
+      return Response.json(
+        { ok: false, error: "Method not allowed. Use POST." },
+        { status: 405, headers: { Allow: "POST, OPTIONS" } }
+      );
     }
 
-    if (url.pathname === "/api/letterboxd" && request.method === "GET") {
-      return handleLiveLetterboxd();
+    if (url.pathname === "/api/letterboxd") {
+      if (request.method === "GET" || request.method === "HEAD") {
+        const res = await handleLiveLetterboxd();
+        return request.method === "HEAD" ? new Response(null, { status: res.status, headers: res.headers }) : res;
+      }
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: { Allow: "GET, HEAD, OPTIONS" } });
+      }
+      return Response.json(
+        { ok: false, error: "Method not allowed." },
+        { status: 405, headers: { Allow: "GET, HEAD, OPTIONS" } }
+      );
     }
 
-    if (url.pathname === "/api/lb-poster" && request.method === "GET") {
-      return handleLbPoster(url);
+    if (url.pathname === "/api/lb-poster") {
+      if (request.method === "GET" || request.method === "HEAD") {
+        const res = await handleLbPoster(url);
+        return request.method === "HEAD" ? new Response(null, { status: res.status, headers: res.headers }) : res;
+      }
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: { Allow: "GET, HEAD, OPTIONS" } });
+      }
+      return Response.json(
+        { ok: false, error: "Method not allowed." },
+        { status: 405, headers: { Allow: "GET, HEAD, OPTIONS" } }
+      );
     }
 
     // Agent content negotiation on root URL
