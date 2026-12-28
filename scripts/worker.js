@@ -358,6 +358,11 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    if (url.pathname === "/about" || url.pathname === "/about/" || url.pathname === "/about.html") {
+      url.pathname = "/";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (url.pathname === "/api/neomatt-hits") {
       if (request.method === "GET" || request.method === "POST") {
         return handleNeomattHits(request, env);
