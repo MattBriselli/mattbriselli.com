@@ -6,16 +6,16 @@
     "tagline": "a movie a day or so i say",
     "joined": "2016-07-01"
   },
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "stats": {
     "watchedCount": 2932,
     "ratedCount": 2916,
-    "reviewCount": 1435,
+    "reviewCount": 1436,
     "likedCount": 499,
     "theatreCount": 599,
     "theatreReviewCount": 331,
     "fiveStarReviewCount": 16,
-    "fourPlusReviewCount": 256
+    "fourPlusReviewCount": 257
   },
   "favorites": [
     {
@@ -52,6 +52,23 @@
     }
   ],
   "reviews": [
+    {
+      "id": "letterboxd-review-1661237113",
+      "filmTitle": "Dune",
+      "filmYear": "2021",
+      "rating": 4.5,
+      "liked": true,
+      "rewatch": true,
+      "inTheatres": false,
+      "watchedDate": "2026-12-28",
+      "loggedDate": "2026-12-28",
+      "filmBoxdId": "",
+      "link": "https://letterboxd.com/brslli/film/dune-2021/1/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
+      "paragraphs": [
+        "I’m still not certain if I actually like Dune, but I absolutely LOVE Denis’s Dune"
+      ]
+    },
     {
       "id": "letterboxd-review-1644437338",
       "filmTitle": "Ray Gunn",
@@ -25114,6 +25131,7 @@
     "letterboxd-review-1623529222",
     "letterboxd-review-1644437338",
     "letterboxd-review-1641683589",
-    "letterboxd-review-1636853495"
+    "letterboxd-review-1636853495",
+    "letterboxd-review-1661237113"
   ]
 }
