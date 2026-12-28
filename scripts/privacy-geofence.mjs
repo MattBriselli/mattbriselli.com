@@ -66,7 +66,7 @@ export function isNoisyOrPrivateVenueName(rawName = "") {
   if (/\bsex\s+dungeon\b/i.test(name)) {
     return true;
   }
-  if (/^-M\.\s*(Manor|Major)\b/i.test(name)) {
+  if (/^-M\.\s*/i.test(name)) {
     return true;
   }
   return false;
