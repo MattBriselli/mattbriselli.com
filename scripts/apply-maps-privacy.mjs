@@ -35,7 +35,7 @@ const BOILERPLATE_CAPTION_RE = /^Photographed (?:in |on Google Maps )/i;
 
 function compactPhotoUrl(u) {
   if (typeof u !== "string" || !u) return u;
-  if (u.startsWith("lh3:")) return u;
+  if (u.startsWith("mk:") || u.startsWith("lh3:")) return u;
   if (u.startsWith(LH3_PREFIX)) {
     let body = u.slice(LH3_PREFIX.length);
     if (body.endsWith(LH3_DEFAULT_SUFFIX)) {

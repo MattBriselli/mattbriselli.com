@@ -1554,7 +1554,7 @@
         .join(" · ");
     }
     if (stackedLayout) {
-      const thumbUrl = (pl.photos?.[0] || "").replace(/=w\d+-h\d+-p-k-no$/, "=w320-h240-p-k-no");
+      const thumbUrl = resolvePhotoUrl(pl.photos?.[0] || "", 320, 240);
       const thumbHtml = thumbUrl
         ? `<img class="pin-popup-thumb" src="${escMapHtml(thumbUrl)}" alt="${escMapHtml(pl.name)}" width="220" height="165" referrerpolicy="no-referrer">`
         : "";
@@ -1919,13 +1919,20 @@
       if (photoUrl) {
         const img = document.createElement("img");
         img.className = "viewport-chip-thumb";
-        img.src = photoUrl.replace(/=w\d+-h\d+-p-k-no$/, "=w160-h120-p-k-no");
+        img.src = resolvePhotoUrl(photoUrl, 160, 120);
         img.alt = "";
         img.width = 80;
         img.height = 72;
         img.loading = "lazy";
         img.fetchPriority = "low";
         img.referrerPolicy = "no-referrer";
+        img.addEventListener("error", () => {
+          const fb = document.createElement("span");
+          fb.className = "viewport-chip-thumb-fallback";
+          fb.setAttribute("aria-hidden", "true");
+          fb.textContent = "📍";
+          img.replaceWith(fb);
+        });
         btn.appendChild(img);
       } else {
         const fb = document.createElement("span");
@@ -2279,6 +2286,14 @@
       if (mainPhoto) {
         imgEl.hidden = false;
         if (frameEl) frameEl.hidden = false;
+        imgEl.onerror = () => {
+          const fallbackIdx = photos.findIndex((_, i) => i !== activePhotoIndex);
+          if (fallbackIdx !== -1 && imgEl.dataset.fallbackTried !== place.id) {
+            imgEl.dataset.fallbackTried = place.id;
+            imgEl.src = photos[fallbackIdx];
+          }
+        };
+        imgEl.dataset.fallbackTried = "";
         imgEl.src = mainPhoto;
         imgEl.alt = `${place.name} — ${place.location}`;
       } else if (frameEl) {
@@ -2329,13 +2344,14 @@
           btn.setAttribute("aria-pressed", String(idx === activePhotoIndex));
 
           const thumbImg = document.createElement("img");
-          thumbImg.src = url.replace("=w1000-h750-p-k-no", "=w240-h180-p-k-no");
+          thumbImg.src = resolvePhotoUrl(url, 240, 180);
           thumbImg.alt = "";
           thumbImg.width = 80;
           thumbImg.height = 60;
           thumbImg.referrerPolicy = "no-referrer";
           thumbImg.loading = "lazy";
           thumbImg.fetchPriority = "low";
+          thumbImg.addEventListener("error", () => btn.remove());
           btn.appendChild(thumbImg);
 
           btn.addEventListener("click", () => {
@@ -2852,18 +2868,34 @@
     })
     .catch(() => {});
 
-  function expandPhotoUrl(u) {
+  function resolvePhotoUrl(u, w = 1000, h = 750) {
     if (typeof u !== "string" || !u) return "";
-    if (!u.startsWith("lh3:")) return u;
-    const body = u.slice(4);
-    const hasSize = /=[^=/]+$/.test(body);
-    return `https://lh3.googleusercontent.com/${body}${hasSize ? "" : "=w1000-h750-p-k-no"}`;
+    if (u.startsWith("mk:")) {
+      const key = u.slice(3).trim();
+      return key ? `/api/map-photo?k=${encodeURIComponent(key)}&w=${w}&h=${h}` : "";
+    }
+    if (u.startsWith("/api/map-photo?")) {
+      try {
+        const parsed = new URL(u, window.location.origin);
+        parsed.searchParams.set("w", String(w));
+        parsed.searchParams.set("h", String(h));
+        return `${parsed.pathname}${parsed.search}`;
+      } catch {
+        return u;
+      }
+    }
+    if (u.startsWith("lh3:")) {
+      const body = u.slice(4);
+      const hasSize = /=[^=/]+$/.test(body);
+      return `https://lh3.googleusercontent.com/${body}${hasSize ? "" : `=w${w}-h${h}-p-k-no`}`;
+    }
+    return u.replace(/=w\d+-h\d+-p-k-no$/, `=w${w}-h${h}-p-k-no`);
   }
 
   function hydratePlace(p) {
     if (!p) return p;
     if (Array.isArray(p.photos) && p.photos.length) {
-      p.photos = p.photos.map(expandPhotoUrl);
+      p.photos = p.photos.map((u) => resolvePhotoUrl(u, 1000, 750));
     }
     if (!p.countryIso) p.countryIso = "US";
     return p;
@@ -3008,7 +3040,7 @@
         if (rev.photo) {
           const img = document.createElement("img");
           img.className = "gmap-rev-thumb";
-          img.src = rev.photo.replace("=w1000-h750-p-k-no", "=w640-h360-p-k-no");
+          img.src = resolvePhotoUrl(rev.photo, 640, 360);
           img.alt = `${rev.name} — ${rev.location}`;
           img.width = 320;
           img.height = 180;

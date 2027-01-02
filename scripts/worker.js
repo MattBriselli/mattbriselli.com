@@ -337,8 +337,103 @@ async function handleNeomattHits(request, env) {
   return Response.json({ ok: true, count }, { headers });
 }
 
+const MAP_PHOTO_SIZES = new Map([
+  ["160x120", "w160-h120-p-k-no"],
+  ["240x180", "w240-h180-p-k-no"],
+  ["320x240", "w320-h240-p-k-no"],
+  ["640x360", "w640-h360-p-k-no"],
+  ["1000x750", "w1000-h750-p-k-no"]
+]);
+
+async function handleMapPhoto(url, ctx) {
+  const key = (url.searchParams.get("k") || "").trim();
+  if (!/^CI(?:ABIh|HM0og)[A-Za-z0-9_-]{8,64}$/.test(key)) {
+    return new Response("Invalid photo key", {
+      status: 400,
+      headers: { "Cache-Control": "no-store" }
+    });
+  }
+
+  const w = (url.searchParams.get("w") || "1000").trim();
+  const h = (url.searchParams.get("h") || "750").trim();
+  const sizeParam = MAP_PHOTO_SIZES.get(`${w}x${h}`) || "w1000-h750-p-k-no";
+
+  const cache = caches.default;
+  const cacheKey = new Request(`https://mattbriselli.com/__cache/map-photo-v1/${key}`);
+  let baseUrl = "";
+
+  try {
+    const cached = await cache.match(cacheKey);
+    if (cached && cached.ok) {
+      const data = await cached.json();
+      if (data && typeof data.baseUrl === "string" && data.baseUrl.startsWith("https://lh3.googleusercontent.com/")) {
+        baseUrl = data.baseUrl;
+      }
+    }
+  } catch {
+    // ignore cache read error
+  }
+
+  if (!baseUrl) {
+    const metaUrl =
+      "https://www.google.com/maps/photometa/v1?authuser=0&hl=en&gl=us&pb=" +
+      `!1m4!1smaps_sv.tactile!11m2!2m1!1b1!2m2!1sen!2sus!3m3!1m2!1e10!2s${encodeURIComponent(key)}` +
+      "!4m61!1e1!1e2!1e3!1e4!1e5!1e6!1e8!1e12!1e17!2m1!1e1!4m1!1i48!5m1!1e1!5m1!1e2!6m1!1e1!6m1!1e2" +
+      "!9m36!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e3!2b1!3e2!1m3!1e3!2b0!3e3!1m3!1e8!2b0!3e3" +
+      "!1m3!1e1!2b0!3e3!1m3!1e4!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e3!11m2!3m1!4b1";
+
+    const ac = new AbortController();
+    const timer = setTimeout(() => ac.abort(), 6000);
+    try {
+      const res = await fetch(metaUrl, {
+        signal: ac.signal,
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          Accept: "*/*"
+        }
+      });
+      if (res.ok) {
+        const body = await res.text();
+        const match = body.match(/https:\/\/lh3\.googleusercontent\.com\/(?:gpms-cs-s|gps-cs|grass-cs)\/[A-Za-z0-9_-]+/);
+        if (match) {
+          baseUrl = match[0];
+          const toCache = new Response(JSON.stringify({ baseUrl }), {
+            headers: {
+              "Content-Type": "application/json",
+              "Cache-Control": "public, max-age=43200"
+            }
+          });
+          if (ctx?.waitUntil) ctx.waitUntil(cache.put(cacheKey, toCache));
+          else await cache.put(cacheKey, toCache);
+        }
+      }
+    } catch {
+      // fall through to 502
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  if (!baseUrl) {
+    return new Response("Photo unavailable", {
+      status: 502,
+      headers: { "Cache-Control": "no-store" }
+    });
+  }
+
+  return new Response(null, {
+    status: 302,
+    headers: {
+      Location: `${baseUrl}=${sizeParam}`,
+      "Cache-Control": "public, max-age=21600, s-maxage=43200",
+      "Referrer-Policy": "no-referrer"
+    }
+  });
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const isProdHost = url.hostname === "mattbriselli.com" || url.hostname === "www.mattbriselli.com";
     if (
@@ -401,6 +496,20 @@ export default {
     if (url.pathname === "/api/letterboxd") {
       if (request.method === "GET" || request.method === "HEAD") {
         const res = await handleLiveLetterboxd();
+        return request.method === "HEAD" ? new Response(null, { status: res.status, headers: res.headers }) : res;
+      }
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: { Allow: "GET, HEAD, OPTIONS" } });
+      }
+      return Response.json(
+        { ok: false, error: "Method not allowed." },
+        { status: 405, headers: { Allow: "GET, HEAD, OPTIONS" } }
+      );
+    }
+
+    if (url.pathname === "/api/map-photo") {
+      if (request.method === "GET" || request.method === "HEAD") {
+        const res = await handleMapPhoto(url, ctx);
         return request.method === "HEAD" ? new Response(null, { status: res.status, headers: res.headers }) : res;
       }
       if (request.method === "OPTIONS") {

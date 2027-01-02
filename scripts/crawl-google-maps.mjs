@@ -251,11 +251,12 @@ async function launchChrome(port = 9241, { headless = true, profileDir = "" } = 
 
 const LH3_PREFIX = "https://lh3.googleusercontent.com/";
 const LH3_DEFAULT_SUFFIX = "=w1000-h750-p-k-no";
+const MEDIA_KEY_RE = /^CI(?:ABIh|HM0og)[A-Za-z0-9_-]{8,64}$/;
 const BOILERPLATE_CAPTION_RE = /^Photographed (?:in |on Google Maps )/i;
 
 function compactPhotoUrl(u) {
   if (typeof u !== "string" || !u) return "";
-  if (u.startsWith("lh3:")) return u;
+  if (u.startsWith("mk:") || u.startsWith("lh3:")) return u;
   if (u.startsWith(LH3_PREFIX)) {
     let body = u.slice(LH3_PREFIX.length);
     if (body.endsWith(LH3_DEFAULT_SUFFIX)) body = body.slice(0, -LH3_DEFAULT_SUFFIX.length);
@@ -266,7 +267,8 @@ function compactPhotoUrl(u) {
 
 function upgradePhotoUrl(rawUrl) {
   if (!rawUrl) return "";
-  if (rawUrl.startsWith("lh3:")) return rawUrl;
+  if (rawUrl.startsWith("mk:") || rawUrl.startsWith("lh3:")) return rawUrl;
+  if (rawUrl.startsWith("https://fastly.4sqi.net/")) return rawUrl;
   if (!rawUrl.includes("googleusercontent.com/")) return "";
   const url = rawUrl.startsWith("//") ? `https:${rawUrl}` : rawUrl;
   // Ignore user avatar URLs
@@ -923,6 +925,18 @@ async function main() {
 
     let caption = p.caption && !BOILERPLATE_CAPTION_RE.test(p.caption) ? p.caption : "";
 
+    const validMediaKeys = (p.mediaKeys || []).filter(
+      (k) => typeof k === "string" && MEDIA_KEY_RE.test(k)
+    );
+    const existingPermPhotos = (p.photos || []).filter(
+      (u) => typeof u === "string" && (u.startsWith("mk:") || u.startsWith("https://fastly.4sqi.net/"))
+    );
+    const resolvedPhotos = validMediaKeys.length
+      ? validMediaKeys.slice(0, 2).map((k) => `mk:${k}`)
+      : existingPermPhotos.length
+        ? existingPermPhotos.slice(0, 2)
+        : (p.photos || []).slice(0, 2).map(compactPhotoUrl);
+
     const entry = {
       id: String(Array.isArray(p.id) ? p.id[0] : p.id),
       name: p.name,
@@ -932,8 +946,8 @@ async function main() {
       lat: p.lat,
       lng: p.lng,
       tag,
-      photos: (p.photos || []).slice(0, 2).map(compactPhotoUrl),
-      _hasPhoto: hasPhoto,
+      photos: resolvedPhotos,
+      _hasPhoto: Boolean(resolvedPhotos.length),
       _hasWrittenReview: hasWrittenReview
     };
     if (caption) entry.caption = caption;
