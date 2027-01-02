@@ -17,3 +17,6 @@ Whenever significant milestones, launches, or new projects are completed across 
 - **Respect Movie Posters as Art (True Proportions Only):** Movie posters MUST always be rendered in their proper proportions (such as Letterboxd's canonical `2:3` aspect ratio or the poster's intrinsic dimensions) and never stretched, smushed, or destructively cropped.
   - Always pair CSS `inline-size` / `width` sizing on `<img>` elements with `block-size: auto` (or `height: auto`) so HTML `width`/`height` attributes act purely as aspect-ratio hints and never lock one axis while CSS scales the other.
   - Never force mismatched `width` and `height` on poster images (`object-fit: fill`), and avoid `object-fit: cover` inside mismatched containers that chop off poster artwork or typography.
+
+## Routing & Zero-404 Hygiene
+- **Never orphan indexed routes:** Whenever renaming, retiring, or reorganizing any public page or asset URL, add a `301` redirect (or clean fallback) rather than leaving repeated 404s for search engines and God Mode alerts.
