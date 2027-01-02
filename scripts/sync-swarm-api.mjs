@@ -20,7 +20,11 @@ import {
 
 const token = (process.env.SWARM_OAUTH_TOKEN || "").trim();
 if (!token) {
-  console.log("SWARM_OAUTH_TOKEN is not set yet — skipping ongoing Swarm sync cleanly.");
+  if (process.env.GITHUB_ACTIONS === "true") {
+    console.error("SWARM_OAUTH_TOKEN is missing in GitHub Actions — failing loudly so sync issues are reported.");
+    process.exit(1);
+  }
+  console.log("SWARM_OAUTH_TOKEN is not set locally — skipping ongoing Swarm sync cleanly.");
   process.exit(0);
 }
 
@@ -56,7 +60,11 @@ async function fetchCheckinPage(offset = 0) {
 
   const res = await fetch(apiUrl);
   if (!res.ok) {
-    throw new Error(`Foursquare API returned HTTP ${res.status}`);
+    const authHint =
+      res.status === 401 || res.status === 403
+        ? " (SWARM_OAUTH_TOKEN likely expired/revoked — re-run `node scripts/auth-swarm-local.mjs`)"
+        : "";
+    throw new Error(`Foursquare API returned HTTP ${res.status}${authHint}`);
   }
   const payload = await res.json();
   return {

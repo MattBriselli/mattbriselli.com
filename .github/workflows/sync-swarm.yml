@@ -35,6 +35,7 @@ jobs:
         run: node scripts/sync-swarm-api.mjs
 
       - name: Commit and push if new or enriched venues arrived
+        id: commit_step
         run: |
           if [[ -n "$(git status --porcelain data/maps-index.json data/maps-pins.json index.html)" ]]; then
             git config user.name "github-actions[bot]"
@@ -43,6 +44,15 @@ jobs:
             git commit -m "chore(map): sync matured Swarm visit counts & first/latest dates"
             git pull --rebase origin main
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No map pin changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Trigger Cloudflare Workers Build
+        if: steps.commit_step.outputs.pushed == 'true' && env.CLOUDFLARE_DEPLOY_HOOK_URL != ''
+        env:
+          CLOUDFLARE_DEPLOY_HOOK_URL: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}
+        run: |
+          curl -fsSL -X POST "$CLOUDFLARE_DEPLOY_HOOK_URL"
